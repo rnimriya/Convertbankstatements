@@ -5941,4 +5941,203 @@ export const GENERATED_POSTS: BlogPost[] = [
 <p>Choose CSV for QuickBooks Online, where the banking center imports it directly with column mapping. Choose QBO for QuickBooks Desktop, which expects the Web Connect format for bank imports.</p>
 <p>Ready to convert your BNI statement? Start on the <a href="/banks/bni">BNI page</a>, follow the <a href="/guides/import-bank-statement-to-quickbooks">QuickBooks import guide</a>, and check the <a href="/pricing">pricing plans</a> if you convert statements every month.</p>`,
   },
+  {
+    id: "gen-2026-11-30-01",
+    slug: "month-end-close-checklist",
+    title: "Month-End Close Checklist: Close Your Books on Time",
+    excerpt: "A month end close checklist that works: reconcile every account, review accruals, lock the period, and convert bank statements to clean files before you close.",
+    featureImage: "/blog/month-end-close-checklist.webp",
+    author: "David Chen, CPA",
+    tags: ["bookkeeping", "month-end close", "reconciliation", "small business"],
+    published: true,
+    createdAt: "2026-11-30T08:00:00Z",
+    updatedAt: "2026-11-30T08:00:00Z",
+    content: `<p>A month end close checklist turns the last days of the month from a scramble into a routine. Instead of hunting for missing receipts and unreconciled accounts, you work through the same short list every month: import the transactions, reconcile each account, record what is still owed, review the numbers, and lock the period. Small businesses that close on time catch errors while they are still cheap to fix, and they start the next month knowing exactly where they stand.</p>
+<p>This guide walks through a practical close you can finish in a few focused hours. It works whether you use QuickBooks, Xero, or a spreadsheet, and it assumes your bank data starts as a statement PDF — which is true for most small businesses.</p>
+<h2>Why a month end close checklist beats closing from memory</h2>
+<p>Closing from memory fails in predictable ways. A credit card payment gets recorded twice. A bank fee never gets entered. A customer payment sits in undeposited funds for weeks. None of these errors announce themselves; they quietly distort your profit, your cash balance, and the tax estimates you set aside money for.</p>
+<p>A written checklist fixes that by making every step explicit. The same accounts get reconciled in the same order, the same reports get reviewed, and nothing depends on who happens to remember what. It also creates a clean audit trail: if your accountant or a lender asks how a number was produced, the checklist plus your saved statements answer the question. If you are new to this, start with our <a href="/blog/bookkeeping-for-beginners">bookkeeping for beginners guide</a> and then layer the close routine on top.</p>
+<h2>Step 1: Get every statement into your books</h2>
+<p>The close starts with complete data. Download the month's statement PDF for every bank account and credit card you use for the business, then get those transactions into your accounting system before you reconcile anything. If your bank feed is connected, confirm the feed actually pulled the full month — feeds drop days more often than people expect. If you work from PDFs, convert each statement to CSV or Excel first so the import is exact. Our <a href="/bank-statement-to-excel">bank statement to Excel converter</a> extracts the transaction table directly from the PDF, which removes manual typing errors at the source.</p>
+<p>Verify each converted file against the statement before importing: the opening balance, closing balance, and transaction count should match. That two-minute check prevents the most common close delay — reconciling against a file that is missing a page. The <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a> covers the format details for each major accounting tool.</p>
+<figure><img src="/blog/month-end-close-checklist-inline-1.webp" alt="month end close checklist bank reconciliation — hands matching printed statement rows to a laptop spreadsheet" width="1200" height="800" loading="lazy" /><figcaption>Match the converted file to the statement before you import</figcaption></figure>
+<h2>Step 2: Reconcile every account to zero difference</h2>
+<p>Reconciliation is the heart of the close. For each account, compare the balance in your books with the closing balance on the statement and clear every difference: outstanding checks, deposits in transit, bank fees, interest, and simple entry mistakes. Do not force the balance with a plug figure — a plug hides the real error and it will resurface next month, larger.</p>
+<p>Work account by account and finish one before starting the next. When the difference is zero, save the reconciliation report with the statement PDF. If a balance refuses to tie out, the usual suspects are duplicate imports and transactions edited after a prior reconciliation. Our <a href="/blog/quickbooks-reconciliation-discrepancy">QuickBooks reconciliation discrepancy guide</a> lists the checks in the order that finds the problem fastest. And if you import statements by file, the free <a href="/tools/free-qbo-cleanup-checker">QBO cleanup checker</a> can scan an export for likely duplicates before you delete anything.</p>
+<h2>Step 3: Record accruals, prepayments, and open items</h2>
+<p>Cash transactions are only part of the picture. Before you review the reports, record the items that belong to this month but have not hit the bank yet: work billed but not paid, bills received but not due, loan interest that accrued, and the slice of annual costs (insurance, software, rent paid ahead) that belongs to this month. These entries are what make your profit and loss statement honest instead of merely cash-based.</p>
+<p>Then clear the open-items lists. Review accounts receivable for invoices past due and follow up while the work is still fresh in the customer's mind. Review accounts payable so nothing due early next month gets missed — our <a href="/blog/accounts-payable-aging-report">accounts payable aging report guide</a> shows how to read the aging buckets. Finally, empty the holding accounts: undeposited funds, suspense, and "ask my accountant" should all be at or near zero when the month closes.</p>
+<figure><img src="/blog/month-end-close-checklist-inline-2.webp" alt="month end close checklist organized records — monthly statement folders filed on an office shelf" width="1200" height="800" loading="lazy" /><figcaption>File statements and reports together by month</figcaption></figure>
+<h2>Step 4 of the month end close checklist: review and lock</h2>
+<p>With the books complete, read the three reports that matter: profit and loss for the month, the balance sheet, and a simple cash summary. Compare each line with last month and ask one question — does this change make sense? A sudden jump in software costs or a missing payroll run is easy to spot now and painful to reconstruct in six months. Our <a href="/blog/balance-sheet-vs-income-statement">balance sheet vs income statement guide</a> explains what each report proves and how they connect.</p>
+<p>When the numbers make sense, lock the period in your accounting software so closed transactions cannot be edited by accident. Save a month folder containing the statement PDFs, the converted files, the reconciliation reports, and the final statements. That folder is your evidence pack for taxes, loans, and audits. For the bigger annual version of this routine, see the <a href="/blog/year-end-bookkeeping-checklist">year-end bookkeeping checklist</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>What should a month end close checklist include for a small business?</h3>
+<p>At minimum: import all bank and card transactions, reconcile every account to the statement, record accruals and prepayments, review receivables and payables, clear holding accounts, review the profit and loss and balance sheet, and lock the period. Keep the list short enough to finish every month — a checklist you actually complete beats a perfect one you skip.</p>
+<h3>How long should the month-end close take?</h3>
+<p>A small business with two or three accounts and clean weekly bookkeeping usually closes in two to four hours. The first close takes longer because you are building the routine. If every close takes days, the problem is usually upstream: uncategorized transactions piling up during the month. Categorize weekly and the close shrinks.</p>
+<h3>When should I close the books each month?</h3>
+<p>Pick a fixed date — the fifth business day of the new month is common — and hold it. Statements are available by then, and the month is still fresh enough that you remember odd transactions. A fixed date also makes the checklist a habit instead of a negotiation.</p>
+<h3>What if my bank feed missed some transactions?</h3>
+<p>Download the statement PDF and convert it to CSV, then import only the missing date range. Compare the imported rows against the statement balances before reconciling. Using one import path per account — feed or file, not both for the same period — prevents duplicates.</p>
+<p>Ready to make your next close faster? Convert this month's statements with the <a href="/bank-statement-to-excel">bank statement to Excel converter</a>, follow the <a href="/guides/convert-bank-statement-to-csv">CSV conversion guide</a> for your accounting tool, and check the <a href="/pricing">pricing plans</a> if you close books for several clients.</p>`,
+  },
+  {
+    id: "gen-2026-11-30-02",
+    slug: "self-employment-tax",
+    title: "Self-Employment Tax: Rates, Forms, and How to Pay It",
+    excerpt: "Self employment tax explained in plain terms: the 15.3% rate, Schedule SE, quarterly deadlines, deductions, and how clean bank records make filing far easier.",
+    featureImage: "/blog/self-employment-tax.webp",
+    author: "Sarah Mitchell",
+    tags: ["taxes", "freelancers", "self-employment", "small business"],
+    published: true,
+    createdAt: "2026-11-30T08:00:00Z",
+    updatedAt: "2026-11-30T08:00:00Z",
+    content: `<p>Self employment tax is the tax most freelancers underestimate in their first year. When you work for an employer, payroll taxes are split: you pay half and your employer pays half, and both halves are withheld before you ever see your paycheck. When you work for yourself, you pay both halves — and nobody withholds anything. This guide explains the rate, the forms, the payment schedule, and the recordkeeping that keeps the bill predictable instead of painful.</p>
+<p>Nothing here replaces advice from a tax professional for your specific situation, but it will help you understand what you owe, when you owe it, and how to set money aside so tax time holds no surprises.</p>
+<h2>What self employment tax actually covers</h2>
+<p>Self employment tax funds Social Security and Medicare. The combined rate is 15.3 percent: 12.4 percent for Social Security and 2.9 percent for Medicare. It applies to your net earnings from self-employment — your business profit after deductible expenses — not to your gross income. That distinction matters: every legitimate business expense you record reduces both your income tax and this tax.</p>
+<p>The Social Security portion applies only up to an annual wage base, which the IRS adjusts each year. The Medicare portion has no cap, and higher earners may owe an additional Medicare tax on top. If you also have a job with wages, those wages count toward the Social Security wage base first, which can lower the self-employment portion. This is one reason clean, separate records for your business income matter — see our guide on <a href="/blog/bank-statement-proof-of-income">bank statements as proof of income</a> for how lenders and agencies read those records.</p>
+<h2>How to calculate what you owe</h2>
+<p>The calculation starts on Schedule C, where you report business income and expenses. The net profit from Schedule C flows to Schedule SE, which computes the tax: net earnings are multiplied by 92.35 percent first (to mirror the employer-side exclusion employees get), then the 15.3 percent rate is applied, subject to the Social Security wage base. The result is added to your income tax on Form 1040.</p>
+<p>Two adjustments soften the bill. You can deduct one-half of the tax when computing your adjusted gross income — this is the equivalent of the employer's share being deductible for businesses. You may also qualify for the qualified business income deduction, which can reduce the income-tax side further. The practical takeaway: your effective rate on profit is lower than the headline 15.3 percent, but only if your expenses are recorded. Unrecorded expenses are the most expensive kind. Keeping every statement and converting it into a spreadsheet you can total — for example with our <a href="/bank-statement-to-excel">bank statement to Excel converter</a> — makes the expense side complete and defensible.</p>
+<figure><img src="/blog/self-employment-tax-inline-1.webp" alt="self employment tax calculation records — freelancer totaling business expenses from printed bank statements" width="1200" height="800" loading="lazy" /><figcaption>Recorded expenses lower the tax base</figcaption></figure>
+<h2>Self employment tax quarterly payments: the schedule</h2>
+<p>Because nothing is withheld, the IRS expects you to pay as you earn through estimated tax payments, generally due in April, June, September, and January. If you expect to owe $1,000 or more for the year after withholding and credits, estimated payments are required, and paying too little triggers an underpayment penalty even if you settle up at filing time.</p>
+<p>A simple system works for most freelancers: open a separate savings account for taxes, move a fixed percentage of every payment you receive into it the day it arrives, and pay the estimates from that account. Many self-employed people start with 25 to 30 percent of net income as the set-aside, then adjust after their first return. The <a href="/blog/1099-contractor-taxes">1099 contractor taxes guide</a> covers how the 1099 forms you receive connect to these payments, and the <a href="/blog/1099-nec-vs-1099-misc">1099-NEC vs 1099-MISC comparison</a> explains which form reports which kind of payment.</p>
+<h2>Deductions and records that lower the bill</h2>
+<p>Legitimate business expenses reduce your taxable profit dollar for dollar. Common ones include software subscriptions, equipment, home office costs (under the rules for exclusive business use), business mileage, professional services, and business insurance. Health insurance premiums for self-employed people get special treatment as an adjustment to income. Retirement contributions to a SEP IRA or solo 401(k) can reduce income tax further, though they do not reduce the self-employment tax itself.</p>
+<p>Every deduction needs a record. The IRS accepts bank and card statements as supporting evidence when they are paired with receipts and a clear business purpose. The habit that protects you is simple: one business account, statements saved by month, and a spreadsheet or accounting file that totals each category. Our <a href="/blog/how-to-read-a-bank-statement">guide to reading a bank statement</a> helps you spot the fees and recurring charges that often get missed as deductions.</p>
+<figure><img src="/blog/self-employment-tax-inline-2.webp" alt="self employment tax quarterly payment — freelancer paying estimated taxes online from a home desk" width="1200" height="800" loading="lazy" /><figcaption>Pay estimates from a separate tax savings account</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>What is the self employment tax rate for 2026?</h3>
+<p>The combined rate remains 15.3 percent of net self-employment earnings (after the 92.35 percent adjustment): 12.4 percent for Social Security up to the annual wage base and 2.9 percent for Medicare with no cap. The IRS announces each year's wage base in the fall, so check the current figure before you estimate.</p>
+<h3>Do I owe this tax if I also have a regular job?</h3>
+<p>Yes, on your self-employment profit. Your job wages are subject to payroll tax through withholding, and they count toward the Social Security wage base first. Your side income is still reported on Schedule C and Schedule SE, and the tax applies to that profit.</p>
+<h3>What happens if I skip estimated payments?</h3>
+<p>You will likely owe an underpayment penalty calculated by quarter, plus interest, even if you pay the full amount when you file. The penalty is avoidable: estimate conservatively, pay on the four due dates, and keep proof of each payment with your statements.</p>
+<h3>Can an S corporation reduce this tax?</h3>
+<p>Possibly. An S corporation pays you a salary (subject to payroll tax) and can distribute remaining profit without the self-employment tax, but it adds payroll, filing, and reasonable-salary requirements. The savings only outweigh the costs above a certain profit level — run the numbers with a tax professional before electing.</p>
+<p>Clean records are the cheapest tax strategy there is. Turn your statements into totals you can trust with the <a href="/bank-statement-to-excel">bank statement to Excel converter</a>, keep your monthly folders in order with the <a href="/blog/year-end-bookkeeping-checklist">year-end bookkeeping checklist</a>, and see the <a href="/pricing">pricing plans</a> if you convert statements every month.</p>`,
+  },
+  {
+    id: "gen-2026-11-30-03",
+    slug: "invoice-vs-receipt",
+    title: "Invoice vs Receipt: Key Differences Every Owner Needs",
+    excerpt: "Invoice vs receipt explained simply: what each document proves, when to send which one, and how to file both so your bookkeeping and tax records stay clean.",
+    featureImage: "/blog/invoice-vs-receipt.webp",
+    author: "James Park",
+    tags: ["invoices", "receipts", "bookkeeping", "small business"],
+    published: true,
+    createdAt: "2026-11-30T08:00:00Z",
+    updatedAt: "2026-11-30T08:00:00Z",
+    content: `<p>The invoice vs receipt question sounds simple until tax time, when the wrong document in the wrong folder costs you a deduction or delays a payment. An invoice asks for money; a receipt proves money changed hands. They look similar — both list items, amounts, and dates — but they do opposite jobs in your books. This guide explains the difference in plain terms, shows when to send each one, and gives you a filing routine that keeps both straight.</p>
+<p>If you run a small business, freelance, or manage expenses for a team, getting this distinction right is basic financial hygiene. It is also what your accountant, your bank, and the IRS expect to see.</p>
+<h2>Invoice vs receipt: the core difference</h2>
+<p>An invoice is a request for payment. You send it before or at the time payment is due, and it tells the customer what they bought, how much they owe, when it is due, and how to pay. An unpaid invoice is an asset in your books — money owed to you — recorded under accounts receivable.</p>
+<p>A receipt is proof of payment. It is issued after money changes hands and confirms the amount paid, the date, the payment method, and what the payment covered. A receipt closes the loop: the debt the invoice created is now settled. When you pay a supplier, the receipt (or the paid invoice stamped as paid) is your evidence for the expense. Our <a href="/blog/bookkeeping-for-beginners">bookkeeping for beginners guide</a> shows where each document sits in the recording cycle.</p>
+<h2>When to send an invoice, and what it must include</h2>
+<p>Send an invoice whenever you bill a customer for goods or services that are not paid on the spot: project work, monthly services, wholesale orders, and any sale on terms such as net 15 or net 30. A complete invoice includes your business name and contact details, a unique invoice number, the invoice date and due date, an itemized list of what was sold with quantities and prices, the total due, and clear payment instructions.</p>
+<p>Numbering matters more than people think. Sequential invoice numbers make gaps visible, which protects you if a customer claims they were never billed or if you need to prove a pattern of income — for a loan application, for example. Lenders read your bank records alongside your invoices; our guide on <a href="/blog/bank-statement-proof-of-income">bank statements as proof of income</a> explains how those pieces fit together.</p>
+<figure><img src="/blog/invoice-vs-receipt-inline-1.webp" alt="invoice vs receipt difference — invoice sheet and receipt side by side on a desk" width="1200" height="800" loading="lazy" /><figcaption>An invoice requests payment; a receipt confirms it</figcaption></figure>
+<h2>Invoice vs receipt: when a receipt is the right document</h2>
+<p>Issue a receipt every time a customer pays you in full at the point of sale — cash, card, or transfer — and keep a receipt for every business purchase you make. For expenses, the receipt is the primary evidence: it shows what you bought, from whom, and for how much. A bank statement line alone proves money left your account, but it does not prove what the money bought, which is what an auditor asks.</p>
+<p>Card payments generate their own paper trail, but small cash purchases live or die by the paper receipt. Photograph receipts the day you get them; thermal paper fades within months. If you process receipts in batches, our <a href="/tools/free-receipt-to-quickbooks">receipt to QuickBooks tool</a> converts receipt photos into importable files so the expense lands in your books with its details attached. For the accounting side, the <a href="/blog/chart-of-accounts-in-quickbooks-online">chart of accounts setup guide</a> shows how to categorize those expenses consistently.</p>
+<h2>How to file both so your books stay clean</h2>
+<p>Keep invoices and receipts in separate, dated folders — one for money owed to you, one for money you spent — and match them to your bank activity every month. When a customer pays an invoice, record the payment against that invoice rather than as loose income; when you pay a bill, attach the receipt to the expense. Then reconcile: every deposit on your statement should trace to a paid invoice, and every withdrawal to a receipt or bill.</p>
+<p>The matching step is where statement conversion earns its keep. Turning each monthly statement into a spreadsheet with our <a href="/bank-statement-to-excel">bank statement to Excel converter</a> gives you sortable rows you can tick off against invoices and receipts one by one. The <a href="/guides/convert-bank-statement-to-csv">CSV conversion guide</a> covers importing those rows into QuickBooks or Xero so the matching happens inside your accounting software. Do this monthly and neither document type can quietly go missing.</p>
+<figure><img src="/blog/invoice-vs-receipt-inline-2.webp" alt="invoice vs receipt bookkeeping records — photographing a paper receipt for expense filing" width="1200" height="800" loading="lazy" /><figcaption>Photograph paper receipts before they fade</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>What is the invoice vs receipt difference in simple terms?</h3>
+<p>An invoice says "please pay this amount by this date." A receipt says "this amount was paid on this date." The invoice creates the obligation; the receipt proves it was settled. One document can serve both purposes only when it is clearly marked paid with the payment date and method.</p>
+<h3>Can I use an invoice as proof of a business expense?</h3>
+<p>An unpaid invoice proves you were billed, not that you paid. For expense deductions, keep the receipt or the paid invoice plus the matching bank or card statement line. Together they prove the amount, the date, and the business purpose.</p>
+<h3>Do I need to give a receipt for every sale?</h3>
+<p>For card and online sales, the payment system generates one automatically. For cash sales, issuing a receipt protects both sides: the customer can prove payment and returns, and your records show the income was reported. Many states also require receipts for certain transactions — check your local rules.</p>
+<h3>How long should I keep invoices and receipts?</h3>
+<p>Keep tax-related records at least three years from the filing date, and many accountants recommend seven years for business records. Store digital copies by month alongside your bank statements so any figure can be traced from report to document in minutes.</p>
+<p>Keep the paper trail effortless: convert monthly statements with the <a href="/bank-statement-to-excel">bank statement to Excel converter</a>, turn receipt photos into bookkeeping entries with the <a href="/tools/free-receipt-to-quickbooks">receipt to QuickBooks tool</a>, and check the <a href="/pricing">pricing plans</a> for regular monthly use.</p>`,
+  },
+  {
+    id: "gen-2026-11-30-04",
+    slug: "bourso-bank-import-to-xero",
+    title: "Bourso Bank Import to Xero: Convert Statements Easily",
+    excerpt: "Import Bourso Bank statements into Xero: download the PDF, convert it to CSV, verify the balances, and reconcile in Xero with this simple step-by-step workflow.",
+    featureImage: "/blog/bourso-bank-import-to-xero.webp",
+    author: "David Chen, CPA",
+    tags: ["bourso bank", "xero", "csv", "how-to"],
+    published: true,
+    createdAt: "2026-11-30T08:00:00Z",
+    updatedAt: "2026-11-30T08:00:00Z",
+    content: `<p>Bourso Bank customers who run their books in Xero hit the same wall every month: the bank delivers a clean statement PDF, and Xero wants a CSV file with exact columns. The Bourso Bank import to Xero workflow in this guide bridges that gap in four steps — download the statement, convert it, verify the totals, and import — so every transaction lands in Xero exactly as the bank recorded it, with no manual typing.</p>
+<p>Whether you use Bourso Bank for a personal account you track for taxes or for business spending, the routine is identical. Work one month at a time and the whole process takes a few minutes once you have done it twice.</p>
+<h2>Why convert Bourso Bank statements instead of typing them</h2>
+<p>Manual entry fails in predictable ways: a transposed digit, a missed transaction, a date typed into the wrong month. Each error survives until reconciliation, where it costs ten times longer to find. A converter reads the transaction table directly from the PDF, so dates, descriptions, and amounts arrive exactly as Bourso Bank recorded them.</p>
+<p>CSV is the practical middle format. Xero imports it natively through its bank statement import, Excel and Google Sheets open it for review, and the file stays readable years later without special software. For a deeper look at formats, see our <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a>.</p>
+<h2>Step by step: from Bourso Bank PDF to Xero import</h2>
+<p><strong>Step 1 — Download the statement.</strong> Log in to your Bourso Bank account online or in the mobile app and download the statement PDF for the period you need. Always use the digital PDF from the account rather than a photo or scan of a paper statement — digital files contain real text the converter can read exactly.</p>
+<p><strong>Step 2 — Convert to CSV.</strong> Upload the PDF on the <a href="/banks/bourso-bank">Bourso Bank converter page</a> and choose CSV output. The converter extracts every transaction row — date, description, debit, credit, and running balance where the statement shows it — into a single file. If you prefer to review in a spreadsheet first, the <a href="/bank-statement-to-excel">bank statement to Excel converter</a> produces the same rows as an Excel file.</p>
+<p><strong>Step 3 — Verify before importing.</strong> Open the CSV and compare its opening and closing balances with the PDF. Matching balances mean the full table converted correctly. Also scan the first and last few rows for wrapped descriptions, which occasionally split a long payee name across two lines.</p>
+<p><strong>Step 4 — Import into Xero.</strong> In Xero, open the bank account, choose to import a statement, and select the CSV. Map the date, description, and amount columns on the first import; Xero remembers the mapping for future months. Imported lines then wait in the reconcile screen for you to match or categorize them.</p>
+<figure><img src="/blog/bourso-bank-import-to-xero-inline-1.webp" alt="Bourso Bank import to Xero statement download — downloading a monthly statement PDF on a laptop" width="1200" height="800" loading="lazy" /><figcaption>Download the digital PDF, not a scan</figcaption></figure>
+<h2>Avoiding the three common import problems</h2>
+<p><strong>Duplicate transactions.</strong> If the same Bourso Bank account is connected to a live bank feed in Xero, a CSV import of the same period doubles every row. Use one path per account. If duplicates already slipped in, delete the imported statement batch in Xero and re-import only the missing date range.</p>
+<p><strong>Date format mix-ups.</strong> French statements print dates as day/month/year. Confirm the CSV dates match that order before importing, because a swapped setting silently moves transactions between months — an error reconciliation will catch the hard way. Our <a href="/blog/how-to-read-a-bank-statement">guide to reading a bank statement</a> shows how to spot the date order and balance columns on any statement layout.</p>
+<p><strong>Amounts stored as text.</strong> If Xero or Excel refuses to sum a column, the numbers may have arrived as text with currency symbols or commas. Convert the column to plain numbers in your working copy, and keep the original CSV untouched as your clean source file.</p>
+<figure><img src="/blog/bourso-bank-import-to-xero-inline-2.webp" alt="Bourso Bank import to Xero balance check — comparing statement totals with a spreadsheet on screen" width="1200" height="800" loading="lazy" /><figcaption>Matching balances mean the table converted cleanly</figcaption></figure>
+<h2>After import: reconcile, then file the month away</h2>
+<p>Imported transactions wait in Xero's reconcile screen. Match them against bills, invoices, and transfers you already entered, then categorize what remains. Setting up a few bank rules for repeat payees — utilities, software, bank fees — turns next month's review into a quick confirmation pass.</p>
+<p>Finish by reconciling the account to the statement PDF. When the reconciled balance equals the closing balance printed on the statement, the month is closed. Store the PDF and CSV together by month; that pair is your audit trail if a number is ever questioned. If you also keep books in QuickBooks for another entity, the <a href="/guides/import-bank-statement-to-quickbooks">QuickBooks import guide</a> covers the same workflow there.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do I import a Bourso Bank statement into Xero?</h3>
+<p>Download the statement PDF from your Bourso Bank account, convert it to CSV with a statement converter, verify the balances match the PDF, then import the CSV in Xero's bank account screen and map the columns once. The converter handles the extraction, so there is no manual typing.</p>
+<h3>Can I import a full year of Bourso Bank statements at once?</h3>
+<p>Convert and import one month at a time. Monthly files verify cleanly against each statement's balances, and any problem stays contained to a single month. You can combine the CSVs later for year-end reporting.</p>
+<h3>What if my Bourso Bank statement PDF is password-protected?</h3>
+<p>Open the file with the password from your account documents and save an unlocked copy, then convert that copy. Only convert statements from your own accounts, and store unlocked copies in a secure folder.</p>
+<h3>CSV or Excel — which should I choose for Xero?</h3>
+<p>Choose CSV for importing into Xero, since Xero's statement import expects CSV with mapped columns. Choose Excel when you want to review, sort, or total the transactions in a spreadsheet before deciding what to import.</p>
+<p>Ready to convert your Bourso Bank statement? Start on the <a href="/banks/bourso-bank">Bourso Bank page</a>, review the rows in Excel with the <a href="/bank-statement-to-excel">Excel converter</a>, and check the <a href="/pricing">pricing plans</a> if you convert statements every month.</p>`,
+  },
+  {
+    id: "gen-2026-11-30-05",
+    slug: "bred-banque-populaire-import-to-xero",
+    title: "BRED Banque Populaire Import to Xero: A Simple Guide",
+    excerpt: "BRED Banque Populaire statements come as PDFs and Xero needs CSV. Download, convert, check the totals, and import into Xero by following this clear workflow.",
+    featureImage: "/blog/bred-banque-populaire-import-to-xero.webp",
+    author: "Sarah Mitchell",
+    tags: ["bred banque populaire", "xero", "csv", "how-to"],
+    published: true,
+    createdAt: "2026-11-30T08:00:00Z",
+    updatedAt: "2026-11-30T08:00:00Z",
+    content: `<p>BRED Banque Populaire statements arrive as PDFs, and Xero imports CSV — so every month starts with the same small translation job. The BRED Banque Populaire import to Xero workflow below turns that job into a four-step routine: download the statement, convert it to CSV, verify the balances, and import. Done in that order, every transaction reaches Xero exactly as the bank recorded it, and reconciliation takes minutes instead of an afternoon.</p>
+<p>The routine works for business and personal accounts alike, and it stays the same every month, which is the point: a repeatable process beats retyping statements and hoping no digit got transposed.</p>
+<h2>Why convert BRED Banque Populaire statements instead of typing them</h2>
+<p>Manual entry fails in predictable ways: a transposed digit, a missed transaction, a date typed into the wrong month. Each error survives until reconciliation, where it costs ten times longer to find. A converter reads the transaction table directly from the PDF, so dates, descriptions, and amounts arrive exactly as BRED Banque Populaire recorded them.</p>
+<p>CSV is the practical middle format. Xero imports it natively through its bank statement import, Excel and Google Sheets open it for review, and the file stays readable years later without special software. For a deeper look at formats, see our <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a>.</p>
+<h2>Step by step: from BRED Banque Populaire PDF to Xero import</h2>
+<p><strong>Step 1 — Download the statement.</strong> Log in to your BRED Banque Populaire account online or in the mobile app and download the statement PDF for the period you need. Always use the digital PDF from the account rather than a photo or scan of a paper statement — digital files contain real text the converter can read exactly.</p>
+<p><strong>Step 2 — Convert to CSV.</strong> Upload the PDF on the <a href="/banks/bred-banque-populaire">BRED Banque Populaire converter page</a> and choose CSV output. The converter extracts every transaction row — date, description, debit, credit, and running balance where the statement shows it — into a single file. If you prefer to review in a spreadsheet first, the <a href="/bank-statement-to-excel">bank statement to Excel converter</a> produces the same rows as an Excel file.</p>
+<p><strong>Step 3 — Verify before importing.</strong> Open the CSV and compare its opening and closing balances with the PDF. Matching balances mean the full table converted correctly. Also scan the first and last few rows for wrapped descriptions, which occasionally split a long payee name across two lines.</p>
+<p><strong>Step 4 — Import into Xero.</strong> In Xero, open the bank account, choose to import a statement, and select the CSV. Map the date, description, and amount columns on the first import; Xero remembers the mapping for future months. Imported lines then wait in the reconcile screen for you to match or categorize them.</p>
+<figure><img src="/blog/bred-banque-populaire-import-to-xero-inline-1.webp" alt="BRED Banque Populaire import to Xero statements — sorting printed monthly statements into a binder" width="1200" height="800" loading="lazy" /><figcaption>One statement file per month keeps imports clean</figcaption></figure>
+<h2>Avoiding the three common import problems</h2>
+<p><strong>Duplicate transactions.</strong> If the same BRED Banque Populaire account is connected to a live bank feed in Xero, a CSV import of the same period doubles every row. Use one path per account. If duplicates already slipped in, delete the imported statement batch in Xero and re-import only the missing date range.</p>
+<p><strong>Date format mix-ups.</strong> French statements print dates as day/month/year. Confirm the CSV dates match that order before importing, because a swapped setting silently moves transactions between months — an error reconciliation will catch the hard way. Our <a href="/blog/how-to-read-a-bank-statement">guide to reading a bank statement</a> shows how to spot the date order and balance columns on any statement layout.</p>
+<p><strong>Amounts stored as text.</strong> If Xero or Excel refuses to sum a column, the numbers may have arrived as text with currency symbols or commas. Convert the column to plain numbers in your working copy, and keep the original CSV untouched as your clean source file.</p>
+<figure><img src="/blog/bred-banque-populaire-import-to-xero-inline-2.webp" alt="BRED Banque Populaire import to Xero review — checking converted statement rows on a tablet" width="1200" height="800" loading="lazy" /><figcaption>Review the rows before you reconcile</figcaption></figure>
+<h2>After import: reconcile, then file the month away</h2>
+<p>Imported transactions wait in Xero's reconcile screen. Match them against bills, invoices, and transfers you already entered, then categorize what remains. Setting up a few bank rules for repeat payees — utilities, software, bank fees — turns next month's review into a quick confirmation pass.</p>
+<p>Finish by reconciling the account to the statement PDF. When the reconciled balance equals the closing balance printed on the statement, the month is closed. Store the PDF and CSV together by month; that pair is your audit trail if a number is ever questioned. If you also keep books in QuickBooks for another entity, the <a href="/guides/import-bank-statement-to-quickbooks">QuickBooks import guide</a> covers the same workflow there.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do I import a BRED Banque Populaire statement into Xero?</h3>
+<p>Download the statement PDF from your BRED Banque Populaire account, convert it to CSV with a statement converter, verify the balances match the PDF, then import the CSV in Xero's bank account screen and map the columns once. The converter handles the extraction, so there is no manual typing.</p>
+<h3>Can I import a full year of BRED Banque Populaire statements at once?</h3>
+<p>Convert and import one month at a time. Monthly files verify cleanly against each statement's balances, and any problem stays contained to a single month. You can combine the CSVs later for year-end reporting.</p>
+<h3>What if my BRED Banque Populaire statement PDF is password-protected?</h3>
+<p>Open the file with the password from your account documents and save an unlocked copy, then convert that copy. Only convert statements from your own accounts, and store unlocked copies in a secure folder.</p>
+<h3>CSV or Excel — which should I choose for Xero?</h3>
+<p>Choose CSV for importing into Xero, since Xero's statement import expects CSV with mapped columns. Choose Excel when you want to review, sort, or total the transactions in a spreadsheet before deciding what to import.</p>
+<p>Ready to convert your BRED Banque Populaire statement? Start on the <a href="/banks/bred-banque-populaire">BRED Banque Populaire page</a>, review the rows in Excel with the <a href="/bank-statement-to-excel">Excel converter</a>, and check the <a href="/pricing">pricing plans</a> if you convert statements every month.</p>`,
+  },
 ];

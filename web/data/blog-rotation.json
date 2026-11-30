@@ -1,6 +1,6 @@
 {
-  "_comment": "Rotation state for the daily blog pipeline. The cron advances bankIndex by 5 and rotates angleIndex daily. Do not reset — 516 banks x 5 angles = ~517 days of unique content.",
-  "angleIndex": 2,
+  "_comment": "Rotation state for the daily blog pipeline. The cron advances bankIndex by 5 and rotates angleIndex daily. Do not reset \u2014 516 banks x 5 angles = ~517 days of unique content.",
+  "angleIndex": 3,
   "angles": [
     "convert-to-excel",
     "convert-to-csv-quickbooks",
@@ -8,8 +8,8 @@
     "password-protected-pdf",
     "statements-for-tax-filing"
   ],
-  "bankIndex": 160,
-  "lastRun": "2026-11-29",
+  "bankIndex": 162,
+  "lastRun": "2026-11-30",
   "qbTopicIndex": 28,
-  "totalPublished": 256
+  "totalPublished": 261
 }
