@@ -6140,4 +6140,222 @@ export const GENERATED_POSTS: BlogPost[] = [
 <p>Choose CSV for importing into Xero, since Xero's statement import expects CSV with mapped columns. Choose Excel when you want to review, sort, or total the transactions in a spreadsheet before deciding what to import.</p>
 <p>Ready to convert your BRED Banque Populaire statement? Start on the <a href="/banks/bred-banque-populaire">BRED Banque Populaire page</a>, review the rows in Excel with the <a href="/bank-statement-to-excel">Excel converter</a>, and check the <a href="/pricing">pricing plans</a> if you convert statements every month.</p>`,
   },
+  {
+    id: "gen-2026-12-01-01",
+    slug: "how-to-reconcile-credit-card-in-quickbooks",
+    title: "How to Reconcile a Credit Card in QuickBooks, Step by Step",
+    excerpt:
+      "Learn how to reconcile a credit card in QuickBooks every month: import the statement, match transactions, fix mismatches, and lock the period clean.",
+    featureImage: "/blog/how-to-reconcile-credit-card-in-quickbooks.webp",
+    author: "James Park",
+    tags: ["quickbooks", "reconciliation", "credit card", "how-to"],
+    published: true,
+    createdAt: "2026-12-01T08:00:00Z",
+    updatedAt: "2026-12-01T08:00:00Z",
+    content: `<p>Learning how to reconcile a credit card in QuickBooks is one of those monthly habits that quietly protects your whole set of books. A credit card account touches almost every expense category, so when it drifts out of sync, your profit numbers, your tax deductions, and your cash-flow picture all drift with it. The good news: the process is short, repeatable, and identical every month once you know the order of operations.</p>
+<p>This guide walks through the full routine — getting the statement data in, matching it against what QuickBooks already has, fixing the handful of mismatches that show up every cycle, and locking the period so the numbers stay put.</p>
+<h2>Why credit card reconciliation matters more than bank reconciliation</h2>
+<p>Bank accounts usually reconcile themselves because most transactions are simple: money in, money out, one date, one amount. Credit cards are messier. Charges post days after the purchase, refunds land in a later cycle, interest and annual fees appear without a receipt, and employee cards mix business and personal spending on the same statement.</p>
+<p>Skip a few months and the card balance in QuickBooks stops matching the real balance at the card issuer. At that point you cannot trust your expense reports, and year-end tax prep turns into archaeology. Reconciling monthly keeps every difference small enough to explain in minutes. If you are still building the underlying routine, our <a href="/blog/bookkeeping-for-beginners">bookkeeping for beginners guide</a> covers the monthly rhythm this process fits into.</p>
+<h2>Step 1: Get the statement data into QuickBooks</h2>
+<p>Reconciliation starts with a complete transaction list for the statement period. If your card is connected to a bank feed, confirm the feed actually pulled the full cycle — feeds silently drop days more often than people expect, and a missing day looks exactly like a reconciliation error later.</p>
+<p>If you work from the statement PDF, convert it first. Our <a href="/bank-statement-to-excel">bank statement to Excel converter</a> extracts the transaction table — date, description, amount — into a clean spreadsheet, and from there you can produce the CSV or QBO file QuickBooks imports. The <a href="/guides/import-bank-statement-to-quickbooks">QuickBooks import guide</a> walks through the exact import screens. Before importing, compare the converted file's opening and closing balances against the statement; matching balances prove nothing was dropped.</p>
+<figure><img src="/blog/how-to-reconcile-credit-card-in-quickbooks-inline-1.webp" alt="how to reconcile a credit card in QuickBooks statement import — reviewing printed card statement rows beside a laptop" width="1200" height="800" loading="lazy" /><figcaption>Start from the statement, not from memory</figcaption></figure>
+<h2>Step 2: Match, categorize, and clear the obvious</h2>
+<p>Open the reconciliation screen for the card account and work top to bottom. Most lines will match transactions you already entered or that the feed categorized. Confirm each match rather than accepting blindly — duplicate entries are the single most common cause of a card balance that refuses to tie out.</p>
+<p>For unmatched charges, categorize them now while the statement is in front of you. Receipts help, but the merchant name and amount usually settle it. Anything you genuinely cannot identify goes into a suspense or "ask my accountant" category for the month; never leave it uncategorized and never guess a category just to clear the screen.</p>
+<h2>Step 3: Fix the mismatches that show up every month</h2>
+<p><strong>Payments recorded twice.</strong> A card payment entered as an expense in the bank account and again as a transfer creates a phantom difference. Payments to the card should be recorded once, as a transfer from the bank account to the card account.</p>
+<p><strong>Refunds in the wrong cycle.</strong> A refund often posts weeks after the original charge, sometimes in the next statement period. Record it in the period it posts, against the same expense category as the original purchase.</p>
+<p><strong>Interest, fees, and annual charges.</strong> These appear on the statement with no matching entry. Add them as expenses in the period they post — small amounts, but they are exactly the kind of difference that blocks a clean reconciliation. When a difference survives all three checks, our guide to <a href="/blog/quickbooks-reconciliation-discrepancy">QuickBooks reconciliation discrepancies</a> works through the deeper causes.</p>
+<figure><img src="/blog/how-to-reconcile-credit-card-in-quickbooks-inline-2.webp" alt="how to reconcile a credit card in QuickBooks mismatch check — comparing card statement totals with accounting records" width="1200" height="800" loading="lazy" /><figcaption>Small differences are cheapest to fix in the month they appear</figcaption></figure>
+<h2>Step 4: Reconcile to the statement balance and lock it</h2>
+<p>Enter the statement's closing balance and ending date in QuickBooks. When every transaction is matched or entered, the difference should read zero. If it does not, work backward from the most recent transactions — errors cluster at period boundaries, where a charge belongs to one statement but was entered in the next.</p>
+<p>Once the difference is zero, finish the reconciliation and save the reconciliation report with the statement PDF. That pair is your audit trail. Reconciled periods should stay closed; if you must edit an old transaction, expect QuickBooks to warn you, and re-reconcile that period afterward.</p>
+<h2>Frequently asked questions</h2>
+<h3>How often should I reconcile a credit card in QuickBooks?</h3>
+<p>Monthly, as soon as the statement closes. Monthly reconciliation keeps differences small and explainable; quarterly or yearly catch-up sessions are where unexplainable balances come from.</p>
+<h3>What if my credit card statement only comes as a PDF?</h3>
+<p>Convert the PDF to CSV or Excel first, verify the balances match the statement, then import the file into QuickBooks. Conversion reads the statement's own transaction table, so dates and amounts arrive exactly as the issuer recorded them.</p>
+<h3>Why is my QuickBooks card balance higher than the real balance?</h3>
+<p>The usual causes are a payment recorded twice, a refund entered in the wrong period, or charges imported twice — once from the feed and once from a file. Check payments first; they account for most persistent differences.</p>
+<h3>Can I reconcile several months at once?</h3>
+<p>You can, but reconcile one statement period at a time, in order. Each period must reach zero before you move to the next, or errors compound and become much harder to isolate.</p>
+<p>Ready to clean up this month's card statement? Convert the PDF with the <a href="/bank-statement-to-excel">Excel converter</a>, import it using the <a href="/guides/import-bank-statement-to-quickbooks">QuickBooks import guide</a>, and check the <a href="/pricing">pricing plans</a> if you reconcile statements every month.</p>`,
+  },
+  {
+    id: "gen-2026-12-01-02",
+    slug: "profit-and-loss-statement-example",
+    title: "Profit and Loss Statement Example for a Small Business",
+    excerpt:
+      "See a complete profit and loss statement example with real numbers, then build your own monthly P&L from bank statements step by step in a spreadsheet today.",
+    featureImage: "/blog/profit-and-loss-statement-example.webp",
+    author: "David Chen, CPA",
+    tags: ["profit and loss", "small business", "accounting", "excel"],
+    published: true,
+    createdAt: "2026-12-01T08:00:00Z",
+    updatedAt: "2026-12-01T08:00:00Z",
+    content: `<p>A profit and loss statement example makes the whole report click in about thirty seconds. Instead of definitions, you see real lines with real numbers: revenue at the top, the cost of delivering what you sold, the everyday expenses of running the business, and the profit left at the bottom. This guide walks through a complete worked example for a small service business, then shows how to build your own from the bank statements you already have.</p>
+<h2>The worked example: one month for a small design studio</h2>
+<p>Imagine a four-person design studio closing out a single month. Their profit and loss statement looks like this:</p>
+<ul>
+<li><strong>Revenue:</strong> $48,200 — client project fees invoiced and collected during the month.</li>
+<li><strong>Cost of goods sold:</strong> $9,640 — contractor designers and stock assets used directly on client work.</li>
+<li><strong>Gross profit:</strong> $38,560 — revenue minus direct costs. This is what the studio earns from delivering work before overhead.</li>
+<li><strong>Operating expenses:</strong> rent $3,800; salaries $21,500; software subscriptions $940; marketing $1,650; utilities and phone $610; insurance $720; office supplies $385; bank and card fees $295. Total: $29,900.</li>
+<li><strong>Operating income:</strong> $8,660 — gross profit minus operating expenses.</li>
+<li><strong>Other income and expenses:</strong> interest income $45; interest expense on a small equipment loan $180.</li>
+<li><strong>Net profit:</strong> $8,525 — the bottom line for the month, before income tax.</li>
+</ul>
+<p>Every line answers a different question. Gross profit shows whether the core work is priced right. Operating expenses show what it costs to keep the doors open. Net profit is what the business actually kept. Reading top to bottom, you can see exactly where the $48,200 went.</p>
+<figure><img src="/blog/profit-and-loss-statement-example-inline-1.webp" alt="profit and loss statement example review — small business owner studying monthly figures at a desk" width="1200" height="800" loading="lazy" /><figcaption>Read the P&amp;L top to bottom: each line explains the next</figcaption></figure>
+<h2>How each line is calculated</h2>
+<p><strong>Revenue</strong> is everything earned from sales or services in the period, before any costs. For a cash-basis business it is money received; for accrual accounting it is money invoiced. Pick one basis and stay consistent month to month, or your comparisons become meaningless.</p>
+<p><strong>Cost of goods sold</strong> covers only the direct costs of what you sold — materials, contractor labor on client projects, payment processing on those sales. If a cost would exist even with zero sales, it does not belong here.</p>
+<p><strong>Gross profit</strong> is revenue minus cost of goods sold. Divide it by revenue to get gross margin — in the example, $38,560 / $48,200 ≈ 80%, healthy for a service business. A falling gross margin usually means pricing or direct costs need attention.</p>
+<p><strong>Operating expenses</strong> are the recurring costs of running the business: rent, salaries, software, marketing, insurance. <strong>Operating income</strong> is gross profit minus those expenses. Finally, <strong>net profit</strong> adds other income (like interest earned) and subtracts other expenses (like loan interest) to reach the true bottom line.</p>
+<h2>Building your own P&amp;L from bank statements</h2>
+<p>Most small businesses already hold every number they need — inside their bank and card statements. The workflow is mechanical:</p>
+<p><strong>Step 1 — Gather the month's statements.</strong> Download the PDF for every business bank account and credit card. Completeness matters more than speed; a missing card silently deletes a month of expenses.</p>
+<p><strong>Step 2 — Convert to a spreadsheet.</strong> Run each PDF through our <a href="/bank-statement-to-excel">bank statement to Excel converter</a> so every transaction becomes a row you can sort and total. Verify the converted balances against the statement before trusting the file.</p>
+<p><strong>Step 3 — Categorize every row.</strong> Assign each transaction to revenue, cost of goods sold, or an operating expense category. Transfers between your own accounts and loan principal payments are not income or expenses — exclude them, or the P&amp;L will double-count.</p>
+<p><strong>Step 4 — Total by category.</strong> Sum each category, then lay the results out in the same order as the example above. Our <a href="/blog/profit-and-loss-statement-template-excel">profit and loss statement template for Excel</a> gives you the exact layout with the formulas already in place, so you only paste in your totals.</p>
+<figure><img src="/blog/profit-and-loss-statement-example-inline-2.webp" alt="profit and loss statement example build — categorizing converted bank transactions in a spreadsheet" width="1200" height="800" loading="lazy" /><figcaption>Categorized statement rows become P&amp;L lines</figcaption></figure>
+<h2>Reading your P&amp;L like an owner</h2>
+<p>Once the statement exists, three comparisons do most of the work. First, this month versus last month: which lines moved, and do you know why? Second, actual versus what you expected: a software line creeping up every month usually means forgotten subscriptions. Third, your margins versus your own history — a steady gross margin with shrinking net profit points at overhead growth.</p>
+<p>Keep the P&amp;L in its lane, though. It shows profitability, not cash in the bank and not what you own or owe. For that side of the picture, see our explainer on the <a href="/blog/balance-sheet-vs-income-statement">balance sheet vs income statement</a>. Reviewing both together once a month takes fifteen minutes and replaces guesswork with numbers.</p>
+<h2>Frequently asked questions</h2>
+<h3>What does a profit and loss statement example include?</h3>
+<p>Revenue, cost of goods sold, gross profit, operating expenses, operating income, other income and expenses, and net profit — each as a line with a dollar amount for a defined period, usually a month, quarter, or year.</p>
+<h3>Is a profit and loss statement the same as an income statement?</h3>
+<p>Yes. Profit and loss statement, P&amp;L, and income statement are three names for the same report. Accounting software usually labels it "Profit and Loss"; accountants often say "income statement."</p>
+<h3>Can I build a P&amp;L from bank statements alone?</h3>
+<p>For a cash-basis small business, yes — categorized bank and card transactions cover revenue and expenses. You will still need to exclude transfers and loan principal, and accrual-basis businesses must add invoiced-but-unpaid amounts separately.</p>
+<h3>How often should a small business review its P&amp;L?</h3>
+<p>Monthly. A monthly review catches expense creep and margin changes while they are still small, and it makes quarterly tax estimates and year-end filing far simpler.</p>
+<p>Want your own numbers in this format? Convert this month's statements with the <a href="/bank-statement-to-excel">Excel converter</a>, drop the totals into the <a href="/blog/profit-and-loss-statement-template-excel">P&amp;L template</a>, and see the <a href="/pricing">pricing plans</a> if you do this every month.</p>`,
+  },
+  {
+    id: "gen-2026-12-01-03",
+    slug: "w9-form",
+    title: "W9 Form Explained: What It Is, Who Fills It Out, and When",
+    excerpt:
+      "The W9 form explained in plain terms: who fills it out, when to collect it from contractors, how it feeds your 1099 filing, and how to store it safely.",
+    featureImage: "/blog/w9-form.webp",
+    author: "Sarah Mitchell",
+    tags: ["w9", "1099", "contractors", "taxes"],
+    published: true,
+    createdAt: "2026-12-01T08:00:00Z",
+    updatedAt: "2026-12-01T08:00:00Z",
+    content: `<p>The W9 form is the small piece of paperwork that makes contractor payments painless at tax time. Before you pay a freelancer, consultant, or any non-employee for services, you collect a completed W9 form from them. It gives you their legal name and taxpayer identification number — the exact details you will need months later when 1099 season arrives. Collecting it up front takes two minutes; chasing it in January takes weeks.</p>
+<h2>What the W9 form is (and who fills it out)</h2>
+<p>Form W-9, officially the "Request for Taxpayer Identification Number and Certification," is filled out by the person or business you are paying — never by you. They enter their legal name, business name if different, federal tax classification (individual, sole proprietor, LLC, corporation, and so on), address, and taxpayer identification number, then sign and date it.</p>
+<p>You keep the completed form in your records. You do not send it to the IRS. Its whole purpose is to give you accurate information for the forms you file later, mainly Form 1099-NEC for contractor payments. The name and TIN must match IRS records exactly, which is why a signed W9 beats copying details from an email thread.</p>
+<h2>When you need one</h2>
+<p>Collect a Form W-9 whenever you hire an independent contractor, freelancer, consultant, or unincorporated service provider you expect to pay for services. Best practice is simple: no W9, no first payment. Making it part of onboarding — alongside the contract and payment details — means the information is on file long before any filing deadline.</p>
+<p>Employees are different: they complete Form W-4 instead, and their pay is reported on a W-2. The W9 is strictly for non-employees. If you are unsure which bucket a worker falls into, that classification question is worth settling before the first payment, not after.</p>
+<figure><img src="/blog/w9-form-inline-1.webp" alt="w9 form contractor paperwork — freelancer completing a tax form at a home desk" width="1200" height="800" loading="lazy" /><figcaption>Collect the W9 before the first payment, not in January</figcaption></figure>
+<h2>How the W9 connects to 1099 filing</h2>
+<p>At year end, payments to contractors for services are reported on Form 1099-NEC when they cross the IRS reporting threshold. Every field on that form — recipient name, TIN, address, total paid — traces back to either the W9 you collected or your payment records. Our guide to the <a href="/blog/1099-nec-form-2026">1099-NEC form for 2026</a> covers who receives one and when it is due, and the comparison of <a href="/blog/1099-nec-vs-1099-misc">1099-NEC vs 1099-MISC</a> explains which payments go on which form.</p>
+<p>The payment totals themselves come from your books. If contractor payments ran through your bank account, converting the year's statements to a spreadsheet lets you total payments per contractor in minutes. The <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a> shows how to get statement data into a file you can filter by payee.</p>
+<h2>Storing W9s safely</h2>
+<p>A completed W9 contains a Social Security number or employer identification number, so treat it like the sensitive document it is. Store signed forms in an encrypted folder or your accounting system's document vault, limit access to people who prepare filings, and never email them around unencrypted. A simple naming pattern — contractor name plus year collected — keeps January retrieval painless.</p>
+<p>Refresh the form when a contractor's details change: a new legal name, a new business entity, or a new TIN all require a fresh W9. When in doubt, ask for a new one; contractors expect the request and it costs nothing.</p>
+<figure><img src="/blog/w9-form-inline-2.webp" alt="w9 form records for 1099 filing — organizing contractor documents and payment totals in a folder" width="1200" height="800" loading="lazy" /><figcaption>One folder per contractor: W9, contract, payment history</figcaption></figure>
+<h2>Common W9 mistakes to avoid</h2>
+<p><strong>Collecting it after paying.</strong> Once the money is sent, your leverage disappears and some contractors simply never respond. Tie the first payment to receiving the form.</p>
+<p><strong>Accepting an unsigned or incomplete form.</strong> Missing signatures, missing TINs, and unchecked classification boxes are the top causes of rejected or mismatched 1099 filings. Check the form when it arrives, not when you file.</p>
+<p><strong>Using the name on the invoice instead of the legal name.</strong> The 1099 must match the legal name and TIN from the W9. Nicknames and trade names cause IRS mismatch notices that take months to resolve.</p>
+<p><strong>Losing track of who was paid what.</strong> The W9 gives you identity; your bank records give you amounts. Reconcile contractor payments monthly so year-end totals are a report, not a research project.</p>
+<h2>Frequently asked questions</h2>
+<h3>Who fills out the W9 form — the payer or the contractor?</h3>
+<p>The contractor fills it out and signs it. The payer requests it, checks it for completeness, and keeps it on file for preparing 1099 forms at year end.</p>
+<h3>Do I send the W9 form to the IRS?</h3>
+<p>No. The W9 stays in your records. What you file with the IRS later is the 1099 form built from the information the W9 provided.</p>
+<h3>What if a contractor refuses to provide a W9?</h3>
+<p>Do not pay until you have it, or be prepared for backup withholding rules and a difficult filing season. In practice, "no W9, no payment" as a stated policy resolves nearly every case.</p>
+<h3>How long should I keep W9 forms?</h3>
+<p>Keep them at least as long as you keep the tax records they support — four years is the commonly cited minimum for employment-tax-related records. Many businesses simply keep them permanently with the contractor's file.</p>
+<p>Getting ready for 1099 season? Gather your W9s now, total contractor payments from converted statements using the <a href="/guides/convert-bank-statement-to-csv">CSV conversion guide</a>, read the <a href="/blog/1099-nec-form-2026">1099-NEC guide</a>, and check the <a href="/pricing">pricing plans</a> for year-end statement batches.</p>`,
+  },
+  {
+    id: "gen-2026-12-01-04",
+    slug: "brubank-password-protected-pdf",
+    title: "Brubank Password-Protected PDF Statement? Convert It Safely",
+    excerpt:
+      "Locked out of your Brubank statement? Unlock your own password-protected PDF copy, then convert it to Excel or CSV for your books in just a few minutes.",
+    featureImage: "/blog/brubank-password-protected-pdf.webp",
+    author: "James Park",
+    tags: ["brubank", "password-protected", "pdf", "how-to"],
+    published: true,
+    createdAt: "2026-12-01T08:00:00Z",
+    updatedAt: "2026-12-01T08:00:00Z",
+    content: `<p>A Brubank password-protected PDF statement is a common roadblock: the statement downloads fine, but every converter and spreadsheet tool refuses to open it until the password comes off. The fix is straightforward and safe when you do it in the right order — unlock your own copy first, then convert it like any other statement. This guide covers where the password usually comes from, how to produce an unlocked copy, and how to convert it to Excel or CSV without retyping a single transaction.</p>
+<h2>Why Brubank statements arrive password-protected</h2>
+<p>Many banks encrypt statement PDFs so the file cannot be opened by anyone who intercepts the download or the email it arrived in. The password is typically tied to information only the account holder knows — an ID number, a date of birth format, or a code shown inside the banking app. Brubank statements follow the same pattern: protection is a security feature, not an error.</p>
+<p>The practical consequence is that a converter cannot read the transaction table inside an encrypted file. The data is there; it is simply locked. Unlocking your own statement for your own bookkeeping is a normal, legitimate step — the key is to do it with the password from your account documents, on your own device.</p>
+<h2>Step 1: Find the password</h2>
+<p>Check the places banks usually put it: the message or email that delivered the statement, the statement download screen inside the Brubank app, or your account opening documents. Passwords are often a fixed format built from your personal ID details. If you cannot find it, Brubank support or the in-app help can confirm the format for your account type — never guess repeatedly, since some PDF readers lock the file after failed attempts.</p>
+<h2>Step 2: Save an unlocked copy</h2>
+<p>Open the statement PDF with the password in a standard PDF reader, then save or export a copy without password protection. Most readers offer this under "Save As" or print-to-PDF: printing the opened file to a new PDF produces an unlocked copy with the same pages. Keep the original protected file untouched as your archive copy, and name the unlocked version clearly — for example, <em>brubank-2026-11-unlocked.pdf</em>.</p>
+<p>Two habits keep this safe. First, only ever unlock statements from your own accounts. Second, store unlocked copies in a secure folder, because an unlocked statement contains your full transaction history in readable form.</p>
+<figure><img src="/blog/brubank-password-protected-pdf-inline-1.webp" alt="Brubank password-protected PDF statement unlock — opening a locked statement file on a laptop at home" width="1200" height="800" loading="lazy" /><figcaption>Unlock your own copy first, then convert</figcaption></figure>
+<h2>Step 3: Convert the unlocked statement</h2>
+<p>With an unlocked PDF in hand, conversion works exactly like any other statement. Upload it on the <a href="/banks/brubank">Brubank converter page</a> and choose your output: Excel for review and totals, or CSV for importing into accounting software. The converter reads the transaction table directly — dates, descriptions, amounts, and the running balance where the statement shows it.</p>
+<p>Always use the digital PDF from your account rather than a photo or scan of a paper statement. Digital files carry real text the converter can read exactly; scans introduce recognition errors. If you prefer to review in a spreadsheet before importing anywhere, the <a href="/bank-statement-to-excel">bank statement to Excel converter</a> produces the same rows as an Excel file.</p>
+<h2>Step 4: Verify before you trust the numbers</h2>
+<p>Open the converted file and compare its opening and closing balances with the statement PDF. Matching balances mean the full table converted correctly. Scan the first and last few rows as well — long payee names occasionally wrap across two lines in the PDF, and a quick look confirms each transaction landed on a single row.</p>
+<p>If anything looks off, the <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a> covers the format details, and our explainer on <a href="/blog/how-to-read-a-bank-statement">how to read a bank statement</a> shows where balances and date ranges sit on common layouts.</p>
+<figure><img src="/blog/brubank-password-protected-pdf-inline-2.webp" alt="Brubank password-protected PDF conversion check — verifying converted rows against the original statement" width="1200" height="800" loading="lazy" /><figcaption>Balances matching the PDF means the conversion is complete</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>How do I convert a Brubank password-protected PDF statement?</h3>
+<p>Open the PDF with the password from your account documents, save an unlocked copy, then upload that copy to a statement converter and download Excel or CSV. The converter cannot read encrypted files, so unlocking your own copy is the required first step.</p>
+<h3>Where do I find my Brubank statement password?</h3>
+<p>Check the delivery message for the statement, the download screen in the Brubank app, and your account documents. If none of those show it, Brubank support can confirm the password format for your account.</p>
+<h3>Is it safe to unlock and convert my own statement?</h3>
+<p>Yes, when it is your own statement and you keep the files secure. Keep the original protected PDF as your archive, store unlocked copies in a protected folder, and delete working copies you no longer need.</p>
+<h3>Excel or CSV — which should I choose after unlocking?</h3>
+<p>Choose Excel to review, sort, and total transactions in a spreadsheet. Choose CSV to import into accounting software such as QuickBooks or Xero, which expect mapped CSV columns.</p>
+<p>Ready to convert your Brubank statement? Start on the <a href="/banks/brubank">Brubank page</a>, review the rows with the <a href="/bank-statement-to-excel">Excel converter</a>, and check the <a href="/pricing">pricing plans</a> if you convert statements every month.</p>`,
+  },
+  {
+    id: "gen-2026-12-01-05",
+    slug: "bsp-financial-group-password-protected-pdf",
+    title: "BSP Financial Group Password-Protected PDF: How to Convert",
+    excerpt:
+      "Your BSP Financial Group statement is password-protected? Unlock your own copy first, then convert the PDF to Excel or CSV for your accounting records.",
+    featureImage: "/blog/bsp-financial-group-password-protected-pdf.webp",
+    author: "David Chen, CPA",
+    tags: ["bsp financial group", "password-protected", "pdf", "how-to"],
+    published: true,
+    createdAt: "2026-12-01T08:00:00Z",
+    updatedAt: "2026-12-01T08:00:00Z",
+    content: `<p>A BSP Financial Group password-protected PDF statement cannot be converted until the password comes off — and that is by design. The encryption protects your transaction history in transit, but it also blocks every spreadsheet and accounting tool from reading the file. The solution takes a few minutes: unlock your own copy with the password from your account documents, then convert it to Excel or CSV exactly like an unprotected statement.</p>
+<h2>Why the statement is locked in the first place</h2>
+<p>Banks encrypt statement PDFs so that anyone who intercepts the file — in an inbox, on a shared drive, in a forwarded email — still cannot open it. The password is normally derived from details only the account holder knows, or shown inside the banking app or internet banking portal when the statement is generated.</p>
+<p>Because the file is encrypted, a converter sees a locked container rather than a transaction table. Nothing is wrong with your statement; the data is intact, just sealed. Unlocking a statement from your own account, for your own records, is the standard first step before any conversion or import.</p>
+<h2>Step 1: Locate the password</h2>
+<p>Look in the usual places: the email or message that delivered the statement, the statement section of your BSP Financial Group internet or mobile banking, and your account opening paperwork. Statement passwords commonly follow a fixed format based on your customer or ID details. If you cannot find it, BSP Financial Group support can confirm the format for your account — avoid repeated guessing, since some PDF readers restrict a file after several failed attempts.</p>
+<h2>Step 2: Create an unlocked copy</h2>
+<p>Open the PDF with the password in a regular PDF reader, then save a copy without password protection. "Save As" with security removed, or printing the opened file to a new PDF, both produce a clean unlocked version with identical pages. Keep the original protected file as your archive and give the working copy a clear name, such as <em>bsp-2026-11-unlocked.pdf</em>.</p>
+<p>Handle the unlocked copy carefully: it contains your full transaction history in readable form. Store it in a secure folder, and only ever unlock statements from accounts you own.</p>
+<figure><img src="/blog/bsp-financial-group-password-protected-pdf-inline-1.webp" alt="BSP Financial Group password-protected PDF statement — unlocking a bank statement file on a desktop computer" width="1200" height="800" loading="lazy" /><figcaption>Your own unlocked copy is the key to conversion</figcaption></figure>
+<h2>Step 3: Convert to Excel or CSV</h2>
+<p>Upload the unlocked PDF on the <a href="/banks/bsp-financial-group">BSP Financial Group converter page</a> and pick your format. Excel suits review work — sorting, filtering, and totaling in a spreadsheet. CSV suits imports into accounting software. Either way, the converter extracts the statement's own transaction table: dates, descriptions, amounts, and the running balance where printed.</p>
+<p>Always convert the digital PDF downloaded from your account, never a photo or scan of a paper statement. Digital files contain real text that converts exactly, while scans rely on character recognition and introduce errors. To review rows before importing anywhere, the <a href="/bank-statement-to-excel">bank statement to Excel converter</a> produces the same data as an Excel file. If a statement spans many pages, convert it as one file rather than page by page — a single continuous table keeps the running balance intact and makes the verification step far simpler.</p>
+<h2>Step 4: Verify the conversion</h2>
+<p>Compare the converted file's opening and closing balances against the statement PDF. If they match, the complete table converted. Also check the first and last transactions, and glance at any long descriptions — wrapped payee names occasionally split across lines in the PDF, and a quick scan confirms each transaction sits on one row.</p>
+<p>For format specifics, the <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a> explains column mapping for accounting imports, and <a href="/blog/how-to-read-a-bank-statement">how to read a bank statement</a> shows where balances and date ranges appear on typical layouts.</p>
+<figure><img src="/blog/bsp-financial-group-password-protected-pdf-inline-2.webp" alt="BSP Financial Group password-protected PDF conversion — checking spreadsheet rows against the printed statement" width="1200" height="800" loading="lazy" /><figcaption>Match the balances before you import or file</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>How do I convert a BSP Financial Group password-protected PDF statement?</h3>
+<p>Open the statement with the password from your account documents, save an unlocked copy, then upload that copy to a statement converter and download Excel or CSV. Converters cannot read encrypted files, so unlocking your own copy comes first.</p>
+<h3>Where is my BSP Financial Group statement password?</h3>
+<p>Check the message that delivered the statement, the statement area in your internet or mobile banking, and your account documents. BSP Financial Group support can confirm the password format if you cannot locate it.</p>
+<h3>Can I convert several months of statements at once?</h3>
+<p>Unlock and convert one month at a time. Monthly files verify cleanly against each statement's balances, and any issue stays contained to a single month. You can combine the spreadsheets later for reporting.</p>
+<h3>What should I do with unlocked copies afterward?</h3>
+<p>Keep them only as long as you need them, in a secure folder. The original password-protected PDF remains your archive copy; unlocked working copies can be deleted once your books are done.</p>
+<p>Ready to convert your BSP Financial Group statement? Start on the <a href="/banks/bsp-financial-group">BSP Financial Group page</a>, review the rows with the <a href="/bank-statement-to-excel">Excel converter</a>, and check the <a href="/pricing">pricing plans</a> if you convert statements every month.</p>`,
+  },
 ];
