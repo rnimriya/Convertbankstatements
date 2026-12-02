@@ -6358,4 +6358,213 @@ export const GENERATED_POSTS: BlogPost[] = [
 <p>Keep them only as long as you need them, in a secure folder. The original password-protected PDF remains your archive copy; unlocked working copies can be deleted once your books are done.</p>
 <p>Ready to convert your BSP Financial Group statement? Start on the <a href="/banks/bsp-financial-group">BSP Financial Group page</a>, review the rows with the <a href="/bank-statement-to-excel">Excel converter</a>, and check the <a href="/pricing">pricing plans</a> if you convert statements every month.</p>`,
   },
+  {
+    id: "gen-2026-12-02-01",
+    slug: "cash-flow-statement-example",
+    title: "Cash Flow Statement Example: A Small Business Walkthrough",
+    excerpt:
+      "See a full cash flow statement example for a small business: operating, investing, and financing sections with real numbers that tie to the bank balance.",
+    featureImage: "/blog/cash-flow-statement-example.webp",
+    author: "Sarah Mitchell",
+    tags: ["cash flow", "small business", "financial statements", "bookkeeping"],
+    published: true,
+    createdAt: "2026-12-02T08:00:00Z",
+    updatedAt: "2026-12-02T08:00:00Z",
+    content: `<p>A cash flow statement example makes the third financial statement finally click. Your profit and loss statement can show a healthy profit while your bank balance falls — and only the cash flow statement explains why. This worked example follows a small service business through one quarter, line by line, so you can see exactly where cash came from, where it went, and how the ending balance ties back to the bank statement.</p>
+<h2>What a cash flow statement example shows that profit does not</h2>
+<p>Profit is measured when you earn revenue and incur expenses. Cash is measured when money actually moves. A customer who pays 60 days late boosts this month's profit and does nothing for this month's bank account. Equipment bought in cash does the opposite: the bank balance drops at once, while the expense spreads across years of depreciation.</p>
+<p>That gap is why lenders, buyers, and careful owners read all three statements together. Our <a href="/blog/profit-and-loss-statement-example">profit and loss statement example</a> covers the earnings side with worked numbers, and the comparison of <a href="/blog/balance-sheet-vs-income-statement">balance sheet vs income statement</a> explains what each of those two reports proves. The cash flow statement completes the set by tracking actual money movement in three buckets: operating, investing, and financing activities.</p>
+<h2>The example business: one quarter in numbers</h2>
+<p>Meet a fictional but realistic design studio with a calendar quarter ending March 31. It starts the quarter with $12,400 in the bank. During the quarter it bills $96,000 of work, collects $81,500 from customers, pays $38,200 in wages, $9,600 in rent and software, $4,100 in taxes, buys a $7,800 workstation in cash, and repays $3,000 of a business loan. The owner also draws $6,000.</p>
+<p>On paper the studio earned a profit: $96,000 of revenue against roughly $61,700 of expenses once depreciation and other non-cash items are included. Yet the bank balance ends lower than the profit suggests, because $14,500 of billed work is still sitting in accounts receivable and $10,800 left the account for equipment and loan principal — neither of which reduces profit the way an expense does.</p>
+<figure><img src="/blog/cash-flow-statement-example-inline-1.webp" alt="cash flow statement example small business quarter — reviewing printed financial reports beside a laptop in a bright office" width="1200" height="800" loading="lazy" /><figcaption>Profit tells one story; cash tells the other</figcaption></figure>
+<h2>Reading the cash flow statement example section by section</h2>
+<p><strong>Operating activities.</strong> Start with net income of $34,300. Add back depreciation of $1,900, since no cash left the business for it. Subtract the $14,500 increase in accounts receivable, because revenue was recorded before cash arrived. Add the $2,300 increase in accounts payable, because expenses were recorded before they were paid. Net cash from operations: $24,000.</p>
+<p><strong>Investing activities.</strong> The workstation purchase is a $7,800 cash outflow. Nothing was sold, so net cash used in investing is negative $7,800. This section is where equipment, vehicles, and other long-lived assets appear — purchases that shape future capacity but do not hit the profit statement all at once.</p>
+<p><strong>Financing activities.</strong> Loan principal repaid: $3,000 out. Owner draws: $6,000 out. Net cash used in financing: negative $9,000. Interest on the loan, by contrast, already sits inside operating expenses; only the principal repayment belongs here.</p>
+<p>Add the three sections: $24,000 minus $7,800 minus $9,000 equals a $7,200 increase in cash. Beginning balance $12,400 plus $7,200 equals $19,600 — and that ending figure must match the March 31 bank statement balance after outstanding items. If it does not, something in the quarter is unrecorded.</p>
+<h2>How to build your own from bank statements</h2>
+<p>The fastest honest route starts with complete statement data. Convert each month's bank and credit card statements into a spreadsheet — the <a href="/bank-statement-to-excel">bank statement to Excel converter</a> extracts dates, descriptions, and amounts row by row — then categorize every line as operating, investing, or financing. Transfers between your own accounts cancel out and belong in none of the three sections.</p>
+<p>Two checks keep the exercise truthful. First, the converted totals must reconcile to each statement's opening and closing balances before you categorize anything; our <a href="/blog/cash-flow-statement">cash flow statement guide</a> covers the direct and indirect methods in more depth. Second, keep receivables and payables movements separate from cash lines, exactly as the example above does, or the statement will quietly double-count.</p>
+<figure><img src="/blog/cash-flow-statement-example-inline-2.webp" alt="cash flow statement example bank data check — matching spreadsheet totals to a printed bank statement at a desk" width="1200" height="800" loading="lazy" /><figcaption>The ending cash figure must tie to the bank statement</figcaption></figure>
+<h2>What owners should watch in this statement</h2>
+<p>Three patterns matter most. First, operating cash flow that trails net income quarter after quarter usually means customers are paying slower or inventory is absorbing cash. Second, heavy investing outflows are healthy only when operating cash can fund them without new debt. Third, financing inflows that repeatedly cover operating shortfalls are a warning sign, not a strategy.</p>
+<p>December is the right month to run this exercise for the full year, while statements and receipts are still easy to gather. Our <a href="/blog/year-end-bookkeeping-checklist">year-end bookkeeping checklist</a> sequences the close so the cash flow statement comes after reconciliations, not before them.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is included in a cash flow statement example?</h3>
+<p>Three sections — operating, investing, and financing activities — plus the beginning and ending cash balances. The ending balance must agree with the bank statement for the same date, which is what makes the statement verifiable.</p>
+<h3>How is cash flow different from profit?</h3>
+<p>Profit records revenue when earned and expenses when incurred. Cash flow records money when it moves. Late-paying customers, equipment purchases, loan principal, and depreciation all drive a wedge between the two numbers.</p>
+<h3>Can I build one from bank statements alone?</h3>
+<p>Mostly, yes. Converted bank and card statements give you every cash movement; you then add the non-cash adjustments — receivables, payables, depreciation — from your books. The statement is only as complete as the accounts you include, so cover every business account.</p>
+<h3>How often should a small business review cash flow?</h3>
+<p>Monthly for the bank balance itself, quarterly for the full statement. A quarterly review catches slow collections and overspending on equipment while both are still cheap to correct.</p>
+<p>Ready to build yours? Convert the quarter's statements with the <a href="/bank-statement-to-excel">Excel converter</a>, follow the <a href="/blog/cash-flow-statement">cash flow statement guide</a>, and check the <a href="/pricing">pricing plans</a> if you convert statements every month.</p>`,
+  },
+  {
+    id: "gen-2026-12-02-02",
+    slug: "1099-k-vs-1099-nec",
+    title: "1099 K vs 1099 NEC: Which Form Reports Your Income?",
+    excerpt:
+      "1099 K vs 1099 NEC explained: who files each form, why the totals differ from your deposits, and how to reconcile both against your bank statements.",
+    featureImage: "/blog/1099-k-vs-1099-nec.webp",
+    author: "James Park",
+    tags: ["1099", "1099-k", "1099-nec", "taxes"],
+    published: true,
+    createdAt: "2026-12-02T08:00:00Z",
+    updatedAt: "2026-12-02T08:00:00Z",
+    content: `<p>The 1099 K vs 1099 NEC question decides who reports your income in January — a payment platform or the business that paid you. Both forms report money you earned, but they come from different payers, cover different payment types, and follow different thresholds. Getting the distinction right prevents double-counting income and keeps your return consistent with what the IRS already received.</p>
+<h2>1099 K vs 1099 NEC: the one-sentence difference</h2>
+<p>Form 1099-NEC reports nonemployee compensation: a business paying a contractor for services. Form 1099-K reports payments settled through a payment network: a platform such as a marketplace, card processor, or payment app passing customer money to you. If a client pays your invoice by check or bank transfer, expect a 1099-NEC. If customers pay through a platform that settles the funds, expect a 1099-K.</p>
+<p>The two forms can both arrive for the same year of work. A freelancer might receive a 1099-NEC from a direct client and a 1099-K from a marketplace where other clients bought services. Neither form replaces the other; each covers its own payment channel. Our comparison of <a href="/blog/1099-nec-vs-1099-misc">1099-NEC vs 1099-MISC</a> covers the neighboring pair, and the <a href="/blog/1099-nec-form-2026">1099-NEC form guide</a> walks through that form box by box.</p>
+<h2>1099 K vs 1099 NEC: who files each form, and when</h2>
+<p>The payer files the 1099-NEC. Any business that paid a non-corporate contractor for services above the reporting threshold must furnish the form to the contractor and file it with the IRS by the January deadline — for 2026 payments, that date is February 1, 2027, because January 31 falls on a Sunday. The contractor's job starts earlier: the W-9 collected at onboarding supplies the name and taxpayer number that appear on the form.</p>
+<p>The payment settlement entity files the 1099-K. Card processors and third-party settlement organizations report the gross amount of payment transactions they settled for you, and furnish your copy by January 31. Gross means gross: the figure includes fees, refunds, and chargebacks that were later reversed, which is why the 1099-K total rarely matches the amount that landed in your bank account.</p>
+<figure><img src="/blog/1099-k-vs-1099-nec-inline-1.webp" alt="1099 k vs 1099 nec January tax forms — sorting contractor paperwork and payment reports on a home desk" width="1200" height="800" loading="lazy" /><figcaption>Different payers, different forms, same January mailbox</figcaption></figure>
+<h2>Why the totals never match your bank deposits</h2>
+<p>Three gaps explain almost every mismatch. First, platform fees: a $1,000 sale settled at $970 after fees still appears as $1,000 on the 1099-K, with the $30 fee claimed as a business expense on your return. Second, refunds and chargebacks processed in a later month reduce your bank balance without reducing the gross figure for the month of sale. Third, personal payments mixed into the same app account can inflate the gross total, which is one more reason to keep business and personal payment accounts separate.</p>
+<p>The 1099-NEC has its own mismatch pattern: it reports what the payer paid during the calendar year, which may differ from what you invoiced or what cleared before December 31. Reconciling both forms against your records is exactly what our <a href="/tools/1099-checker">1099 checker tool</a> is built for — feed it the totals from your books and compare them against each form before you file.</p>
+<h2>Reconciling both forms against your bank statements</h2>
+<p>Start from the money, not the forms. Convert the year's bank and platform payout statements into one spreadsheet — the <a href="/bank-statement-to-excel">bank statement to Excel converter</a> handles the statement side — and total receipts by payer and by platform. Then compare: direct-client totals should explain your 1099-NECs, platform gross totals should explain your 1099-Ks, and every difference should have a name — a fee, a refund, a December payment that settled in January.</p>
+<p>Report all of it. Income is taxable whether or not a form arrives, and the IRS matches the forms it received against your return. If a form is wrong, contact the filer for a corrected copy and keep your reconciliation worksheet with your tax records; the worksheet is your evidence if a notice arrives. The <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a> shows how to get statement data into a file you can filter by payer for exactly this comparison.</p>
+<figure><img src="/blog/1099-k-vs-1099-nec-inline-2.webp" alt="1099 k vs 1099 nec reconciliation check — comparing tax form totals with bank deposit records in a spreadsheet" width="1200" height="800" loading="lazy" /><figcaption>Every difference between forms and deposits needs a name</figcaption></figure>
+<h2>Which form should you expect?</h2>
+<p>Expect a 1099-NEC when a business hired you directly for services and paid you outside a settlement platform. Expect a 1099-K when customers paid through card processors, marketplaces, or payment apps that settle funds to you. Expect both when you work through both channels — and expect neither to be the full story of your income, because cash, checks from individuals, and payments below reporting thresholds still count as income on your return.</p>
+<p>One more timing note: thresholds and rules for these forms have shifted in recent years, so verify the current year's figures against IRS guidance before relying on any single number. The channel distinction above, however, is stable: payer-reported services income on the NEC, platform-settled gross payments on the K.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is the difference between 1099 K vs 1099 NEC?</h3>
+<p>The 1099-NEC comes from a business that paid you directly for services. The 1099-K comes from a payment platform or card processor that settled customer payments to you, reported gross before fees and refunds.</p>
+<h3>Can I receive both forms for the same income?</h3>
+<p>Occasionally, when a payer and a platform both report overlapping payments. If that happens, report the income once, keep records showing the overlap, and ask the filer for a correction where possible.</p>
+<h3>Why is my 1099-K higher than my bank deposits?</h3>
+<p>Because it reports gross settled amounts. Platform fees, refunds, chargebacks, and payments that settled in a different month all sit between the gross figure and your net deposits.</p>
+<h3>What if a form never arrives?</h3>
+<p>Report the income anyway. The absence of a form does not remove the tax obligation, and your own bank records are the source of truth for your return.</p>
+<p>Getting ready for January? Total your payouts from converted statements with the <a href="/bank-statement-to-excel">Excel converter</a>, run the comparison in the <a href="/tools/1099-checker">1099 checker</a>, and check the <a href="/pricing">pricing plans</a> for year-end statement batches.</p>`,
+  },
+  {
+    id: "gen-2026-12-02-03",
+    slug: "bank-reconciliation-statement",
+    title: "Bank Reconciliation Statement: How to Prepare One Monthly",
+    excerpt:
+      "Learn how to prepare a bank reconciliation statement step by step, with a worked example and fixes for the differences that stop your books from agreeing.",
+    featureImage: "/blog/bank-reconciliation-statement.webp",
+    author: "David Chen, CPA",
+    tags: ["bank reconciliation", "bookkeeping", "accounting", "how-to"],
+    published: true,
+    createdAt: "2026-12-02T08:00:00Z",
+    updatedAt: "2026-12-02T08:00:00Z",
+    content: `<p>A bank reconciliation statement is the document that proves your books and your bank agree. It lists the bank balance, adds deposits the bank has not recorded yet, subtracts checks and payments still outstanding, and arrives at the adjusted balance that must equal your cash account. Done monthly, it catches errors while they are small; skipped, it lets small errors compound into a year-end mystery.</p>
+<h2>What a bank reconciliation statement contains</h2>
+<p>Every version of this document has the same skeleton. Start with the balance on the bank statement at month end. Add deposits in transit — money recorded in your books that the bank has not credited yet. Subtract outstanding checks and payments — money recorded in your books that the bank has not cleared. The result is the adjusted bank balance.</p>
+<p>The other half starts with your book balance, then adjusts for items the bank knows about first: bank service charges, interest earned, direct debits, and any recording errors you find along the way. When both adjusted balances match, the account reconciles. When they do not, the difference is a specific, findable error — never a rounding mystery to force into a suspense account.</p>
+<h2>How to prepare one, step by step</h2>
+<p><strong>Step 1: Gather both records.</strong> You need the bank statement for the month and your cash account detail for the same period. If the statement arrives as a PDF, convert it first: the <a href="/bank-statement-to-excel">bank statement to Excel converter</a> produces the transaction rows in a spreadsheet you can sort, filter, and tick off against your books.</p>
+<p><strong>Step 2: Tick off matching items.</strong> Work through the statement line by line, marking each transaction that appears in both records for the same amount. Most lines match in seconds. What remains unticked on each side is the entire substance of the reconciliation.</p>
+<p><strong>Step 3: List the timing differences.</strong> Deposits in transit and outstanding payments go on the statement with dates and amounts. Anything older than one cycle deserves investigation — an outstanding check from three months ago usually means a lost payment or a duplicate recording.</p>
+<p><strong>Step 4: Record bank-first items and errors.</strong> Service charges, interest, and direct debits get journal entries in your books. Transposed digits and duplicated entries get corrected at the source. Our <a href="/guides/bank-statement-reconciliation-accountants">bank statement reconciliation guide for accountants</a> covers the professional workflow, and the <a href="/tools/reconciliation-finder">reconciliation finder tool</a> helps hunt a stubborn difference by amount.</p>
+<figure><img src="/blog/bank-reconciliation-statement-inline-1.webp" alt="bank reconciliation statement month end check — ticking off statement lines against accounting records at a desk" width="1200" height="800" loading="lazy" /><figcaption>Tick off matches first; the leftovers are the reconciliation</figcaption></figure>
+<h2>Bank reconciliation statement: a short worked example</h2>
+<p>Suppose the March bank statement shows $18,240. A $1,150 deposit recorded on March 31 has not reached the bank. Two payments are outstanding: $640 and $210. Adjusted bank balance: $18,240 plus $1,150 minus $850 equals $18,540.</p>
+<p>Your books show $18,585 before adjustments. The statement reveals a $25 service charge and $10 of interest you had not recorded, plus a $30 check recorded as $60. Adjusted book balance: $18,585 minus $25 plus $10 minus $30 equals $18,540. Both sides agree, every adjustment is documented, and April starts from a proven balance.</p>
+<h2>Common reasons the two sides refuse to agree</h2>
+<p><strong>Duplicate recordings.</strong> The same payment entered twice — once manually, once from a bank feed — is the most frequent culprit. Search your records for the exact difference amount; duplicates often equal it precisely.</p>
+<p><strong>Transposed or mistyped amounts.</strong> A $540 payment recorded as $450 leaves a $90 difference, divisible by nine — the classic fingerprint of a digit transposition. Divide any stubborn difference by nine before hunting further.</p>
+<p><strong>Missing bank-first items.</strong> Subscription debits, loan payments, and bank fees that never passed through your entry screen. The statement is the source of truth for these; record them monthly instead of discovering twelve at year end. Our explainer on <a href="/blog/how-to-read-a-bank-statement">how to read a bank statement</a> shows where these charges hide on common layouts.</p>
+<figure><img src="/blog/bank-reconciliation-statement-inline-2.webp" alt="bank reconciliation statement difference hunt — searching spreadsheet records for a mismatched amount beside a calculator" width="1200" height="800" loading="lazy" /><figcaption>A difference divisible by nine usually means transposed digits</figcaption></figure>
+<h2>How often to reconcile, and what to keep</h2>
+<p>Monthly, for every bank and credit card account, as soon as the statement closes. File each month's reconciliation statement with the bank statement it proves; together they form the audit trail lenders and tax preparers ask for. December's reconciliation matters most — it sets the opening balance for the new year and feeds the year-end close directly, which is why it sits near the top of our <a href="/blog/year-end-bookkeeping-checklist">year-end bookkeeping checklist</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is a bank reconciliation statement?</h3>
+<p>It is a document that adjusts both the bank statement balance and your book balance for timing differences and errors until the two agree, proving your cash records are complete and accurate for the period.</p>
+<h3>What goes on the bank side versus the book side?</h3>
+<p>The bank side lists deposits in transit and outstanding payments. The book side lists bank charges, interest, direct debits, and corrections to recording errors found during the process.</p>
+<h3>What if the adjusted balances still differ?</h3>
+<p>Search for the exact difference amount in your records, check for duplicates, and test whether the difference divides by nine. Work backward from the most recent transactions — errors cluster near period boundaries.</p>
+<h3>Do I need one for credit card accounts too?</h3>
+<p>Yes. Card accounts reconcile the same way against the card statement, and skipping them is how card balances drift away from the issuer's records unnoticed.</p>
+<p>Ready to reconcile this month? Convert the statement with the <a href="/bank-statement-to-excel">Excel converter</a>, follow the <a href="/guides/bank-statement-reconciliation-accountants">reconciliation guide</a>, and check the <a href="/pricing">pricing plans</a> if you reconcile several accounts monthly.</p>`,
+  },
+  {
+    id: "gen-2026-12-02-04",
+    slug: "bsp-financial-group-limited-statements-for-tax-filing",
+    title: "BSP Financial Group Limited Statement for Tax Filing Guide",
+    excerpt:
+      "Prepare your BSP Financial Group Limited bank statement for tax filing: download the full year, convert to Excel, categorize, and reconcile for your accountant.",
+    featureImage: "/blog/bsp-financial-group-limited-statements-for-tax-filing.webp",
+    author: "Sarah Mitchell",
+    tags: ["bsp financial group limited", "tax filing", "bank statement", "how-to"],
+    published: true,
+    createdAt: "2026-12-02T08:00:00Z",
+    updatedAt: "2026-12-02T08:00:00Z",
+    content: `<p>Your BSP Financial Group Limited bank statement for tax filing is the document your accountant will ask for first — and the one that takes longest to prepare if you leave it to filing week. This guide shows how to gather a full year of BSP Financial Group Limited statements, convert them into clean spreadsheet data, and organize the result so tax filing becomes a review exercise instead of a reconstruction project.</p>
+<h2>Why tax filing starts with the bank statement</h2>
+<p>Every number on a business tax return traces back to money that moved through a bank account. Revenue, deductible expenses, loan payments, and owner draws all leave a trail on the statement. When the statement data is complete and categorized, the return is arithmetic. When it is scattered across twelve PDFs and a shoebox of receipts, the return is guesswork — and guesswork is what triggers follow-up questions.</p>
+<p>Tax preparers work from statements because statements are independent evidence. Unlike a summary you typed yourself, the bank's own record shows dates, payees, and amounts exactly as they cleared. Converting that record into spreadsheet rows preserves the evidence while making it sortable, filterable, and totalable by category.</p>
+<h2>Step 1: Download a full year of statements</h2>
+<p>Log in to your BSP Financial Group Limited internet or mobile banking and download the monthly statement PDF for every month of the tax year — all twelve, including quiet months with few transactions. Download the digital PDF the bank generated, never a photo or scan of a printed statement: digital files carry real text that converts exactly, while scans rely on character recognition and introduce errors in amounts.</p>
+<p>Check each file opens before you move on, and note any month the bank split into multiple files. Save everything into one clearly named folder, for example <em>bsp-tax-2026</em>, with the month in each filename. Ten minutes of naming now saves an hour of hunting later.</p>
+<h2>Step 2: Convert each statement to Excel or CSV</h2>
+<p>Upload each PDF on the <a href="/banks/bsp-financial-group-limited">BSP Financial Group Limited converter page</a> and download the spreadsheet version. Excel suits the review work ahead — sorting by payee, filtering by amount, totaling by category. CSV suits direct import into accounting software if your books live there. Either way, the converter extracts the statement's own transaction table: dates, descriptions, amounts, and the running balance where the statement prints it.</p>
+<p>Convert one month at a time and verify each file before moving to the next. The converted opening and closing balances must match the statement PDF exactly; matching balances prove the full table converted. If a long payee name wrapped across two lines in the PDF, a quick scan confirms each transaction landed on a single row. The <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a> explains the column formats accounting tools expect.</p>
+<figure><img src="/blog/bsp-financial-group-limited-statements-for-tax-filing-inline-1.webp" alt="BSP Financial Group Limited bank statement for tax filing — organizing a year of printed statements into a folder at a desk" width="1200" height="800" loading="lazy" /><figcaption>Twelve months, one folder, no filing-week scramble</figcaption></figure>
+<h2>Step 3: Categorize for the return</h2>
+<p>With twelve monthly spreadsheets in hand, combine them into one year file and add a category column. Work payee by payee: rent, wages, software, fuel, professional fees, loan interest, owner draws, tax payments. Transfers between your own accounts get their own label so they never inflate revenue or expenses.</p>
+<p>Two categories deserve special care. Loan payments split into interest (usually deductible) and principal (not an expense) — the statement alone may not show the split, so pair it with the loan schedule. And personal spending that ran through the business account must be labeled honestly as drawings, not buried in office expenses. Our explainer on <a href="/blog/how-to-read-a-bank-statement">how to read a bank statement</a> shows where balances, charges, and date ranges sit on common layouts while you work.</p>
+<h2>Step 4: Reconcile and package for your accountant</h2>
+<p>Total each category and tie the year's net movement back to the statements: opening balance plus total credits minus total debits must equal the closing balance. That single check proves nothing was dropped or double-counted across the twelve conversions. Then package the deliverable: the twelve original PDFs, the combined categorized spreadsheet, and a one-page summary of category totals.</p>
+<p>Accountants charge for reconstruction time, not for review time. A reconciled, categorized package turns a billable cleanup into a short review — and it is exactly the evidence trail that supports the return if questions come later. If you keep books in accounting software, the <a href="/guides/import-bank-statement-to-quickbooks">QuickBooks import guide</a> shows how the same CSV files load there instead.</p>
+<figure><img src="/blog/bsp-financial-group-limited-statements-for-tax-filing-inline-2.webp" alt="BSP Financial Group Limited statement tax categories — totaling categorized spreadsheet rows against the printed statement" width="1200" height="800" loading="lazy" /><figcaption>Category totals that tie to the bank balance</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>How do I prepare my BSP Financial Group Limited bank statement for tax filing?</h3>
+<p>Download all twelve monthly PDFs, convert each to Excel or CSV, verify the balances match, combine the year into one categorized spreadsheet, and reconcile the totals back to the statements before handing the package to your accountant.</p>
+<h3>How many months of statements does tax filing need?</h3>
+<p>The full tax year — every month the account was open, including months with no activity. Gaps force your accountant to reconstruct missing periods from secondary evidence, which costs time and weakens the file.</p>
+<h3>Excel or CSV for tax work?</h3>
+<p>Excel for reviewing, sorting, and totaling by category. CSV for importing into accounting software. Many filers produce both from the same PDFs: CSV into the books, Excel as the review copy.</p>
+<h3>What if a statement month is missing?</h3>
+<p>Re-download it from internet banking first; most banks keep several years available. If a month is genuinely unavailable, request a duplicate from BSP Financial Group Limited support and note the gap in your summary so your accountant knows the record is incomplete.</p>
+<p>Ready to prepare your BSP Financial Group Limited statements? Start on the <a href="/banks/bsp-financial-group-limited">BSP Financial Group Limited page</a>, review the rows with the <a href="/bank-statement-to-excel">Excel converter</a>, and check the <a href="/pricing">pricing plans</a> for a full year of statements.</p>`,
+  },
+  {
+    id: "gen-2026-12-02-05",
+    slug: "bunq-statements-for-tax-filing",
+    title: "Bunq Bank Statement for Tax Filing: Step-by-Step Guide",
+    excerpt:
+      "Prepare your Bunq bank statement for tax filing across every sub-account: export the year, convert to Excel, label transfers, categorize, and reconcile.",
+    featureImage: "/blog/bunq-statements-for-tax-filing.webp",
+    author: "James Park",
+    tags: ["bunq", "tax filing", "bank statement", "how-to"],
+    published: true,
+    createdAt: "2026-12-02T08:00:00Z",
+    updatedAt: "2026-12-02T08:00:00Z",
+    content: `<p>Preparing your Bunq bank statement for tax filing takes one focused hour if you do it in the right order: download the full year, convert it to spreadsheet data, categorize it, and reconcile it. This guide walks through each step for Bunq accounts, including the multi-currency and sub-account details that make app-based banking statements slightly different from traditional ones.</p>
+<h2>Why app-bank statements need a little extra care</h2>
+<p>Bunq organizes money the way its users think: multiple sub-accounts for different purposes, instant payments between them, and activity spread across currencies if you use them. That structure is convenient all year and slightly treacherous at tax time, because the same money can appear in two sub-account statements as it moves — and a careless total counts it twice.</p>
+<p>The fix is method, not effort. Treat every sub-account as its own statement series, convert each one separately, and label internal transfers explicitly before any totals are computed. Done that way, a Bunq year-end package is as clean as any traditional bank's — cleaner, in fact, because the digital records are complete and consistently formatted.</p>
+<h2>Step 1: Export a full year from every sub-account</h2>
+<p>Open the Bunq app or web interface and export the statement PDF for each month of the tax year, for every sub-account that held business money. Include quiet sub-accounts too; an empty month still proves the balance carried forward. Save the files into one folder with the sub-account and month in each filename, for example <em>bunq-main-2026-03.pdf</em>.</p>
+<p>Always use the bank-generated digital PDF rather than screenshots or photos of the app. The PDF carries the official transaction table with real text; screenshots crop, reorder, and defeat conversion. If a month is missing from the export list, check whether the sub-account existed then — a gap with an explanation is fine, an unexplained gap is not.</p>
+<h2>Step 2: Convert each statement to Excel or CSV</h2>
+<p>Upload each PDF on the <a href="/banks/bunq">Bunq converter page</a> and download the spreadsheet version. Excel is the right choice for the categorization work ahead; CSV is right if the data is headed into accounting software. The converter reads the statement's own table — dates, descriptions, amounts, and running balances where printed — so what you review is the bank's record, not a retyped copy.</p>
+<p>Verify every converted file against its PDF before continuing: opening and closing balances must match to the cent. With several sub-accounts, do this per account, not in aggregate — an aggregate check can hide two offsetting errors. The <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a> covers the formats accounting tools expect if you import instead of reviewing in Excel.</p>
+<figure><img src="/blog/bunq-statements-for-tax-filing-inline-1.webp" alt="Bunq bank statement for tax filing export — checking app banking statements on a phone beside a laptop at home" width="1200" height="800" loading="lazy" /><figcaption>Every sub-account, every month, one folder</figcaption></figure>
+<h2>Step 3: Label transfers, then categorize</h2>
+<p>Combine the monthly files per sub-account, then bring the sub-accounts together into one year workbook with an account column. Before categorizing anything, find the internal transfers: money moved between your own Bunq sub-accounts appears as a debit in one and a credit in another. Label both sides as transfers so they cancel out of revenue and expense totals.</p>
+<p>Now categorize what remains — client income, software, travel, professional fees, tax payments, owner draws. If you hold balances in more than one currency, keep each currency's rows in their original amounts and note the conversion rate your tax rules require rather than mixing converted and unconverted figures in one column. Our explainer on <a href="/blog/how-to-read-a-bank-statement">how to read a bank statement</a> helps locate balances and charges on unfamiliar layouts while you sort.</p>
+<h2>Step 4: Reconcile per account and package the year</h2>
+<p>For each sub-account, prove the year: opening balance plus credits minus debits equals closing balance, with internal transfers netting to zero across accounts. Then total the categories for the return. The package for your accountant is the original PDFs, the combined categorized workbook, and a short summary listing each sub-account, its opening and closing balances, and the category totals.</p>
+<p>That package answers the three questions every tax preparer asks — is the record complete, do the totals tie to the bank, and what is each category made of — before they are asked. If your books live in QuickBooks, the <a href="/guides/import-bank-statement-to-quickbooks">QuickBooks import guide</a> shows how the same files load there, sub-account by sub-account.</p>
+<figure><img src="/blog/bunq-statements-for-tax-filing-inline-2.webp" alt="Bunq statement tax filing reconciliation — verifying sub-account totals in a spreadsheet against printed statements" width="1200" height="800" loading="lazy" /><figcaption>Internal transfers labeled first, totals second</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>How do I prepare my Bunq bank statement for tax filing?</h3>
+<p>Export every month for every business sub-account, convert each PDF to Excel or CSV, verify balances per account, label internal transfers, categorize the rest, and reconcile each sub-account's year before packaging the PDFs and workbook for your accountant.</p>
+<h3>Do internal transfers between Bunq sub-accounts count as income?</h3>
+<p>No. Moving your own money between sub-accounts is neither income nor expense. Label both sides as transfers so they cancel out; only money entering or leaving your Bunq accounts entirely affects the return.</p>
+<h3>What about multiple currencies?</h3>
+<p>Keep each currency's transactions in their original amounts in the workbook, with the currency noted per account. Apply your tax authority's conversion rules at the summary stage rather than rewriting the underlying rows.</p>
+<h3>Excel or CSV for a Bunq tax package?</h3>
+<p>Excel for review and categorization across sub-accounts. CSV per sub-account for importing into accounting software. Producing both from the same PDFs takes minutes and covers either workflow.</p>
+<p>Ready to prepare your Bunq statements? Start on the <a href="/banks/bunq">Bunq page</a>, review the rows with the <a href="/bank-statement-to-excel">Excel converter</a>, and check the <a href="/pricing">pricing plans</a> for a full year across sub-accounts.</p>`,
+  },
 ];
