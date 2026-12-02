@@ -2,7 +2,7 @@
 
 import { useState } from"react";
 import { Check, ArrowRight, AlertTriangle, Loader2, CheckCircle2 } from"lucide-react";
-import { RazorpayCheckout } from"@/components/payment/RazorpayCheckout";
+import { CreemCheckout } from "@/components/payment/CreemCheckout";
 import type { SubTier } from"@/types/billing";
 import { useRouter } from"next/navigation";
 
@@ -237,7 +237,7 @@ export function PricingSection({ currentTier, onTierChange }: PricingSectionProp
                       Current plan
                     </button>
                   ) : !activePlan ? null : (
-                    <RazorpayCheckout
+                    <CreemCheckout
                       plan={activePlan}
                       label={plan.cta}
                       amountUSD={activeAmount}
@@ -322,7 +322,7 @@ export function PricingSection({ currentTier, onTierChange }: PricingSectionProp
                   Free
                 </button>
               ) : (
-                <RazorpayCheckout
+                <CreemCheckout
                   plan={activePlan}
                   label={plan.cta}
                   amountUSD={activeAmount}
