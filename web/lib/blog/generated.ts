@@ -6567,4 +6567,220 @@ export const GENERATED_POSTS: BlogPost[] = [
 <p>Excel for review and categorization across sub-accounts. CSV per sub-account for importing into accounting software. Producing both from the same PDFs takes minutes and covers either workflow.</p>
 <p>Ready to prepare your Bunq statements? Start on the <a href="/banks/bunq">Bunq page</a>, review the rows with the <a href="/bank-statement-to-excel">Excel converter</a>, and check the <a href="/pricing">pricing plans</a> for a full year across sub-accounts.</p>`,
   },
+  {
+    id: "gen-2026-12-03-01",
+    slug: "bonus-depreciation-2026",
+    title: "Bonus Depreciation 2026: The 100% Write-Off Is Back",
+    excerpt:
+      "Bonus depreciation 2026 is back at 100% for good. See the new Section 179 limits, what qualifies, the December 31 deadline, and how to track it in your books.",
+    featureImage: "/blog/bonus-depreciation-2026.webp",
+    author: "David Chen, CPA",
+    tags: ["bonus depreciation", "section 179", "small business taxes", "2026"],
+    published: true,
+    createdAt: "2026-12-03T08:00:00Z",
+    updatedAt: "2026-12-03T08:00:00Z",
+    content: `<p>If you bought equipment for your business this year, bonus depreciation 2026 is the tax break you need to understand before December 31. The One Big Beautiful Bill Act, signed July 4, 2025, permanently restored the 100% first-year write-off for qualifying property — reversing the phase-down that would have dropped the rate to 20% this year and zero in 2027. For small businesses, that means a machine, vehicle, or computer system placed in service this year can be deducted in full on your 2026 return instead of being spread over five or seven years.</p>
+<p>This guide explains what changed, what property qualifies, how the write-off stacks with Section 179, and how to keep the paperwork straight so the deduction survives an IRS review.</p>
+<h2>What changed for bonus depreciation 2026</h2>
+<p>Three things matter. First, the rate is 100% again — and this time it is permanent, with no sunset date in the statute. Second, the 100% rate applies to qualified property <strong>acquired after January 19, 2025</strong>. That acquisition date is the whole game: equipment bought under a written binding contract signed before January 20, 2025 does not qualify for the restored rate, even if it was delivered later. Third, the IRS confirmed in Notice 2026-11 that the existing bonus depreciation regulations generally carry forward, so the familiar rules on qualified used property and binding contracts still apply.</p>
+<p>Section 179 got bigger at the same time. For tax years beginning in 2026, the maximum Section 179 deduction is <strong>$2,560,000</strong>, and it phases out dollar for dollar once qualifying purchases exceed <strong>$4,090,000</strong> (IRS Revenue Procedure 2025-32). The special cap for SUVs is $32,000. Between the two provisions, most small and mid-size businesses can now expense essentially every equipment purchase in the year it is placed in service.</p>
+<figure><img src="/blog/bonus-depreciation-2026-inline-1.webp" alt="bonus depreciation 2026 — worker signing a delivery receipt beside new boxed equipment" width="1200" height="800" loading="lazy" /><figcaption>The deduction starts the day the equipment is ready to use</figcaption></figure>
+<h2>What property qualifies for the 100% write-off</h2>
+<p>Qualified property is mostly tangible personal property with a MACRS recovery period of 20 years or less: machinery, equipment, furniture, fixtures, computers, and off-the-shelf software. Used property can qualify too, as long as you did not use it before and it meets the acquisition rules. The new law also added a separate 100% deduction for qualified production property — certain nonresidential real property used in manufacturing, agricultural, or chemical production — though that is aimed at larger operations.</p>
+<p>Vehicles carry extra strings. A vehicle must be used more than 50% for business to qualify for either Section 179 or bonus depreciation, passenger cars have annual depreciation caps, and heavy SUVs and trucks have their own limits. If you claim a vehicle, keep a contemporaneous mileage log — a log reconstructed at tax time is exactly what auditors discount.</p>
+<h2>Bonus depreciation 2026 vs. Section 179: which do you take first?</h2>
+<p>The two provisions are not interchangeable. Section 179 is an election with a dollar cap, and it cannot exceed your taxable business income — any excess carries forward. Bonus depreciation has no dollar cap and no income limit, so it can create or deepen a net operating loss. Section 179 also covers some property bonus does not, notably certain roofs, HVAC, fire protection, and security improvements to nonresidential real property.</p>
+<p>The standard stacking order is simple: take Section 179 first, up to its limits and your taxable income, then take bonus depreciation on the remaining basis. For most profitable small businesses buying ordinary equipment, that combination writes off the full purchase price in year one. If your state does not conform — California allows no bonus depreciation and only $25,000 of Section 179 — expect a state add-back and separate asset records.</p>
+<h2>The December 31 deadline most owners miss</h2>
+<p>The deduction belongs to the year the property is <strong>placed in service</strong> — ready and available for its specific use — not the year you order it or pay for it. A machine ordered in November but installed and running on January 5 is a 2027 deduction. If you want a 2026 write-off, the equipment has to be set up and usable by December 31, and you should keep the delivery receipt, installation photos, and first-use records to prove it.</p>
+<p>This is also where year-end planning earns its keep. If you were already going to buy equipment in early 2027, pulling the purchase into December can move a large deduction into 2026 — but only buy what the business actually needs. A deduction is worth your marginal tax rate on the purchase price; spending a dollar to save thirty cents is still spending a dollar. Our <a href="/blog/year-end-tax-planning-2026">year-end tax planning guide</a> covers the other moves worth making before the calendar flips.</p>
+<figure><img src="/blog/bonus-depreciation-2026-inline-2.webp" alt="bonus depreciation 2026 — bookkeeper reviewing equipment invoices beside a laptop" width="1200" height="800" loading="lazy" /><figcaption>Clean purchase records make the deduction audit-proof</figcaption></figure>
+<h2>How to track equipment purchases in your books</h2>
+<p>The write-off is only as good as your records. For every asset, keep the invoice or bill of sale, proof of payment, the placed-in-service date, and the business-use percentage if it is mixed-use. In your accounting software, record the purchase in a fixed-asset account rather than burying it in a general expense category, so your CPA can find every 2026 addition in one report.</p>
+<p>If your equipment payments are scattered across bank and credit card statements, pull them together now instead of in April. Converting your statements to a spreadsheet lets you search a full year of transactions for equipment vendors in minutes — our <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a> shows the workflow, and the converted file doubles as backup documentation for the return. If a big write-off changes your quarterly payments, revisit your <a href="/blog/estimated-tax-payments-2026">estimated tax payments for 2026</a> before the January 15 deadline.</p>
+<h2>Frequently asked questions</h2>
+<h3>Is bonus depreciation 2026 really 100% again?</h3>
+<p>Yes. The One Big Beautiful Bill Act permanently restored 100% bonus depreciation for qualified property acquired after January 19, 2025. There is no phase-down schedule and no sunset date in the current law.</p>
+<h3>What is the Section 179 limit for 2026?</h3>
+<p>For tax years beginning in 2026, the Section 179 deduction limit is $2,560,000, phasing out once qualifying purchases exceed $4,090,000, per IRS Revenue Procedure 2025-32. The SUV sub-limit is $32,000.</p>
+<h3>Can I claim the write-off if I financed the equipment?</h3>
+<p>Generally yes. Financing does not stop you from deducting the full cost basis in the year the asset is placed in service; the loan payments themselves are not the deduction — the asset's cost is. Keep the loan agreement with your purchase records.</p>
+<h3>What if my business shows a loss this year?</h3>
+<p>Bonus depreciation can create or increase a net operating loss, which may carry forward. Section 179 cannot exceed taxable business income, so the excess carries forward instead. Run the numbers with your CPA before electing out of bonus depreciation.</p>
+<h3>Does my state follow the federal rules?</h3>
+<p>Not always. California, for example, does not conform to bonus depreciation and caps Section 179 at $25,000. Check your state's conformity before assuming the federal write-off flows through.</p>
+<p>Planning a year-end equipment purchase? Get your statements organized first — <a href="/">convert your bank statement PDF to Excel</a> free, find every equipment payment, and walk into tax season with the paperwork already done.</p>`,
+  },
+  {
+    id: "gen-2026-12-03-02",
+    slug: "irs-iris-system",
+    title: "IRS IRIS System: How to E-File 1099 Forms Fast in 2027",
+    excerpt:
+      "The IRS IRIS system replaces FIRE for 2026 information returns. Learn who must e-file, how to set up your account, and how to prep contractor totals fast.",
+    featureImage: "/blog/irs-iris-system.webp",
+    author: "Sarah Mitchell",
+    tags: ["irs iris", "1099 e-file", "information returns", "2027 filing"],
+    published: true,
+    createdAt: "2026-12-03T08:00:00Z",
+    updatedAt: "2026-12-03T08:00:00Z",
+    content: `<p>The IRS IRIS system is now the only way to e-file information returns for tax year 2026, and if your business pays contractors, January is closer than it looks. IRIS — the Information Returns Intake System — replaces the legacy FIRE system, which the IRS is retiring after its year-end 2026 shutdown. If you have filed 1099s through FIRE for years, your login, your file format, and your January routine all change this filing season.</p>
+<p>This guide explains what IRIS is, who is required to use it, and how to get your contractor payment records ready before the January 31 deadline.</p>
+<h2>What is the IRS IRIS system?</h2>
+<p>IRIS is the IRS's modern intake platform for information returns — Forms 1099-NEC, 1099-MISC, W-2, and the rest of the 1099 family. For tax year 2026 returns filed in early 2027, IRIS is the <strong>only</strong> electronic intake system. The old FIRE system (Filing Information Returns Electronically) will no longer accept current-year, prior-year, or corrected submissions after its shutdown at the end of 2026.</p>
+<p>IRIS offers two filing paths: a web portal where you can key in returns one at a time or upload them in bulk, and an application-to-application (A2A) channel that tax software uses to transmit files directly. Most small businesses will use the portal or their existing payroll and accounting software, which is being updated to transmit through IRIS behind the scenes.</p>
+<figure><img src="/blog/irs-iris-system-inline-1.webp" alt="IRS IRIS system — accountant reviewing contractor payment records at a desk" width="1200" height="800" loading="lazy" /><figcaption>January filing starts with clean payment records</figcaption></figure>
+<h2>Who must e-file through the IRS IRIS system?</h2>
+<p>The electronic filing mandate did not change with the new system: businesses required to file <strong>10 or more information returns in aggregate</strong> must e-file. That count combines every form type — W-2s and all 1099 variants together — so a business with six contractors and five employees is already over the line. Paper filing remains an option only below that threshold, and even then the IRS encourages e-filing for faster error feedback.</p>
+<p>Remember that the reporting threshold itself changed for 2026 payments. Form 1099-NEC is now required when you pay a nonemployee service provider <strong>$2,000 or more</strong> during 2026, up from $600 — our breakdown of the <a href="/blog/1099-nec-filing-threshold-2026">1099-NEC filing threshold for 2026</a> covers which payment categories kept the old limits. Fewer forms may be due, but the ones that are due go through IRIS.</p>
+<h2>How to get ready before January</h2>
+<p><strong>Step 1 — Set up access early.</strong> IRIS uses the IRS's modern sign-in with identity verification, which can take time if your account needs review. Do not leave this until the last week of January; create and test your access in December while support queues are short.</p>
+<p><strong>Step 2 — Confirm your software path.</strong> If you file through QuickBooks, Xero, or a payroll provider, confirm the vendor supports IRIS transmission for the 2027 filing season and note any new setup steps, like re-authorizing your transmitter credentials.</p>
+<p><strong>Step 3 — Clean up contractor records.</strong> You need a correct legal name and taxpayer identification number for every payee, which means a signed <a href="/blog/w9-form">Form W-9</a> on file for each contractor. Missing or mismatched TINs are the top cause of IRS notices, and January is the worst time to chase them.</p>
+<h2>Finding contractor payment totals from bank statements</h2>
+<p>The hardest part of 1099 season is rarely the filing — it is proving how much you paid each contractor across twelve months of bank and card activity. With the threshold now at $2,000, you also need to know who crossed it and who did not, which means accurate per-payee totals, not estimates.</p>
+<p>The reliable method is to convert a full year of business bank statements into spreadsheet data, filter by payee, and sum each contractor's payments. That gives you a defensible total for every 1099 and a clean workpaper trail if the IRS ever asks. It also catches the payments that slipped past your accounting software — the check written from a personal account, the app payment nobody categorized. Then match the totals against your books before anything is transmitted, and keep the <a href="/blog/1099-deadline-2027">1099 deadlines for 2027</a> in view: recipient copies and IRS filing for 1099-NEC are due January 31, 2027, which falls on a Sunday, pushing the deadline to the next business day.</p>
+<figure><img src="/blog/irs-iris-system-inline-2.webp" alt="IRS IRIS system — desk calendar and tax forms under a lamp in January" width="1200" height="800" loading="lazy" /><figcaption>Set up IRIS access in December, not deadline week</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>Is the IRS IRIS system replacing FIRE completely?</h3>
+<p>Yes. For tax year 2026 information returns, IRIS is the only electronic intake system. FIRE stops accepting submissions after its year-end 2026 shutdown, including prior-year and corrected returns.</p>
+<h3>Do I have to e-file if I only have a few contractors?</h3>
+<p>Only if your total information returns reach 10 or more across all form types combined, counting W-2s and every 1099 variant. Below that, paper filing is still allowed, though e-filing gives faster confirmation.</p>
+<h3>Does the $2,000 threshold mean fewer 1099s through IRIS?</h3>
+<p>For many small businesses, yes — contractors paid under $2,000 in 2026 generally do not need a 1099-NEC. The income is still taxable to the contractor, and categories like royalties ($10) and attorney gross proceeds ($600) kept their old thresholds.</p>
+<h3>Can my accounting software file through IRIS for me?</h3>
+<p>Most major platforms transmit through the IRIS application-to-application channel. Confirm with your vendor that IRIS support is live for the 2027 season and complete any re-authorization steps in December.</p>
+<h3>What if I discover an error after filing?</h3>
+<p>Corrected returns also go through IRIS. File the correction as soon as you find the error, and furnish a corrected copy to the recipient — prompt corrections reduce penalty exposure.</p>
+<p>Getting ready for 1099 season? Start with the numbers: <a href="/">convert your bank statements to Excel</a> free, total every contractor's 2026 payments, and file through IRIS with totals you can defend.</p>`,
+  },
+  {
+    id: "gen-2026-12-03-03",
+    slug: "accounts-receivable-aging-report",
+    title: "Accounts Receivable Aging Report: How to Read Yours",
+    excerpt:
+      "An accounts receivable aging report shows who owes you money and how late it is. Learn the buckets, DSO, and a follow-up routine that gets invoices paid.",
+    featureImage: "/blog/accounts-receivable-aging-report.webp",
+    author: "James Park",
+    tags: ["accounts receivable", "aging report", "cash flow", "bookkeeping"],
+    published: true,
+    createdAt: "2026-12-03T08:00:00Z",
+    updatedAt: "2026-12-03T08:00:00Z",
+    content: `<p>An accounts receivable aging report is the one-page answer to the most important cash question in your business: who owes you money, how much, and how late is it? If you invoice customers on terms — net 15, net 30, due on receipt — this report tells you whether those invoices turn into cash on schedule or quietly rot. It takes five minutes to generate and about ten to read properly, and it should be part of your weekly routine.</p>
+<p>Here is how the report is structured, what each bucket means, how to build one in QuickBooks or Excel, and the follow-up routine that actually gets invoices paid.</p>
+<h2>What an accounts receivable aging report shows</h2>
+<p>The report lists every unpaid customer invoice, grouped by how long it has been outstanding. Each row shows the customer, the invoice number and date, the due date, and the amount still owed. The summary version rolls those rows into aging buckets so you can see the shape of your receivables at a glance: how much is current, how much is slipping, and how much is in real trouble.</p>
+<p>It is the mirror image of the <a href="/blog/accounts-payable-aging-report">accounts payable aging report</a>, which tracks what you owe vendors. Run both together and you can see your working-capital squeeze before it happens — money going out on 30-day terms while money comes in on 60-day reality.</p>
+<figure><img src="/blog/accounts-receivable-aging-report-inline-1.webp" alt="accounts receivable aging report — printed invoices sorted into piles on a desk" width="1200" height="800" loading="lazy" /><figcaption>Sorted by age, your unpaid invoices tell a clear story</figcaption></figure>
+<h2>The five aging buckets, explained</h2>
+<p>Most reports use the same buckets: <strong>Current</strong> (not yet due), <strong>1–30 days</strong> past due, <strong>31–60 days</strong>, <strong>61–90 days</strong>, and <strong>90+ days</strong>. A healthy report has most of its dollars in Current and 1–30. Money that reaches 61–90 needs a phone call, not another email. Anything past 90 days should be treated as doubtful — collected only with real effort, and written off when the effort stops making sense.</p>
+<p>Watch the trend, not just the snapshot. If the 31–60 bucket grows every month, your terms are too loose, your invoicing is too slow, or one big customer is stretching you. The report makes that pattern impossible to ignore, which is exactly why it belongs in your <a href="/blog/cash-flow-statement-example">cash flow review</a> alongside the bank balance.</p>
+<h2>How to build an accounts receivable aging report</h2>
+<p>In QuickBooks Online, go to Reports and run the <strong>A/R Aging Summary</strong> for the overview or <strong>A/R Aging Detail</strong> for invoice-level rows. Set the aging method to due date (not invoice date) so buckets reflect lateness, not billing speed. In Xero, the Aged Receivables report does the same job.</p>
+<p>No accounting software? Build it in Excel: one row per invoice with customer, invoice date, due date, and amount; add a column for days past due (today minus due date); then use a pivot table or SUMIFS formulas to total each bucket. The spreadsheet version has one advantage — you can reconcile it directly against your bank statements. Payments that hit the bank but were never matched to an invoice are the number-one reason an aging report lies. Converting statements to a spreadsheet and matching deposits to invoices is the same discipline covered in our <a href="/guides/bank-statement-reconciliation-accountants">bank statement reconciliation guide for accountants</a>.</p>
+<h2>What your numbers are telling you: DSO and concentration</h2>
+<p>Two quick calculations turn the report into decisions. <strong>Days sales outstanding (DSO)</strong> — total receivables divided by average daily sales — tells you how long cash stays trapped in invoices. If your terms are net 30 and your DSO is 52, customers are paying you three weeks late on average. <strong>Concentration</strong> is the second: if one customer is 40% of your receivables and sits in the 61–90 bucket, that single relationship is a cash-flow risk, whatever the total says.</p>
+<p>Set simple targets. Most small B2B businesses aim for DSO within a few days of their stated terms and less than 5% of receivables beyond 90 days. When a bucket breaches your target two months in a row, change something structural: deposits up front, card-on-file, shorter terms for slow payers, or late fees that are actually enforced.</p>
+<figure><img src="/blog/accounts-receivable-aging-report-inline-2.webp" alt="accounts receivable aging report — owner reviewing a spreadsheet on a laptop" width="1200" height="800" loading="lazy" /><figcaption>Ten minutes a week keeps receivables from becoming write-offs</figcaption></figure>
+<h2>A follow-up routine that gets invoices paid</h2>
+<p>Consistency beats intensity. A routine that works for most small businesses: send the invoice the day the work is done, not at month-end; send a polite reminder three days before the due date; follow up the day after it passes; call — do not email — at 15 days past due; and escalate to a firm notice with a payment-plan offer at 30. Every step takes minutes when the aging report is current, and hours when it is not.</p>
+<p>Before every follow-up round, match the bank account. Nothing damages a customer relationship faster than chasing an invoice that was paid last week. A quick pass through recent deposits — easy when your statements are in spreadsheet form — keeps your reminders accurate and your credibility intact.</p>
+<h2>Frequently asked questions</h2>
+<h3>How often should I run an accounts receivable aging report?</h3>
+<p>Weekly for most businesses, daily if cash is tight or invoice volume is high. The report only helps if it is current; a month-old aging report mostly documents money you have already lost track of.</p>
+<h3>What is a good DSO for a small business?</h3>
+<p>Within about five days of your stated terms. If you invoice net 30, a DSO in the low-to-mid 30s is healthy; anything past 45 means follow-up or terms need work.</p>
+<h3>When should I write off an unpaid invoice?</h3>
+<p>When collection effort costs more than the expected recovery — commonly after 120+ days with no payment or communication. Keep the documentation; if the customer later pays, you can reinstate the receivable.</p>
+<h3>Why does my aging report not match my bank balance?</h3>
+<p>Usually unapplied payments: deposits sitting in the bank that were never matched to invoices, or credit memos not recorded. Reconcile the bank account first, then re-run the report.</p>
+<h3>Can I build an aging report from bank statements alone?</h3>
+<p>Partially. Statements show what was paid, not what is still owed. You need your invoice list for the outstanding side — but converting statements to Excel makes the payment-matching half fast and reliable.</p>
+<p>Want cleaner receivables data? <a href="/">Convert your bank statement PDF to Excel</a> free, match deposits to open invoices, and run your aging report on numbers you trust.</p>`,
+  },
+  {
+    id: "gen-2026-12-03-04",
+    slug: "cadence-bank-convert-to-excel",
+    title: "Convert Cadence Bank Statement to Excel in Minutes",
+    excerpt:
+      "Convert your Cadence Bank statement PDF to Excel in about a minute. Download the eStatement, convert it online, then reconcile in QuickBooks or Xero fast.",
+    featureImage: "/blog/cadence-bank-convert-to-excel.webp",
+    author: "David Chen, CPA",
+    tags: ["cadence bank", "excel", "bank statement", "how-to"],
+    published: true,
+    createdAt: "2026-12-03T08:00:00Z",
+    updatedAt: "2026-12-03T08:00:00Z",
+    content: `<p>Need to convert a Cadence Bank statement to Excel? Whether you are reconciling a business account in QuickBooks, preparing documents for a loan, or sorting a year of transactions for taxes, turning the PDF into spreadsheet rows takes about a minute — no retyping, no squinting at a statement image. This guide covers where to download the statement, how the conversion works, and what to check before you rely on the numbers.</p>
+<h2>Why convert your Cadence Bank statement to Excel?</h2>
+<p>Cadence Bank statements are built for reading, not for working. The moment you need to sort transactions by amount, total deposits for a quarter, or match payments against your books, a PDF becomes a wall. Converting your Cadence Bank statement to Excel turns every transaction into a row with a real date, a description, and numeric debit and credit columns — data you can filter, sum, and import.</p>
+<p>The common triggers are predictable: monthly reconciliation, a CPA asking for a full year of activity, a lender requesting proof of income, or a tax preparer who wants categorized expenses. In each case the spreadsheet version saves hours over manual entry and removes the transcription errors that quietly corrupt reconciliations.</p>
+<figure><img src="/blog/cadence-bank-convert-to-excel-inline-1.webp" alt="Cadence Bank statement to Excel — printed statement beside a laptop on a table" width="1200" height="800" loading="lazy" /><figcaption>From PDF to spreadsheet in about a minute</figcaption></figure>
+<h2>Step 1: Download your Cadence Bank eStatement</h2>
+<p>Log in to Cadence Bank online banking or the mobile app, open the account you need, and look for Statements or eStatements in the account documents area. Download the PDF for each month you need — for a full tax year, that is twelve files, so save them into one folder with the month in each filename, such as <em>cadence-2026-03.pdf</em>.</p>
+<p>Use the bank-generated digital PDF, not a photo or screenshot of the statement. The digital file carries the official transaction table as real text, which is what a converter reads. If a month is missing, check whether eStatements were enabled for the full period — paper-only months can usually be requested from the bank, but that takes days, so start early if you need a full year.</p>
+<h2>Step 2: Convert the PDF to Excel online</h2>
+<p>Upload the PDF to <a href="/">Convert Statement</a> and choose Excel as the output format. The converter reads the statement table — dates, descriptions, debits, credits, and running balances — and rebuilds it as spreadsheet columns. Multi-page statements convert the same way; a twelve-page business statement takes no longer than a one-page personal one. Our <a href="/guides/convert-bank-statement-to-csv">step-by-step guide to converting bank statements to CSV</a> covers the same workflow if your accounting software prefers CSV over Excel.</p>
+<p>Two checks before you use the file. First, confirm the opening and closing balances in the spreadsheet match the PDF — that single check catches nearly every conversion problem. Second, scan the description column for truncated payee names on check and ACH rows; the amounts will be right, but you may want to note full payee names from the PDF for your records.</p>
+<h2>Step 3: Reconcile in QuickBooks or Xero</h2>
+<p>With the Excel file in hand, import the transactions into QuickBooks Online or Xero, or use the spreadsheet as your matching worksheet against the bank feed. The bank feed misses things — paper checks, fees posted after the feed cutoff, deposits recorded under a slightly different amount. Working from the converted statement gives you the bank's own record to tick against, which is the entire point of a <a href="/blog/bank-reconciliation-statement">bank reconciliation statement</a>: every difference explained, every cent accounted for.</p>
+<p>For tax season, sort the converted year by description and categorize in bulk. A year of Cadence transactions that would take an evening to type takes minutes to categorize once it is in columns — and the categorized spreadsheet becomes clean backup for every number on the return.</p>
+<figure><img src="/blog/cadence-bank-convert-to-excel-inline-2.webp" alt="Cadence Bank statement to Excel — small business owner reconciling paperwork at a desk" width="1200" height="800" loading="lazy" /><figcaption>Reconcile against the bank's own record, not memory</figcaption></figure>
+<h2>Common Cadence Bank conversion issues, solved</h2>
+<p><strong>Password-protected PDFs.</strong> If you added a password to the file, remove it before uploading or use the converter's password option — the statement cannot be read until it is unlocked. <strong>Scanned statements.</strong> A scanned paper statement converts through OCR, which is less reliable than a digital PDF; always prefer the eStatement download. <strong>Multiple accounts.</strong> Convert each account separately and keep the files labeled by account and month, so balances never get mixed across accounts.</p>
+<p>Cadence Bank serves customers across the South and Midwest, and its statement layout is consistent across personal and business accounts, which makes conversion reliable. If your statement includes check images or deposit slips after the transaction pages, the converter reads the transaction table and ignores the image pages, so you do not need to split the file first.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do I convert a Cadence Bank statement to Excel for free?</h3>
+<p>Download the eStatement PDF from Cadence online banking, upload it to the converter on this site, choose Excel, and download. The first pages convert free with no account needed.</p>
+<h3>Will the Excel file keep debits and credits in separate columns?</h3>
+<p>Yes. Deposits and withdrawals land in separate numeric columns with a running balance, so formulas, filters, and accounting imports work without cleanup.</p>
+<h3>Can I convert a full year of Cadence statements at once?</h3>
+<p>Yes — convert each monthly PDF and combine the spreadsheets, or convert month by month as you reconcile. Twelve monthly files is the standard pattern for tax work.</p>
+<h3>Does conversion work for Cadence business accounts?</h3>
+<p>Yes. Business statements use the same layout and convert the same way, including multi-page statements with high transaction counts.</p>
+<h3>Is my statement data stored after conversion?</h3>
+<p>Files are processed for conversion and are not kept as a document library. For sensitive statements, download your Excel file promptly and keep your own copy in your records.</p>
+<p>Ready to turn your Cadence statements into working data? Start on the <a href="/banks/cadence-bank">Cadence Bank page</a>, or <a href="/">convert your statement to Excel</a> now and reconcile with confidence.</p>`,
+  },
+  {
+    id: "gen-2026-12-03-05",
+    slug: "caisse-d-epargne-convert-to-excel",
+    title: "Convert Caisse d'Epargne Statement to Excel in Minutes",
+    excerpt:
+      "Convert your Caisse d'Epargne statement to Excel without breaking French dates or comma decimals. Download the relevé, convert it, and check the totals.",
+    featureImage: "/blog/caisse-d-epargne-convert-to-excel.webp",
+    author: "Sarah Mitchell",
+    tags: ["caisse d'epargne", "excel", "bank statement", "how-to"],
+    published: true,
+    createdAt: "2026-12-03T08:00:00Z",
+    updatedAt: "2026-12-03T08:00:00Z",
+    content: `<p>To convert a Caisse d'Epargne statement to Excel, you need two things: the relevé de compte PDF from your online banking, and a converter that understands French statement formatting. That second part matters more than most people expect. French statements write dates as DD/MM/YYYY, use a comma as the decimal separator, and separate thousands with spaces — details that silently corrupt a spreadsheet when a tool assumes US formatting. This guide covers the download, the conversion, and the format checks that keep your numbers honest.</p>
+<h2>Why French statement formatting trips up spreadsheets</h2>
+<p>Open a raw Caisse d'Epargne export in a US-locale spreadsheet and two things go wrong immediately. Dates like 03/12/2026 get read as March 12 instead of December 3, and amounts like 1 234,56 either fail to parse or land as text that no formula can sum. The result looks fine and calculates wrong — the worst kind of error, because it survives until a reconciliation or a tax return exposes it.</p>
+<p>Converting the statement properly fixes both at the source: dates become real date values in the right order, and amounts become numbers your formulas and accounting software can actually use. Whether you are a French resident organizing records, an expat filing in two countries, or a bookkeeper handling a client's French account, the goal is the same — a spreadsheet that calculates correctly.</p>
+<figure><img src="/blog/caisse-d-epargne-convert-to-excel-inline-1.webp" alt="Caisse d'Epargne statement to Excel — printed French bank statement on a desk with coffee" width="1200" height="800" loading="lazy" /><figcaption>French formatting needs a converter that reads it correctly</figcaption></figure>
+<h2>Step 1: Download your relevé de compte</h2>
+<p>Log in to your Caisse d'Epargne online banking (the website or the mobile app), open the account, and look for the statements or documents section — usually labeled <em>Relevés</em> or <em>Documents</em>. Download the monthly relevé de compte as a PDF for each month you need. Statements are typically available for several years, so a full tax year is twelve downloads; save them into one folder with the month in each filename, for example <em>caisse-epargne-2026-03.pdf</em>.</p>
+<p>Always use the bank-generated PDF rather than a screenshot from the app. The PDF contains the official transaction table as real text, including the value dates (dates de valeur) that French statements show alongside operation dates. Screenshots crop columns and defeat conversion entirely.</p>
+<h2>Step 2: Convert your Caisse d'Epargne statement to Excel</h2>
+<p>Upload the relevé to <a href="/">Convert Statement</a> and choose Excel as the output. The converter reads the French table structure — operation date, value date, description (libellé), debit, credit, and balance — and rebuilds it as clean spreadsheet columns with US-style numeric amounts. If your accounting software prefers CSV, the same upload produces that instead; our <a href="/guides/convert-bank-statement-to-csv">guide to converting bank statements to CSV</a> walks through that variant.</p>
+<p>Before you use the file, run two checks. First, confirm the opening and closing balances match the PDF exactly — in French statements these appear as the previous balance (ancien solde) and new balance (nouveau solde). Second, spot-check a few dates: a transaction dated 03/12 must appear as December 3 in your spreadsheet, not March 12. Those two checks catch the classic French-format errors before they reach your books.</p>
+<h2>Step 3: Use the spreadsheet for bookkeeping and taxes</h2>
+<p>With the converted file, you can sort a full year of transactions by payee, total income for a tax return, or match every line against your accounting records. The value-date column deserves respect: French banks post some operations with a value date a day or two after the operation date, and for reconciliation the value date is what the balance actually reflects. A proper <a href="/blog/bank-reconciliation-statement">bank reconciliation statement</a> works from the bank's own dates, not from when you remember making a payment.</p>
+<p>For expats and cross-border filers, the converted spreadsheet is also where currency conversion happens cleanly. Keep the original euro amounts in one column, add your exchange-rate column beside it, and let formulas do the rest — an auditable trail from the French statement to the number on your return, instead of a hand-typed approximation.</p>
+<figure><img src="/blog/caisse-d-epargne-convert-to-excel-inline-2.webp" alt="Caisse d'Epargne statement to Excel — person working on a laptop in a bright French home office" width="1200" height="800" loading="lazy" /><figcaption>Clean columns make cross-border bookkeeping straightforward</figcaption></figure>
+<h2>Common Caisse d'Epargne conversion issues, solved</h2>
+<p><strong>Comma decimals.</strong> Amounts like 1 234,56 must become 1234.56 to calculate in US software — the converter handles this, but verify one large amount against the PDF. <strong>Joint and multiple accounts.</strong> Caisse d'Epargne customers often hold several accounts (compte courant, Livret A, joint accounts); convert each statement separately and label files by account so balances never mix. <strong>Long descriptions.</strong> French libellés for card payments and transfers can be long and abbreviated; they convert as-is, and a quick find-and-replace pass in Excel makes recurring payees readable.</p>
+<p>Caisse d'Epargne is one of France's largest retail banking networks, part of the BPCE group, and its statement layout is consistent across regions — the regional caisses use the same relevé format. That consistency makes conversion dependable whether your account is with a Paris branch or a regional one.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do I convert a Caisse d'Epargne statement to Excel for free?</h3>
+<p>Download the relevé de compte PDF from Caisse d'Epargne online banking, upload it to the converter on this site, choose Excel, and download. The first pages convert free with no account needed.</p>
+<h3>Will French dates and comma decimals convert correctly?</h3>
+<p>Yes — dates are read as DD/MM/YYYY and amounts with comma decimals become standard numeric values. Spot-check one date and one large amount against the PDF to confirm.</p>
+<h3>Can I convert statements from a Livret A or joint account?</h3>
+<p>Yes. Savings and joint account statements use the same relevé format and convert the same way. Convert each account separately and keep the files labeled.</p>
+<h3>Does the conversion keep the value date column?</h3>
+<p>Yes. French statements show both the operation date and the value date, and both are preserved so your reconciliation matches the bank's balance logic.</p>
+<h3>Can I convert a full year of statements for taxes?</h3>
+<p>Yes — download twelve monthly relevés, convert each one, and combine the spreadsheets. That is the standard pattern for French tax declarations and cross-border filing.</p>
+<p>Ready to turn your relevés into working data? Start on the <a href="/banks/caisse-d-epargne">Caisse d'Epargne page</a>, or <a href="/">convert your statement to Excel</a> now and keep your books in both languages straight.</p>`,
+  },
 ];
