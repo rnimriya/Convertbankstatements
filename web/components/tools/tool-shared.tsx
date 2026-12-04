@@ -42,33 +42,40 @@ export function useToolAuth() {
 export function ToolAuthWall({ path }: { path: string }) {
   const signup = `/signup?redirectTo=${encodeURIComponent(path)}`;
   const login = `/login?redirectTo=${encodeURIComponent(path)}`;
+  const IN = isIndiaSite();
   return (
-    <div className="rounded-[20px] border border-brand-border bg-brand-surface shadow-[0_2px_10px_rgba(11,31,22,0.04)] overflow-hidden">
+    <div className={IN ? "rounded-[18px] border border-[#e3e6de] bg-white shadow-[0_4px_16px_rgba(16,26,16,0.04)] overflow-hidden" : "rounded-[20px] border border-brand-border bg-brand-surface shadow-[0_2px_10px_rgba(11,31,22,0.04)] overflow-hidden"}>
       <div className="p-3">
-        <div className="flex flex-col items-center justify-center rounded-[10px] border-2 border-dashed border-brand-border bg-zinc-50/60 dark:bg-zinc-900/50 px-6 py-12 lg:py-16 text-center select-none">
-          <div
-            className="mb-3 flex h-20 w-20 items-center justify-center rounded-2xl"
-            style={{ background: "#00573F" }}
-          >
-            <Lock size={36} className="text-white" strokeWidth={1.6} />
-          </div>
-          <h2 className="text-3xl lg:text-4xl font-black tracking-tight text-brand-text">
+        <div className={IN ? "flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#e3e6de] bg-[#f8f9f5] px-6 py-12 lg:py-16 text-center select-none" : "flex flex-col items-center justify-center rounded-[10px] border-2 border-dashed border-brand-border bg-zinc-50/60 dark:bg-zinc-900/50 px-6 py-12 lg:py-16 text-center select-none"}>
+          {IN ? (
+            <div className="mb-3 flex h-20 w-20 items-center justify-center rounded-full bg-[#ecfdf5]">
+              <Lock size={36} className="text-[#047857]" strokeWidth={1.6} />
+            </div>
+          ) : (
+            <div
+              className="mb-3 flex h-20 w-20 items-center justify-center rounded-2xl"
+              style={{ background: "#00573F" }}
+            >
+              <Lock size={36} className="text-white" strokeWidth={1.6} />
+            </div>
+          )}
+          <h2 className={IN ? "text-3xl lg:text-4xl font-extrabold tracking-tight text-[#1a1a1a]" : "text-3xl lg:text-4xl font-black tracking-tight text-brand-text"}>
             Create a free account to use this tool
           </h2>
-          <p className="mt-2 text-sm text-brand-muted max-w-md">
+          <p className={IN ? "mt-2 text-sm text-[#6b7280] max-w-md" : "mt-2 text-sm text-brand-muted max-w-md"}>
             It takes under a minute. The tool stays free with your account — CSV
             exports included.
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
             <Link
               href={signup}
-              className="inline-flex items-center gap-2 rounded-lg bg-zinc-900 dark:bg-white px-6 py-2.5 font-semibold text-white dark:text-zinc-900 transition-colors"
+              className={IN ? "inline-flex items-center gap-2 rounded-full bg-[#047857] px-6 py-2.5 font-bold text-white" : "inline-flex items-center gap-2 rounded-lg bg-zinc-900 dark:bg-white px-6 py-2.5 font-semibold text-white dark:text-zinc-900 transition-colors"}
             >
               <UserPlus size={16} /> Sign up free
             </Link>
             <Link
               href={login}
-              className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-6 py-2.5 font-semibold text-zinc-900 dark:text-white transition-colors"
+              className={IN ? "inline-flex items-center gap-2 rounded-full border border-[#e3e6de] bg-white px-6 py-2.5 font-bold text-[#1a1a1a]" : "inline-flex items-center gap-2 rounded-lg border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-6 py-2.5 font-semibold text-zinc-900 dark:text-white transition-colors"}
             >
               <LogIn size={16} /> Log in
             </Link>
@@ -312,7 +319,7 @@ export function ToolUpload({
       }}
       className={dark
         ? cn(
-            "relative flex min-h-[255px] flex-col items-center justify-center rounded-[18px] px-5 py-9 sm:px-7 sm:py-11 text-center transition-colors select-none",
+            "relative flex min-h-[255px] flex-col items-center justify-center rounded-2xl px-5 py-9 sm:px-7 sm:py-11 text-center transition-colors select-none",
             busy
               ? "border-2 border-dashed border-white/40 bg-white/[0.045]"
               : "cursor-pointer",
@@ -347,9 +354,19 @@ export function ToolUpload({
       {busy ? (
         /* Busy (static — no motion animation) */
         <div className="flex flex-col items-center gap-3 py-1">
-          <div className="flex h-[52px] w-[52px] items-center justify-center rounded-full" style={{ background: "#00573F" }}>
-            <Loader2 size={22} className="text-white" strokeWidth={1.8} />
-          </div>
+          {dark ? (
+            <div className="flex h-[52px] w-[52px] items-center justify-center rounded-full border-[1.5px] border-white/35 bg-transparent">
+              <Loader2 size={22} className="text-[#34d399]" strokeWidth={1.8} />
+            </div>
+          ) : IN ? (
+            <div className="flex h-[52px] w-[52px] items-center justify-center rounded-full bg-[#ecfdf5]">
+              <Loader2 size={22} className="text-[#047857]" strokeWidth={1.8} />
+            </div>
+          ) : (
+            <div className="flex h-[52px] w-[52px] items-center justify-center rounded-full" style={{ background: "#00573F" }}>
+              <Loader2 size={22} className="text-white" strokeWidth={1.8} />
+            </div>
+          )}
           <h2 className={cn("text-lg lg:text-xl font-display font-bold tracking-tight", dark ? "text-white" : "text-brand-text")}>
             {busyText}
           </h2>
@@ -360,8 +377,8 @@ export function ToolUpload({
         <>
           {dark && (
             <>
-              <div className="mb-[18px] flex h-16 w-16 items-center justify-center rounded-full bg-[#34d399]/[0.14]">
-                <Upload size={30} className="text-[#34d399]" strokeWidth={2.2} />
+              <div className="mb-[18px] flex h-16 w-16 items-center justify-center rounded-full border-[1.5px] border-white/35 bg-transparent">
+                <Upload size={30} className="text-[#34d399]" strokeWidth={1.8} />
               </div>
               <p className="text-xl font-extrabold text-white">{title}</p>
               {!IN && <p className="my-3.5 text-sm font-semibold text-[#8fb3a4]">or</p>}
@@ -482,10 +499,10 @@ export function ToolUpload({
       {notice && <p className={cn("mt-3 text-center text-[11px] font-semibold", dark ? "text-[#34d399]" : "text-pine-600")}>{notice}</p>}
       {urlModalOpen && (
         <div className="fixed inset-0 z-[999] flex items-center justify-center bg-slate-900/60 p-4 backdrop-blur-sm" onClick={() => setUrlModalOpen(false)}>
-          <div className="w-full max-w-md rounded-xl border border-slate-200 bg-white p-6 text-left shadow-2xl" onClick={(e) => e.stopPropagation()}>
+          <div className={IN ? "w-full max-w-md rounded-[18px] border border-[#e3e6de] bg-white p-6 text-left shadow-[0_4px_16px_rgba(16,26,16,0.08)]" : "w-full max-w-md rounded-xl border border-slate-200 bg-white p-6 text-left shadow-2xl"} onClick={(e) => e.stopPropagation()}>
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2.5">
-                <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#2CA01C] text-white">
+                <span className={IN ? "flex h-7 w-7 items-center justify-center rounded-lg bg-[#047857] text-white" : "flex h-7 w-7 items-center justify-center rounded-lg bg-[#2CA01C] text-white"}>
                   <Link2 size={15} />
                 </span>
                 <h3 className="text-sm font-bold text-slate-900 sm:text-base">Import from Web URL</h3>
@@ -512,14 +529,14 @@ export function ToolUpload({
                   onChange={(e) => setUrlInput(e.target.value)}
                   placeholder="https://example.com/file.ofx"
                   required
-                  className="w-full rounded-lg border border-slate-200 px-4 py-2.5 text-sm text-slate-800 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-[#2CA01C]"
+                  className={IN ? "w-full rounded-xl border border-[#e3e6de] px-4 py-2.5 text-sm text-[#1a1a1a] focus:border-transparent focus:outline-none focus:ring-2 focus:ring-[#047857]" : "w-full rounded-lg border border-slate-200 px-4 py-2.5 text-sm text-slate-800 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-[#2CA01C]"}
                 />
                 {urlError && <p className="text-[11px] font-medium text-rose-500">{urlError}</p>}
               </div>
               <button
                 type="submit"
                 disabled={urlBusy}
-                className="flex w-full items-center justify-center gap-1.5 rounded-lg bg-[#2CA01C] py-3 text-sm font-bold text-white transition-colors hover:bg-[#35B424] disabled:opacity-60"
+                className={IN ? "flex w-full items-center justify-center gap-1.5 rounded-full bg-[#047857] py-3 text-sm font-bold text-white disabled:opacity-60" : "flex w-full items-center justify-center gap-1.5 rounded-lg bg-[#2CA01C] py-3 text-sm font-bold text-white transition-colors hover:bg-[#35B424] disabled:opacity-60"}
               >
                 {urlBusy ? "Fetching file…" : "Import File"}
               </button>
@@ -547,12 +564,13 @@ export function ToolUpload({
 }
 
 export function QboGateNotice({ gate }: { gate: string | null }) {
+  const IN = isIndiaSite();
   return (
-    <div className="rounded-2xl border border-pine-200 dark:border-pine-800 bg-pine-50 dark:bg-pine-900/20 px-5 py-4">
-      <p className="font-semibold text-zinc-900 dark:text-white flex items-center gap-2">
-        <Lock className="h-4 w-4 text-pine-600" /> QBO download is a Pro feature
+    <div className={IN ? "rounded-[18px] border border-[#e3e6de] bg-[#ecfdf5] px-5 py-4" : "rounded-2xl border border-pine-200 dark:border-pine-800 bg-pine-50 dark:bg-pine-900/20 px-5 py-4"}>
+      <p className={IN ? "font-semibold text-[#1a1a1a] flex items-center gap-2" : "font-semibold text-zinc-900 dark:text-white flex items-center gap-2"}>
+        <Lock className={IN ? "h-4 w-4 text-[#047857]" : "h-4 w-4 text-pine-600"} /> QBO download is a Pro feature
       </p>
-      <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-300">
+      <p className={IN ? "mt-1 text-sm text-[#6b7280]" : "mt-1 text-sm text-zinc-600 dark:text-zinc-300"}>
         {gate === "login"
           ? "Sign in to your Convert Statement account to continue — QBO downloads are included on the Pro plan."
           : "Your current plan doesn't include QBO downloads. Upgrade to Pro ($20/month) to unlock one-click QBO files."}{" "}
@@ -562,14 +580,14 @@ export function QboGateNotice({ gate }: { gate: string | null }) {
         {gate === "login" ? (
           <Link
             href="/login"
-            className="inline-flex items-center gap-2 bg-pine-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-pine-700 transition-colors"
+            className={IN ? "inline-flex items-center gap-2 bg-[#047857] text-white font-bold px-5 py-2 rounded-full" : "inline-flex items-center gap-2 bg-pine-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-pine-700 transition-colors"}
           >
             <LogIn className="h-4 w-4" /> Sign in
           </Link>
         ) : (
           <Link
             href="/pricing"
-            className="inline-flex items-center gap-2 bg-pine-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-pine-700 transition-colors"
+            className={IN ? "inline-flex items-center gap-2 bg-[#047857] text-white font-bold px-5 py-2 rounded-full" : "inline-flex items-center gap-2 bg-pine-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-pine-700 transition-colors"}
           >
             See Pro plans
           </Link>

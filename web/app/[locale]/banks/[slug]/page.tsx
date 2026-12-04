@@ -161,7 +161,7 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
      2026-11-27. Same content, schema and CTA; design only. */
   if (isIndiaSite()) {
     return (
-      <div className="agri-sans min-h-screen bg-[#FAFAFC] flex flex-col text-zinc-900 antialiased">
+      <div className="agri-sans min-h-screen bg-[#f8f9f5] flex flex-col text-[#1a1a1a] antialiased">
         <Navbar />
 
         <main className="flex-1">
@@ -181,7 +181,7 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
             <div className="mt-8">
               <Link
                 href="/signup"
-                className="inline-flex items-center justify-center gap-2 bg-white text-[#0f172a] px-8 py-4 rounded-xl text-sm font-bold shadow-xl"
+                className="inline-flex items-center justify-center gap-2 bg-white text-[#1a1a1a] px-8 py-4 rounded-full text-sm font-bold"
               >
                 Start Converting Free <Zap size={16} className="text-[#047857]" />
               </Link>
@@ -189,7 +189,7 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
             </div>
           </IndiaHeadingBand>
 
-          <section className="py-20 bg-white border-b border-[#e2e8f0]">
+          <section className="py-20 border-b border-[#e3e6de]">
             <div className="max-w-7xl mx-auto px-4">
               <IndiaSecHead
                 center
@@ -203,27 +203,27 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
 
           <SamplePreview bankName={bankName} />
 
-          <section className="py-20 bg-white border-y border-[#e2e8f0]">
+          <section className="py-20 border-y border-[#e3e6de]">
             <div className="max-w-7xl mx-auto px-4">
               <IndiaSecHead
                 eyebrow="Why ConvertStatement"
                 title={`Why use ConvertStatement for ${bankName}?`}
               />
               <div className="grid md:grid-cols-3 gap-6">
-                <div className="bg-white border border-[#e2e8f0] rounded-xl p-8">
+                <div className="bg-white border border-[#e3e6de] rounded-[18px] p-8 shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
                   <IndiaIconTile><Zap size={24} className="text-[#047857]" /></IndiaIconTile>
-                  <h3 className="text-[19px] font-extrabold tracking-tight text-[#0f172a] mb-2">Very fast</h3>
-                  <p className="text-[15px] text-[#64748b] leading-relaxed">Convert long {bankName} PDFs into clean Excel files in under 15 seconds.</p>
+                  <h3 className="text-[17px] font-extrabold tracking-tight text-[#1a1a1a] mb-2">Very fast</h3>
+                  <p className="text-sm text-[#6b7280] leading-relaxed">Convert long {bankName} PDFs into clean Excel files in under 15 seconds.</p>
                 </div>
-                <div className="bg-white border border-[#e2e8f0] rounded-xl p-8">
+                <div className="bg-white border border-[#e3e6de] rounded-[18px] p-8 shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
                   <IndiaIconTile><Lock size={24} className="text-[#047857]" /></IndiaIconTile>
-                  <h3 className="text-[19px] font-extrabold tracking-tight text-[#0f172a] mb-2">Fully private</h3>
-                  <p className="text-[15px] text-[#64748b] leading-relaxed">We never store your {bankName} data. Files are converted in memory and deleted at once.</p>
+                  <h3 className="text-[17px] font-extrabold tracking-tight text-[#1a1a1a] mb-2">Fully private</h3>
+                  <p className="text-sm text-[#6b7280] leading-relaxed">We never store your {bankName} data. Files are converted in memory and deleted at once.</p>
                 </div>
-                <div className="bg-white border border-[#e2e8f0] rounded-xl p-8">
+                <div className="bg-white border border-[#e3e6de] rounded-[18px] p-8 shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
                   <IndiaIconTile><FileText size={24} className="text-[#047857]" /></IndiaIconTile>
-                  <h3 className="text-[19px] font-extrabold tracking-tight text-[#0f172a] mb-2">Many formats</h3>
-                  <p className="text-[15px] text-[#64748b] leading-relaxed">Export to Excel, CSV, Google Sheets, or OFX for easy import into Tally.</p>
+                  <h3 className="text-[17px] font-extrabold tracking-tight text-[#1a1a1a] mb-2">Many formats</h3>
+                  <p className="text-sm text-[#6b7280] leading-relaxed">Export to Excel, CSV, Google Sheets, or OFX for easy import into Tally.</p>
                 </div>
               </div>
             </div>
@@ -238,7 +238,7 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
             </div>
           </section>
 
-          <section className="py-20 bg-white border-y border-[#e2e8f0]">
+          <section className="py-20 border-y border-[#e3e6de]">
             <div className="max-w-7xl mx-auto px-4">
               <IndiaSecHead center eyebrow="More banks" title="Convert statements from other banks" />
               <div className="flex flex-wrap justify-center gap-3">
@@ -246,7 +246,7 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
                   <Link
                     key={b.slug}
                     href={`/banks/${b.slug}`}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-[#e2e8f0] text-sm font-medium hover:border-[#a7f3d0]"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-[#e3e6de] text-sm font-medium text-[#1a1a1a] hover:border-[#a7f3d0]"
                   >
                     <CheckCircle2 size={15} className="text-[#047857]" />
                     {b.name}

@@ -397,6 +397,11 @@ main div:has(> table:only-child) {
 body.india-site {
   --color-primary: 4 120 87;   /* #047857 */
   --color-secondary: 4 120 87; /* #047857 */
+  /* Tasko theme foundation (owner-passed mock 2026-12-04): warm page
+     background #f8f9f5. --color-bg feeds Tailwind's bg-brand-bg on body;
+     the explicit background-color covers any wrapper that reads body. */
+  --color-bg: 248 249 245;     /* #f8f9f5 */
+  background-color: #f8f9f5;
 }
 body.india-site .dropbox-border-anim,
 body.india-site .dropbox-border-anim-6 {
@@ -411,6 +416,77 @@ body.india-site .hover\:bg-\[\#238a17\]:hover { background-color: #065f46 !impor
 body.india-site .text-\[\#007A33\] { color: #047857 !important; }
 body.india-site .bg-\[\#E3F2DF\] { background-color: #ecfdf5 !important; }
 body.india-site .border-\[\#2CA01C\] { border-color: #047857 !important; }
+
+/* ── Tasko theme utilities (owner-passed mock 2026-12-04) ──
+   Shared building blocks for the .in restyle: white cards on the
+   #f8f9f5 page, hairline #e3e6de borders, 18px radius, soft shadow,
+   pill buttons, mint chips/eyebrows, 42px icon tiles. No transitions
+   or animations anywhere (zero-animation rule). */
+body.india-site .tk-card {
+  background: #ffffff;
+  border: 1px solid #e3e6de;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(16, 26, 16, 0.04);
+}
+body.india-site .tk-card-inv {
+  background: #047857;
+  border: 1px solid #047857;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(16, 26, 16, 0.04);
+  color: #ffffff;
+}
+body.india-site .tk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.2;
+  padding: 11px 22px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  cursor: pointer;
+  text-decoration: none;
+}
+body.india-site .tk-btn-green { background: #047857; color: #ffffff; }
+body.india-site .tk-btn-green:hover { background: #065f46; }
+body.india-site .tk-btn-white { background: #ffffff; border-color: #e3e6de; color: #1a1a1a; }
+body.india-site .tk-btn-white:hover { border-color: #047857; color: #047857; }
+body.india-site .tk-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ecfdf5;
+  color: #065f46;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 12px;
+  font-weight: 700;
+}
+body.india-site .tk-eyebrow {
+  display: inline-block;
+  background: #ecfdf5;
+  color: #065f46;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+body.india-site .tk-tile {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #ecfdf5;
+  color: #047857;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
 
 /* convertstatement.in navigation (clean white bar, owner picked
    Option 2 on 2026-11-27): auth actions in the bar — Sign in as bold
@@ -443,18 +519,9 @@ body.india-site .scroll-mt-24 { scroll-margin-top: 132px !important; }
    old #2CA01C accent spans inside page titles read as #34d399 on dark. */
 body.india-site .india-dark-band .text-\[\#2CA01C\] { color: #34d399 !important; }
 
-/* Footer (owner order 2026-11-28): footer green = button green #047857
-   on the India site (was #0B1F16 near-black green). Scoped to the footer
-   element only — bg-[#0B1F16] is used elsewhere and stays untouched. */
-body.india-site footer.bg-\[\#0B1F16\] { background-color: #047857 !important; }
-/* Footer CTA button: #2CA01C remaps to #047857 above, which would vanish
-   on the new footer background — white button, green text on IN. */
-body.india-site footer .bg-\[\#2CA01C\] { background-color: #ffffff !important; color: #047857 !important; }
-/* Accent text (column headings, logo span, tools-index label): mint. */
-body.india-site footer .text-\[\#2CA01C\] { color: #a7f3d0 !important; }
-body.india-site footer .hover\:border-\[\#2CA01C\]:hover { border-color: #a7f3d0 !important; }
-/* Muted grays were tuned for the near-black green; lighten for #047857. */
-body.india-site footer .text-\[\#CBD4C2\] { color: #e4f5ec !important; }
-body.india-site footer .text-\[\#B9C2B2\] { color: #d9f2e4 !important; }
-body.india-site footer .text-\[\#9FA99B\] { color: #c9ead9 !important; }
-body.india-site footer .text-\[\#8B968A\] { color: #bfe6d2 !important; }
+/* Footer: the .in footer is WHITE in the owner-passed Tasko mock
+   (2026-12-04) — Footer.tsx carries its own IN branch with white-footer
+   classes, so no CSS overrides are needed here. The old green-footer
+   rules (2026-11-28, #047857 bg + mint text) were removed so they
+   cannot fight the new white footer. The .online footer keeps its
+   bg-[#0B1F16] classes untouched (these rules were india-site-scoped). */

@@ -154,7 +154,7 @@ export function FormatLanding({
         <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
         <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }} />
         <Navbar />
-        <main className="overflow-x-hidden bg-[#FAFAFC]">
+        <main className="overflow-x-hidden bg-[#f8f9f5]">
 
           <IndiaHeadingBand eyebrow={sample1Hero ? undefined : eyebrow} title={title} subtitle={subtitle}>
             <IndiaDropboxCard bare={sample1Hero}>
@@ -163,7 +163,7 @@ export function FormatLanding({
             <IndiaTrustRow />
           </IndiaHeadingBand>
 
-          <section id="how-it-works" className="py-20 bg-white border-b border-[#e2e8f0] scroll-mt-24">
+          <section id="how-it-works" className="py-20 border-b border-[#e3e6de] scroll-mt-24">
             <div className="max-w-7xl mx-auto px-4">
               <IndiaSecHead center eyebrow="How it works" title={howToName} />
               <IndiaStepCards steps={steps} />
@@ -177,7 +177,7 @@ export function FormatLanding({
           </section>
 
           {showBanks && (
-            <section className="py-20 bg-white border-y border-[#e2e8f0]">
+            <section className="py-20 border-y border-[#e3e6de]">
               <div className="max-w-7xl mx-auto px-4">
                 <IndiaSecHead
                   center
@@ -187,25 +187,25 @@ export function FormatLanding({
                 />
                 <div className="grid sm:grid-cols-3 gap-4">
                   {BANKS.map((b) => (
-                    <Link key={b.href} href={b.href} className="flex items-center gap-4 rounded-xl border border-[#e2e8f0] bg-white p-5 hover:border-[#a7f3d0]">
+                    <Link key={b.href} href={b.href} className="flex items-center gap-4 rounded-[18px] border border-[#e3e6de] bg-white p-5 shadow-[0_4px_16px_rgba(16,26,16,0.04)] hover:border-[#a7f3d0]">
                       <span className="min-w-0 flex-1">
-                        <span className="block text-base font-bold text-[#0f172a]">{b.name}</span>
-                        <span className="mt-0.5 block text-sm leading-relaxed text-[#64748b]">{b.note}</span>
+                        <span className="block text-base font-bold text-[#1a1a1a]">{b.name}</span>
+                        <span className="mt-0.5 block text-sm leading-relaxed text-[#6b7280]">{b.note}</span>
                       </span>
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#ecfdf5] border border-[#d1fae5] text-[#047857]">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#ecfdf5] text-[#047857]">
                         <ArrowRight size={18} />
                       </span>
                     </Link>
                   ))}
                 </div>
-                <p className="text-center text-sm text-[#64748b] mt-6">
+                <p className="text-center text-sm text-[#6b7280] mt-6">
                   Don&rsquo;t see your bank here? The converter above works with statement PDFs from Indian banks — upload yours and check the preview before you download.
                 </p>
               </div>
             </section>
           )}
 
-          <section className="py-20 bg-white border-y border-[#e2e8f0]">
+          <section className="py-20 border-y border-[#e3e6de]">
             <div className="max-w-7xl mx-auto px-4">
               <IndiaSecHead eyebrow="Related converters" title="Need a different format?" />
               <IndiaLinkCards items={related} />
@@ -221,34 +221,42 @@ export function FormatLanding({
                 body="Start free — your first 8 pages are free on every account. Pay only when you need more pages."
               />
               <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
-                {PLANS_IN.map((p) => (
-                  <div key={p.name} className="bg-white rounded-xl px-[30px] py-[34px] border border-[#e2e8f0] flex flex-col">
-                    <p className="text-[15px] font-extrabold uppercase tracking-[0.08em] text-[#64748b]">{p.name}</p>
-                    <p className="text-[44px] font-extrabold tracking-tight leading-none text-[#0f172a] mt-2.5 mb-1">
+                {PLANS_IN.map((p) => {
+                  const pop = p.name === "Pro";
+                  return (
+                  <div key={p.name} className={`relative rounded-[20px] px-[26px] py-[30px] border flex flex-col shadow-[0_4px_16px_rgba(16,26,16,0.04)] ${pop ? "bg-[#047857] border-[#047857] text-white" : "bg-white border-[#e3e6de]"}`}>
+                    {pop && (
+                      <span className="absolute -top-3 right-[22px] rounded-full bg-[#f59e0b] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white">
+                        Most Popular
+                      </span>
+                    )}
+                    <p className={`text-[15px] font-extrabold uppercase tracking-[0.08em] ${pop ? "text-white" : "text-[#6b7280]"}`}>{p.name}</p>
+                    <p className={`text-[44px] font-extrabold tracking-tight leading-none mt-2.5 mb-1 ${pop ? "text-white" : "text-[#1a1a1a]"}`}>
                       {p.price}
-                      {p.per && <small className="text-base font-semibold text-[#64748b]">{p.per}</small>}
+                      {p.per && <small className={`text-base font-semibold ${pop ? "text-[#d1fae5]" : "text-[#6b7280]"}`}>{p.per}</small>}
                     </p>
-                    <p className="text-[15px] font-bold text-[#047857] mb-5">{p.caption}</p>
+                    <p className={`text-[15px] font-bold mb-5 ${pop ? "text-[#d1fae5]" : "text-[#047857]"}`}>{p.caption}</p>
                     <ul className="grid gap-[11px] mb-7">
                       {p.features.map((feat) => (
-                        <li key={feat} className="flex gap-2.5 items-start text-[15px] text-[#334155]">
-                          <Check size={16} strokeWidth={2.6} className="text-[#047857] shrink-0 mt-[3px]" />{feat}
+                        <li key={feat} className={`flex gap-2.5 items-start text-[15px] ${pop ? "text-white" : "text-[#1a1a1a]"}`}>
+                          <Check size={16} strokeWidth={2.4} className={`${pop ? "text-[#a7f3d0]" : "text-[#047857]"} shrink-0 mt-[3px]`} />{feat}
                         </li>
                       ))}
                     </ul>
-                    <Link href="/pricing" className="inline-flex items-center justify-center rounded-[10px] px-5 py-3 text-[15px] font-bold whitespace-nowrap mt-auto w-full border border-[#047857] text-[#047857]">
+                    <Link href="/pricing" className={`inline-flex items-center justify-center rounded-full px-5 py-3 text-[15px] font-bold whitespace-nowrap mt-auto w-full ${pop ? "bg-white text-[#047857]" : "bg-[#047857] text-white"}`}>
                       See the {p.name} plan
                     </Link>
                   </div>
-                ))}
+                  );
+                })}
               </div>
-              <p className="text-center text-sm text-[#64748b] mt-8">
+              <p className="text-center text-sm text-[#6b7280] mt-8">
                 Full plan details and yearly prices: <Link href="/pricing" className="font-semibold text-[#047857] hover:underline">see pricing</Link>
               </p>
             </div>
           </section>
 
-          <section id="faq" className="py-20 bg-white border-y border-[#e2e8f0] scroll-mt-24">
+          <section id="faq" className="py-20 border-y border-[#e3e6de] scroll-mt-24">
             <div className="max-w-7xl mx-auto px-4">
               <IndiaSecHead center eyebrow="FAQ" title="Common questions" />
               <div className="max-w-4xl mx-auto">

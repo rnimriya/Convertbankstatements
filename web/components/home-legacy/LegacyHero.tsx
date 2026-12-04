@@ -38,27 +38,27 @@ export function LegacyHero() {
 
   return (
     <section className="relative overflow-hidden bg-[#052e22] text-white">
-      <div className="relative z-10 mx-auto max-w-[860px] px-4 pt-12 pb-14 sm:px-6 lg:pt-[72px] lg:pb-20 text-center">
-        <h1 className="font-display font-extrabold tracking-[-0.02em] leading-[1.12] text-[33px] sm:text-5xl lg:text-[48px]">
+      <div className="relative z-10 mx-auto max-w-[860px] px-4 pt-12 pb-12 sm:px-6 lg:pt-16 lg:pb-12 text-center">
+        <h1 className="font-display font-extrabold tracking-[-0.02em] leading-[1.1] text-[33px] sm:text-5xl lg:text-[52px]">
           Bank Statement <span className="text-[#34d399]">Converter</span>
         </h1>
-        <p className="mx-auto mt-5 max-w-[640px] text-base sm:text-lg font-medium leading-relaxed text-[#a7c4b8]">
+        <p className="mx-auto mt-4 max-w-[620px] text-base sm:text-[17px] font-medium leading-[1.6] text-[#c8ddd2]">
           Upload your bank statement PDF. Get a clean Excel or CSV file — ready for Tally, your accounting software or your CA.
         </p>
 
         {/* The dropbox — real working converter, directly on the dark band */}
-        <div id="upload" className="scroll-mt-24 mx-auto mt-10 w-full max-w-[720px] text-left min-w-0 overflow-x-auto">
+        <div id="upload" className="scroll-mt-24 mx-auto mt-8 w-full max-w-[760px] text-left min-w-0 overflow-x-auto">
           <UploadCard billing={billing} onBillingUpdate={fetchBilling} userEmail={userEmail} hasSheetsAccess={hasSheetsAccess} fullWidth={true} dark />
         </div>
 
-        <div className="mt-8 flex flex-wrap justify-center gap-x-9 gap-y-3.5">
+        <div className="mt-[22px] flex flex-wrap justify-center gap-x-[26px] gap-y-3">
           {[
             "First 8 pages free",
             "No signup needed",
             `SBI, HDFC, ICICI, Axis, Kotak and ${bankCountLabel()} Indian banks`,
           ].map((t) => (
-            <span key={t} className="flex items-center gap-2 text-[14.5px] font-semibold text-[#c9ddd3]">
-              <Check size={17} strokeWidth={3} className="shrink-0 text-[#34d399]" />
+            <span key={t} className="flex items-center gap-[7px] text-[13px] font-semibold text-[#c8ddd2]">
+              <Check size={15} strokeWidth={2.2} className="shrink-0 text-[#34d399]" />
               {t}
             </span>
           ))}

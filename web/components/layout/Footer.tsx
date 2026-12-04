@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { ArrowLeftRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { isIndiaSite } from "@/lib/site-region";
 import { withoutQbTools } from "@/lib/tools/qb-filter";
@@ -126,6 +127,117 @@ export async function Footer({ variant: _variant }: { variant?: "agri" | "light"
   // converter — the same arrays the columns above are built from, so the
   // index can never drift from them.
   const indexLinks = withoutQbTools([...qbCol.links, ...formatCol.links]);
+
+  // convertstatement.in — WHITE footer (owner-passed Tasko mock
+  // 2026-12-04): same brand text, links, tool index and legal lines as
+  // the shared footer below (QB links already filtered via
+  // withoutQbTools), restyled white with #e3e6de hairlines, ink
+  // headings, #6b7280 links and #047857 accents. The .online footer
+  // below is untouched.
+  if (IN) {
+    const inHeadingCls =
+      "mb-4 text-[13px] font-extrabold uppercase tracking-[1px] text-[#1a1a1a]";
+    const inLinkCls = "text-[14px] text-[#6b7280] hover:text-[#047857]";
+
+    return (
+      <footer className="border-t border-[#e3e6de] bg-white text-[#1a1a1a]">
+        <div className="mx-auto max-w-[1280px] px-6 md:px-8">
+          {/* Compact top area: brand, main columns, CTA */}
+          <div className="grid grid-cols-2 gap-x-[38px] gap-y-10 pb-[36px] pt-[46px] lg:grid-cols-[1.35fr_0.62fr_0.62fr_0.62fr_0.95fr]">
+            <div className="col-span-2 lg:col-span-1">
+              <p className="flex items-center gap-[10px] text-[18px] font-extrabold tracking-[-0.015em] text-[#1a1a1a]">
+                <ArrowLeftRight size={30} strokeWidth={1.8} className="text-[#047857]" aria-hidden="true" />
+                ConvertStatement
+              </p>
+              <p className="mt-[12px] max-w-[340px] text-[14px] leading-[1.6] text-[#6b7280]">
+                Convert bank statement PDFs to clean Excel, CSV and OFX files for Tally. Your statements are never stored on our servers.
+              </p>
+              <a
+                href="mailto:support@convertstatement.online"
+                className="mt-3 block text-[13px] text-[#6b7280] hover:text-[#047857]"
+              >
+                support@convertstatement.online
+              </a>
+              <div className="mt-[18px] flex items-center gap-2">
+                {SOCIAL.map(({ label, href, icon }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    className="flex h-[34px] w-[34px] items-center justify-center rounded-[9px] border border-[#e3e6de] text-[#6b7280] hover:border-[#047857] hover:text-[#047857]"
+                  >
+                    {icon}
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            {[productCol, accountCol, legalCol].map(({ heading, links }) => (
+              <div key={heading}>
+                <h3 className={inHeadingCls}>{heading}</h3>
+                <ul className="space-y-[9px]">
+                  {links.map(({ label, href }) => (
+                    <li key={label}>
+                      <Link href={href} className={inLinkCls}>
+                        {label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+
+            <div className="col-span-2 self-start lg:col-span-1">
+              <Link
+                href="/signup"
+                className="inline-block rounded-full bg-[#047857] px-6 py-3 text-[14.5px] font-bold text-white hover:bg-[#065f46]"
+              >
+                {t("ctaStart")}
+              </Link>
+              <p className="mt-[10px] text-[12.5px] leading-[1.6] text-[#6b7280]">
+                {t("ctaNote")}
+              </p>
+            </div>
+          </div>
+
+          {/* All-tools index */}
+          <div className="border-t border-[#e3e6de] pb-[38px] pt-[30px]">
+            <div className="mb-5 flex flex-wrap items-baseline justify-between gap-x-5 gap-y-2">
+              <p className="text-[11.5px] font-extrabold uppercase tracking-[0.14em] text-[#047857]">
+                {t("allToolsIndex")}
+              </p>
+              <p className="text-[12.5px] text-[#9aa39a]">{`${indexLinks.length} tools — free and paid, in one place`}</p>
+            </div>
+            <ul className="columns-2 [column-gap:38px] md:columns-3 lg:columns-5">
+              {indexLinks.map(({ label, href }, i) => (
+                <li key={href} className="mb-2 break-inside-avoid">
+                  <Link
+                    href={href}
+                    className={
+                      i < 2
+                        ? "text-[13px] font-bold text-[#1a1a1a]"
+                        : "text-[13px] text-[#6b7280] hover:text-[#047857]"
+                    }
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Bottom bar */}
+          <div className="flex flex-col justify-between gap-2 border-t border-[#e3e6de] pb-[26px] pt-[20px] text-[13px] text-[#9aa39a] sm:flex-row">
+            <p>{t("copyright", { year: new Date().getFullYear() })}</p>
+            <p>All prices in ₹ (INR) · Data never stored</p>
+            <p>{t("payments")}</p>
+          </div>
+        </div>
+      </footer>
+    );
+  }
 
   const headingCls =
     "agri-mono mb-4 min-h-[30px] text-[11px] font-bold uppercase tracking-[0.14em] text-[#2CA01C]";

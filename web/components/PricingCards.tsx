@@ -2,7 +2,7 @@
 
 import { useState } from"react";
 import Link from"next/link";
-import { Check } from"lucide-react";
+import { Check, X } from"lucide-react";
 import { isIndiaSite } from "@/lib/site-region";
 
 const MONTHLY_PLANS = [
@@ -139,7 +139,7 @@ export function PricingCards({ toggleDark = false }: { toggleDark?: boolean }) {
         </span>
         <button
           onClick={() => setAnnual(a => !a)}
-          className={`relative w-11 h-6 rounded-full transition-colors duration-200 focus:outline-none ${annual ?"bg-pine-400" :"bg-brand-border"}`}
+          className={`relative w-11 h-6 rounded-full transition-colors duration-200 focus:outline-none ${annual ? (IN ? "bg-[#047857]" : "bg-pine-400") : (IN ? "bg-[#e3e6de]" : "bg-brand-border")}`}
           role="switch"
           aria-checked={annual}
         >
@@ -149,7 +149,7 @@ export function PricingCards({ toggleDark = false }: { toggleDark?: boolean }) {
           Annual
         </span>
         {annual && (
-          <span className="bg-zinc-100 dark:bg-zinc-800 text-zinc-900 dark:text-zinc-100 text-xs font-bold px-2.5 py-1 rounded-full border border-zinc-200 dark:border-zinc-700">
+          <span className={IN ? "bg-[#ecfdf5] text-[#065f46] text-xs font-bold px-2.5 py-1 rounded-full" : "bg-zinc-100 dark:bg-zinc-800 text-zinc-900 dark:text-zinc-100 text-xs font-bold px-2.5 py-1 rounded-full border border-zinc-200 dark:border-zinc-700"}>
             Save 20%
           </span>
         )}
@@ -169,49 +169,57 @@ export function PricingCards({ toggleDark = false }: { toggleDark?: boolean }) {
               <div key={plan.name} className="relative h-full">
                 {/* Badge */}
                 <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-10">
-                  <span className="inline-block bg-honey-400 rounded-full px-5 py-1.5 text-xs font-black text-[#0B3D2E] border border-transparent whitespace-nowrap">
+                  <span className={IN ? "inline-block bg-[#f59e0b] rounded-full px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-white whitespace-nowrap" : "inline-block bg-honey-400 rounded-full px-5 py-1.5 text-xs font-black text-[#0B3D2E] border border-transparent whitespace-nowrap"}>
                     {plan.badge}
                   </span>
                 </div>
 
                 <div
-                  className="relative flex flex-col h-full rounded-[20px] p-7 overflow-hidden bg-white border-2 border-pine-400"
+                  className={IN ? "relative flex flex-col h-full rounded-[20px] p-7 overflow-hidden bg-[#047857] border border-[#047857] text-white shadow-[0_4px_16px_rgba(16,26,16,0.04)]" : "relative flex flex-col h-full rounded-[20px] p-7 overflow-hidden bg-white border-2 border-pine-400"}
                 >
-                  <p className="font-black text-zinc-900 text-lg mb-0.5">{plan.name}</p>
-                  <p className="text-brand-muted text-xs mb-5">{plan.tagline}</p>
+                  <p className={IN ? "font-extrabold text-white text-lg mb-0.5" : "font-black text-zinc-900 text-lg mb-0.5"}>{plan.name}</p>
+                  <p className={IN ? "text-[#d1fae5] text-xs mb-5" : "text-brand-muted text-xs mb-5"}>{plan.tagline}</p>
 
                   {/* Price */}
                   <div className="mb-1">
                     <div className="flex items-end gap-1.5">
-                      <span className="text-5xl font-black text-zinc-900 tracking-tight">{displayPrice}</span>
-                      {displayPeriod && <span className="text-brand-muted text-base mb-1">{displayPeriod}</span>}
+                      <span className={IN ? "text-5xl font-extrabold text-white tracking-tight" : "text-5xl font-black text-zinc-900 tracking-tight"}>{displayPrice}</span>
+                      {displayPeriod && <span className={IN ? "text-[#d1fae5] text-base mb-1" : "text-brand-muted text-base mb-1"}>{displayPeriod}</span>}
                     </div>
                     {showAnnual &&"annualMonthlyEquiv" in plan && plan.annualMonthlyEquiv && (
-                      <p className="text-brand-muted text-xs mt-1">{plan.annualMonthlyEquiv} equivalent</p>
+                      <p className={IN ? "text-[#d1fae5] text-xs mt-1" : "text-brand-muted text-xs mt-1"}>{plan.annualMonthlyEquiv} equivalent</p>
                     )}
                     {!showAnnual && plan.annualPrice && (
-                      <p className="text-brand-muted text-xs mt-1">or {plan.annualPrice}/yr — save 20%</p>
+                      <p className={IN ? "text-[#d1fae5] text-xs mt-1" : "text-brand-muted text-xs mt-1"}>or {plan.annualPrice}/yr — save 20%</p>
                     )}
                   </div>
 
                   {/* Divider */}
-                  <div className="h-px bg-brand-border my-5" />
+                  <div className={IN ? "h-px bg-white/20 my-5" : "h-px bg-brand-border my-5"} />
 
                   {/* Features */}
                   <ul className="space-y-3 flex-1 mb-8">
                     {plan.features.map(f => (
-                      <li key={f} className="flex items-center gap-3 text-sm text-zinc-600">
-                        <div className="w-5 h-5 rounded-full border border-brand-border flex items-center justify-center shrink-0">
-                          <Check size={11} className="text-pine-500 dark:text-pine-400" />
-                        </div>
+                      <li key={f} className={IN ? "flex items-center gap-3 text-sm text-white" : "flex items-center gap-3 text-sm text-zinc-600"}>
+                        {IN ? (
+                          <Check size={16} strokeWidth={2.4} className="text-[#a7f3d0] shrink-0" />
+                        ) : (
+                          <div className="w-5 h-5 rounded-full border border-brand-border flex items-center justify-center shrink-0">
+                            <Check size={11} className="text-pine-500 dark:text-pine-400" />
+                          </div>
+                        )}
                         {f}
                       </li>
                     ))}
                     {plan.notIncluded.map(f => (
-                      <li key={f} className="flex items-center gap-3 text-sm text-zinc-400 line-through">
-                        <div className="w-5 h-5 rounded-full border border-brand-border flex items-center justify-center shrink-0">
-                          <span className="text-[9px] text-zinc-400">✕</span>
-                        </div>
+                      <li key={f} className={IN ? "flex items-center gap-3 text-sm text-white/60 line-through" : "flex items-center gap-3 text-sm text-zinc-400 line-through"}>
+                        {IN ? (
+                          <X size={16} strokeWidth={2.4} className="text-white/60 shrink-0" />
+                        ) : (
+                          <div className="w-5 h-5 rounded-full border border-brand-border flex items-center justify-center shrink-0">
+                            <span className="text-[9px] text-zinc-400">✕</span>
+                          </div>
+                        )}
                         {f}
                       </li>
                     ))}
@@ -219,7 +227,7 @@ export function PricingCards({ toggleDark = false }: { toggleDark?: boolean }) {
 
                   <Link
                     href={href}
-                    className="flex items-center justify-center gap-2 rounded-[10px] py-3.5 text-sm font-bold text-[#0B3D2E] bg-pine-400 hover:bg-pine-300 transition-colors border-0"
+                    className={IN ? "flex items-center justify-center gap-2 rounded-full py-3.5 text-sm font-bold text-[#047857] bg-white border-0" : "flex items-center justify-center gap-2 rounded-[10px] py-3.5 text-sm font-bold text-[#0B3D2E] bg-pine-400 hover:bg-pine-300 transition-colors border-0"}
                   >
                     {plan.cta}
                   </Link>
@@ -232,7 +240,7 @@ export function PricingCards({ toggleDark = false }: { toggleDark?: boolean }) {
           return (
             <div
               key={plan.name}
-              className="relative flex flex-col h-full rounded-[20px] border border-brand-border bg-brand-bg p-7 hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-colors"
+              className={IN ? "relative flex flex-col h-full rounded-[20px] border border-[#e3e6de] bg-white p-7 shadow-[0_4px_16px_rgba(16,26,16,0.04)]" : "relative flex flex-col h-full rounded-[20px] border border-brand-border bg-brand-bg p-7 hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-colors"}
             >
               {plan.badge && (
                 <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-white dark:bg-zinc-900 px-4 py-1 text-xs font-bold text-zinc-900 dark:text-zinc-100 whitespace-nowrap border border-zinc-200 dark:border-zinc-700">
@@ -240,12 +248,12 @@ export function PricingCards({ toggleDark = false }: { toggleDark?: boolean }) {
                 </div>
               )}
 
-              <p className="font-black text-zinc-900 dark:text-white text-lg mb-0.5">{plan.name}</p>
+              <p className={IN ? "font-extrabold text-[#1a1a1a] text-lg mb-0.5" : "font-black text-zinc-900 dark:text-white text-lg mb-0.5"}>{plan.name}</p>
               <p className="text-brand-muted text-xs mb-5">{plan.tagline}</p>
 
               <div className="mb-1">
                 <div className="flex items-end gap-1.5">
-                  <span className="text-4xl font-black text-zinc-900 dark:text-white tracking-tight">{displayPrice}</span>
+                  <span className={IN ? "text-4xl font-extrabold text-[#1a1a1a] tracking-tight" : "text-4xl font-black text-zinc-900 dark:text-white tracking-tight"}>{displayPrice}</span>
                   {displayPeriod && <span className="text-brand-muted text-sm mb-1">{displayPeriod}</span>}
                 </div>
                 {showAnnual &&"annualMonthlyEquiv" in plan && (plan as typeof plan & { annualMonthlyEquiv: string }).annualMonthlyEquiv && (
@@ -258,22 +266,30 @@ export function PricingCards({ toggleDark = false }: { toggleDark?: boolean }) {
                 {!plan.annualPrice && <p className="text-xs mt-1 invisible" aria-hidden="true">.</p>}
               </div>
 
-              <div className="h-px bg-brand-border my-5" />
+              <div className={IN ? "h-px bg-[#e3e6de] my-5" : "h-px bg-brand-border my-5"} />
 
               <ul className="space-y-3 flex-1 mb-8">
                 {plan.features.map(f => (
-                  <li key={f} className="flex items-center gap-3 text-sm text-zinc-600 dark:text-zinc-300">
-                    <div className="w-5 h-5 rounded-full border border-brand-border flex items-center justify-center shrink-0">
-                      <Check size={11} className="text-pine-500 dark:text-pine-400" />
-                    </div>
+                  <li key={f} className={IN ? "flex items-center gap-3 text-sm text-[#1a1a1a]" : "flex items-center gap-3 text-sm text-zinc-600 dark:text-zinc-300"}>
+                    {IN ? (
+                      <Check size={16} strokeWidth={2.4} className="text-[#047857] shrink-0" />
+                    ) : (
+                      <div className="w-5 h-5 rounded-full border border-brand-border flex items-center justify-center shrink-0">
+                        <Check size={11} className="text-pine-500 dark:text-pine-400" />
+                      </div>
+                    )}
                     {f}
                   </li>
                 ))}
                 {plan.notIncluded.map(f => (
-                  <li key={f} className="flex items-center gap-3 text-sm text-zinc-400 dark:text-zinc-600 line-through">
-                    <div className="w-5 h-5 rounded-full border border-brand-border flex items-center justify-center shrink-0">
-                      <span className="text-[9px] text-zinc-400">✕</span>
-                    </div>
+                  <li key={f} className={IN ? "flex items-center gap-3 text-sm text-[#9aa39a] line-through" : "flex items-center gap-3 text-sm text-zinc-400 dark:text-zinc-600 line-through"}>
+                    {IN ? (
+                      <X size={16} strokeWidth={2.4} className="text-[#9aa39a] shrink-0" />
+                    ) : (
+                      <div className="w-5 h-5 rounded-full border border-brand-border flex items-center justify-center shrink-0">
+                        <span className="text-[9px] text-zinc-400">✕</span>
+                      </div>
+                    )}
                     {f}
                   </li>
                 ))}
@@ -281,7 +297,7 @@ export function PricingCards({ toggleDark = false }: { toggleDark?: boolean }) {
 
               <Link
                 href={href}
-                className="flex items-center justify-center gap-2 rounded-[10px] py-3.5 text-sm font-bold transition-all shadow-sm bg-pine-800 text-white hover:bg-pine-700 border-0 shadow-none"
+                className={IN ? "flex items-center justify-center gap-2 rounded-full py-3.5 text-sm font-bold bg-[#047857] text-white border-0" : "flex items-center justify-center gap-2 rounded-[10px] py-3.5 text-sm font-bold transition-all shadow-sm bg-pine-800 text-white hover:bg-pine-700 border-0 shadow-none"}
               >
                 {plan.cta}
               </Link>

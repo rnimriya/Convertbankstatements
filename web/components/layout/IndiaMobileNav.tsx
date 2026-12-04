@@ -3,11 +3,13 @@
 import { useEffect, useState } from "react";
 import {
   ChevronDown,
+  ChevronRight,
   CircleHelp,
   Home,
   LayoutGrid,
   ListChecks,
   Mail,
+  Menu,
   Newspaper,
   Sparkles,
   Tag,
@@ -78,7 +80,7 @@ export function IndiaMobileNav({
   };
 
   const linkCls =
-    "flex items-center gap-3 rounded-xl px-3.5 py-3 text-[15px] font-semibold text-zinc-900 hover:bg-[#ECFDF5] hover:text-[#047857]";
+    "flex items-center gap-3 rounded-xl px-3.5 py-3 text-[15px] font-semibold text-[#1a1a1a] hover:bg-[#ecfdf5] hover:text-[#047857]";
   const iconCls = "shrink-0 text-[#047857]";
 
   return (
@@ -89,40 +91,42 @@ export function IndiaMobileNav({
         aria-label={labels.menu}
         aria-expanded={open}
         className={`grid h-10 w-10 cursor-pointer place-items-center rounded-full border lg:hidden ${
-          dark ? "border-white/30 text-white" : "border-[#E8E8E8] text-zinc-900"
+          dark ? "border-white/30 text-white" : "border-[#e3e6de] text-[#1a1a1a]"
         }`}
       >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-          <path d="M4 7h16M4 12h16M4 17h16" />
-        </svg>
+        <Menu size={20} strokeWidth={2} />
       </button>
 
       <div className={`fixed inset-0 z-[80] lg:hidden ${open ? "" : "pointer-events-none"}`} aria-hidden={!open}>
         {/* Backdrop */}
         <div
           onClick={close}
-          className={`absolute inset-0 bg-black/50 transition-opacity duration-300 ${open ? "opacity-100" : "opacity-0"}`}
+          className={`absolute inset-0 bg-black/50 ${open ? "opacity-100" : "opacity-0"}`}
         />
-        {/* Panel */}
+        {/* Panel — zero-animation theme: instant show/hide, no slide transition */}
         <aside
-          className={`absolute inset-y-0 left-0 flex w-[84vw] max-w-[320px] flex-col bg-white shadow-[24px_0_44px_rgba(11,11,15,.25)] transition-transform duration-300 ease-out ${
+          className={`absolute inset-y-0 left-0 flex w-[84vw] max-w-[320px] flex-col bg-white shadow-[24px_0_44px_rgba(16,26,16,.18)] ${
             open ? "translate-x-0" : "-translate-x-full"
           }`}
           role="dialog"
           aria-label={labels.menu}
         >
-          <div className="flex items-center justify-between border-b border-[#E7EFE9] px-4 py-3">
+          <div className="flex items-center justify-between border-b border-[#e3e6de] px-4 py-3">
             <Link href="/" onClick={close} className="flex items-center gap-2.5 shrink-0">
-              <img src="/logo.svg" alt="Convert Statement" className="h-9 w-9" />
-              <span className="font-display font-extrabold text-zinc-900 text-[16px] tracking-tight">
-                Convert Statement
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#047857" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden className="shrink-0">
+                <circle cx="12" cy="12" r="9.2" />
+                <path d="M8.2 9.6h6.4l-1.9-1.9" />
+                <path d="M15.8 14.4H9.4l1.9 1.9" />
+              </svg>
+              <span className="font-display font-extrabold text-[#1a1a1a] text-[16px] tracking-tight">
+                ConvertStatement
               </span>
             </Link>
             <button
               type="button"
               onClick={close}
               aria-label={labels.close}
-              className="grid h-10 w-10 place-items-center rounded-full border border-[#E8E8E8] text-zinc-900"
+              className="grid h-10 w-10 place-items-center rounded-full border border-[#e3e6de] text-[#1a1a1a]"
             >
               <X size={19} />
             </button>
@@ -144,11 +148,11 @@ export function IndiaMobileNav({
               Tools
               <ChevronDown
                 size={17}
-                className={`ml-auto shrink-0 text-zinc-400 transition-transform duration-200 ${toolsOpen ? "rotate-180" : ""}`}
+                className={`ml-auto shrink-0 text-[#9aa39a] ${toolsOpen ? "rotate-180" : ""}`}
               />
             </button>
             {toolsOpen && (
-              <div className="mb-1 ml-4 border-l border-[#E7EFE9] pl-2">
+              <div className="mb-1 ml-4 border-l border-[#e3e6de] pl-2">
                 <Link
                   href="/tools"
                   onClick={close}
@@ -158,7 +162,7 @@ export function IndiaMobileNav({
                 </Link>
                 {groups.map((group) => (
                   <div key={group.label}>
-                    <p className="px-2.5 pt-3 pb-1 text-[11px] font-extrabold uppercase tracking-[0.14em] text-zinc-400">
+                    <p className="px-2.5 pt-3 pb-1 text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#9aa39a]">
                       {group.label}
                     </p>
                     {group.items.map((item) => (
@@ -166,9 +170,9 @@ export function IndiaMobileNav({
                         key={item.href}
                         href={item.href}
                         onClick={close}
-                        className="flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm font-medium text-zinc-800 hover:bg-[#ECFDF5] hover:text-[#047857]"
+                        className="flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm font-medium text-[#374151] hover:bg-[#ecfdf5] hover:text-[#047857]"
                       >
-                        <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#047857]" />
+                        <ChevronRight size={14} strokeWidth={2.2} aria-hidden className="shrink-0 text-[#047857]" />
                         {item.label}
                       </Link>
                     ))}
@@ -203,7 +207,7 @@ export function IndiaMobileNav({
             </Link>
           </nav>
 
-          <div className="border-t border-[#E7EFE9] px-4 py-4">
+          <div className="border-t border-[#e3e6de] px-4 py-4">
             <div
               onClick={authClick}
               className="india-nav-auth flex items-center gap-2 [&>a]:flex-1 [&>a]:text-center [&>div]:flex-1"
@@ -213,15 +217,9 @@ export function IndiaMobileNav({
             <Link
               href="/#upload"
               onClick={close}
-              className="mt-3 flex items-center justify-center gap-2.5 whitespace-nowrap rounded-full border border-[#065F46] bg-[#047857] py-1.5 pl-1.5 pr-2 text-sm font-semibold text-white shadow-[0_4px_18px_rgba(4,120,87,.45)]"
+              className="mt-3 flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#047857] px-[22px] py-[11px] text-sm font-bold text-white hover:bg-[#065f46]"
             >
-              <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-zinc-900 text-lg font-bold leading-none text-white">
-                +
-              </span>
               <span>Convert a statement</span>
-              <span className="rounded-full bg-[#D1FAE5] px-2.5 py-[3px] text-[10.5px] font-extrabold tracking-wide text-[#047857]">
-                FREE
-              </span>
             </Link>
           </div>
         </aside>

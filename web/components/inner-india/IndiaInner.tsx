@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Check, Plus } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 
 /**
@@ -15,7 +15,7 @@ import { Link } from "@/i18n/navigation";
 
 export function IndiaEyebrow({ children, light = false }: { children: ReactNode; light?: boolean }) {
   return (
-    <p className={`text-[11px] font-bold uppercase tracking-[0.18em] mb-3.5 ${light ? "text-[#6ee7b7]" : "text-[#047857]"}`}>
+    <p className={`inline-block rounded-full px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.15em] mb-3.5 ${light ? "bg-[#34d399]/10 text-[#6ee7b7]" : "bg-[#ecfdf5] text-[#065f46]"}`}>
       {children}
     </p>
   );
@@ -35,15 +35,15 @@ export function IndiaSecHead({
   return (
     <div className={`max-w-[720px] mb-11 ${center ? "mx-auto text-center" : ""}`}>
       <IndiaEyebrow>{eyebrow}</IndiaEyebrow>
-      <h2 className="font-display text-3xl sm:text-[38px] font-extrabold tracking-tight leading-[1.15] text-[#0f172a]">{title}</h2>
-      {body && <p className="text-[17px] text-[#64748b] mt-3.5 leading-relaxed">{body}</p>}
+      <h2 className="font-display text-3xl sm:text-[38px] font-extrabold tracking-tight leading-[1.15] text-[#1a1a1a]">{title}</h2>
+      {body && <p className="text-[17px] text-[#6b7280] mt-3.5 leading-relaxed">{body}</p>}
     </div>
   );
 }
 
 export function IndiaIconTile({ children }: { children: ReactNode }) {
   return (
-    <div className="w-[52px] h-[52px] rounded-[14px] bg-[#ecfdf5] border border-[#d1fae5] flex items-center justify-center mb-[18px]">
+    <div className="w-11 h-11 rounded-xl bg-[#ecfdf5] text-[#047857] flex items-center justify-center mb-[18px]">
       {children}
     </div>
   );
@@ -79,7 +79,7 @@ export function IndiaHeadingBand({
           {title}
         </h1>
         {subtitle && (
-          <p className="text-[#d1fae5] text-[17px] leading-relaxed max-w-[640px] mx-auto mt-4">{subtitle}</p>
+          <p className="text-[#c8ddd2] text-[17px] leading-relaxed max-w-[640px] mx-auto mt-4">{subtitle}</p>
         )}
         {children}
       </div>
@@ -99,7 +99,7 @@ export function IndiaDropboxCard({ children, bare = false }: { children: ReactNo
     );
   }
   return (
-    <div className="mt-8 min-w-0 max-w-full bg-white border border-[#e2e8f0] rounded-xl p-5 sm:p-6 text-left shadow-[0_24px_50px_-24px_rgba(0,0,0,0.45)]">
+    <div className="mt-8 min-w-0 max-w-full bg-white border border-[#e3e6de] rounded-[18px] p-5 sm:p-6 text-left shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
       <div className="min-w-0 max-w-full overflow-x-auto">{children}</div>
     </div>
   );
@@ -109,9 +109,9 @@ export function IndiaDropboxCard({ children, bare = false }: { children: ReactNo
 export function IndiaTrustRow() {
   return (
     <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-6 text-[13px] font-semibold text-[#d1fae5]">
-      <span className="flex items-center gap-1.5"><CheckCircle2 size={14} className="text-[#34d399]" /> Your file is never stored</span>
-      <span className="flex items-center gap-1.5"><CheckCircle2 size={14} className="text-[#34d399]" /> Deleted at once after converting</span>
-      <span className="flex items-center gap-1.5"><CheckCircle2 size={14} className="text-[#34d399]" /> First 8 pages free — no account needed</span>
+      <span className="flex items-center gap-1.5"><Check size={15} strokeWidth={2.2} className="text-[#34d399]" /> Your file is never stored</span>
+      <span className="flex items-center gap-1.5"><Check size={15} strokeWidth={2.2} className="text-[#34d399]" /> Deleted at once after converting</span>
+      <span className="flex items-center gap-1.5"><Check size={15} strokeWidth={2.2} className="text-[#34d399]" /> First 8 pages free — no account needed</span>
     </div>
   );
 }
@@ -122,14 +122,14 @@ export function IndiaStepCards({ steps }: { steps: { title: string; body: string
   return (
     <div className={`grid ${cols} gap-6`}>
       {steps.map((s, i) => (
-        <div key={s.title} className="bg-white border border-[#e2e8f0] rounded-xl p-[30px]">
+        <div key={s.title} className="bg-white border border-[#e3e6de] rounded-[18px] p-6 shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
           <IndiaIconTile>
             <span className="text-[19px] font-extrabold text-[#047857]">{i + 1}</span>
           </IndiaIconTile>
-          <h3 className="text-[19px] font-extrabold tracking-tight text-[#0f172a] mb-2">
+          <h3 className="text-[17px] font-extrabold tracking-tight text-[#1a1a1a] mb-2">
             {i + 1}. {s.title}
           </h3>
-          <p className="text-[15px] text-[#64748b] leading-relaxed">{s.body}</p>
+          <p className="text-sm text-[#6b7280] leading-relaxed">{s.body}</p>
         </div>
       ))}
     </div>
@@ -141,9 +141,12 @@ export function IndiaFaqCards({ faqs }: { faqs: { q: string; a: string }[] }) {
   return (
     <div className="space-y-3 text-left">
       {faqs.map((f) => (
-        <details key={f.q} className="bg-white border border-[#e2e8f0] rounded-xl p-5">
-          <summary className="font-bold text-[#0f172a] cursor-pointer">{f.q}</summary>
-          <p className="text-sm text-[#64748b] leading-relaxed mt-2">{f.a}</p>
+        <details key={f.q} className="bg-white border border-[#e3e6de] rounded-[14px] px-5 py-4 shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
+          <summary className="flex items-center justify-between gap-4 font-bold text-[15px] text-[#1a1a1a] cursor-pointer list-none">
+            {f.q}
+            <Plus size={16} strokeWidth={2.2} className="shrink-0 text-[#047857]" />
+          </summary>
+          <p className="text-sm text-[#6b7280] leading-relaxed mt-2">{f.a}</p>
         </details>
       ))}
     </div>
@@ -162,13 +165,13 @@ export function IndiaLinkCards({
         <Link
           key={r.href}
           href={r.href}
-          className="flex flex-col rounded-xl border border-[#e2e8f0] bg-white p-5 hover:border-[#a7f3d0]"
+          className="flex flex-col rounded-[18px] border border-[#e3e6de] bg-white p-5 shadow-[0_4px_16px_rgba(16,26,16,0.04)] hover:border-[#a7f3d0]"
         >
           {r.img && (
-            <img src={r.img} alt="" width={52} height={52} loading="lazy" className="mb-3 h-[52px] w-[52px] rounded-[14px] bg-[#f8fafc] object-contain" />
+            <img src={r.img} alt="" width={52} height={52} loading="lazy" className="mb-3 h-[52px] w-[52px] rounded-xl bg-[#ecfdf5] object-contain" />
           )}
-          <span className="font-display text-[15.5px] font-bold text-[#0f172a]">{r.label}</span>
-          <span className="mt-1 flex-1 text-[13px] leading-relaxed text-[#64748b]">{r.desc}</span>
+          <span className="font-display text-[15.5px] font-bold text-[#1a1a1a]">{r.label}</span>
+          <span className="mt-1 flex-1 text-[13px] leading-relaxed text-[#6b7280]">{r.desc}</span>
           <span className="mt-3 inline-flex items-center gap-1 text-[13px] font-semibold text-[#047857]">
             Open tool <ArrowRight className="h-3.5 w-3.5" />
           </span>
@@ -195,20 +198,20 @@ export function IndiaFinalCta({
   secondaryLabel?: string;
 }) {
   return (
-    <div className="bg-[#0f172a] text-white text-center rounded-xl px-8 py-16">
+    <div className="bg-[#101a10] text-white text-center rounded-[22px] px-8 py-12">
       <h2 className="font-display text-3xl sm:text-[38px] font-extrabold tracking-tight">{title}</h2>
-      <p className="text-[#cbd5e1] text-[17px] max-w-[560px] mx-auto mt-3.5 leading-relaxed">{body}</p>
+      <p className="text-[#c7d2c7] text-[17px] max-w-[560px] mx-auto mt-3.5 leading-relaxed">{body}</p>
       <div className="flex flex-wrap justify-center gap-3 mt-[30px]">
         <a
           href={href}
-          className="inline-flex items-center gap-2 rounded-xl bg-white px-[30px] py-4 text-[17px] font-bold text-[#0f172a] whitespace-nowrap"
+          className="inline-flex items-center gap-2 rounded-full bg-[#047857] px-[30px] py-4 text-[17px] font-bold text-white whitespace-nowrap"
         >
           {label} <ArrowRight size={17} />
         </a>
         {secondaryHref && secondaryLabel && (
           <Link
             href={secondaryHref}
-            className="inline-flex items-center gap-2 rounded-xl border border-white/30 px-[30px] py-4 text-[17px] font-bold text-white whitespace-nowrap"
+            className="inline-flex items-center gap-2 rounded-full border border-white/30 px-[30px] py-4 text-[17px] font-bold text-white whitespace-nowrap"
           >
             {secondaryLabel}
           </Link>
@@ -222,9 +225,9 @@ export function IndiaFinalCta({
 export function IndiaStickyBar() {
   return (
     <>
-      <div className="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white border-t border-[#e2e8f0] shadow-[0_-4px_16px_rgba(0,0,0,0.12)] grid grid-cols-3 text-center text-[13px] font-bold">
-        <a href="/tools" className="py-3.5 text-[#0f172a]">Tools</a>
-        <a href="/pricing" className="py-3.5 text-[#0f172a]">Pricing</a>
+      <div className="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white border-t border-[#e3e6de] shadow-[0_-4px_16px_rgba(16,26,16,0.08)] grid grid-cols-3 text-center text-[13px] font-bold">
+        <a href="/tools" className="py-3.5 text-[#1a1a1a]">Tools</a>
+        <a href="/pricing" className="py-3.5 text-[#1a1a1a]">Pricing</a>
         <a href="/#upload" className="py-3.5 bg-[#047857] text-white">Convert Free</a>
       </div>
       <div className="h-14 md:hidden" />

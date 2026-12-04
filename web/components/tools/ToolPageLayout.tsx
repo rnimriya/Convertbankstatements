@@ -15,7 +15,7 @@ import {
   IndiaStickyBar,
 } from "@/components/inner-india/IndiaInner";
 import {
-  CheckCircle2,
+  Check, CheckCircle2,
   Zap, Shield, Lock,
 } from "lucide-react";
 
@@ -116,7 +116,7 @@ export async function ToolPageLayout({
         <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
         <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
         <Navbar />
-        <main className="overflow-x-hidden bg-[#FAFAFC]">
+        <main className="overflow-x-hidden bg-[#f8f9f5]">
 
           {/* Hero Sample 1 (owner 2026-11-27): no eyebrow above the H1,
               dropbox directly on the dark band (no white card). */}
@@ -125,7 +125,7 @@ export async function ToolPageLayout({
               <div className="min-w-0 max-w-full">
                 {tool}
                 <div className="mt-4 flex items-center justify-center gap-2">
-                  <CheckCircle2 size={14} className="shrink-0 text-[#34d399]" />
+                  <Check size={15} strokeWidth={2.2} className="shrink-0 text-[#34d399]" />
                   <p className="text-[12.5px] text-white/60">
                     <span className="font-semibold text-white/80">Safe and private</span>
                     {" "}— {privacyLine}
@@ -136,11 +136,11 @@ export async function ToolPageLayout({
           </IndiaHeadingBand>
 
           <div className="w-full max-w-7xl mx-auto px-4 mt-6">
-            <div className="pt-6 border-t border-[#e2e8f0]">
+            <div className="pt-6 border-t border-[#e3e6de]">
               <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
-                {pills.map(({ icon, label }) => (
-                  <div key={label} className="flex items-center gap-2 text-[12.5px] text-[#64748b]">
-                    <span className="text-[#047857]">{icon}</span>
+                {pills.map(({ label }) => (
+                  <div key={label} className="flex items-center gap-2 text-[12.5px] text-[#6b7280]">
+                    <Check size={15} strokeWidth={2.2} className="shrink-0 text-[#047857]" />
                     <span>{label}</span>
                   </div>
                 ))}
@@ -148,7 +148,7 @@ export async function ToolPageLayout({
             </div>
           </div>
 
-          <section id="how-it-works" className="py-20 bg-white border-y border-[#e2e8f0] scroll-mt-24 mt-10">
+          <section id="how-it-works" className="py-20 border-y border-[#e3e6de] scroll-mt-24 mt-10">
             <div className="max-w-7xl mx-auto px-4">
               <IndiaSecHead center eyebrow="How it works" title={howToName} />
               <IndiaStepCards steps={effSteps} />
@@ -175,7 +175,7 @@ export async function ToolPageLayout({
             </div>
           </section>
 
-          <section id="faq" className="py-20 bg-white border-y border-[#e2e8f0] scroll-mt-24">
+          <section id="faq" className="py-20 border-y border-[#e3e6de] scroll-mt-24">
             <div className="max-w-7xl mx-auto px-4">
               <IndiaSecHead center eyebrow="FAQ" title="Common questions" />
               <div className="max-w-4xl mx-auto">

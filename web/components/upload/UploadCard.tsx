@@ -610,14 +610,14 @@ export function UploadCard({ billing, onBillingUpdate, userEmail, hasSheetsAcces
                       <>
                         {dark && (
                           <>
-                            <div className="mb-[18px] flex h-16 w-16 items-center justify-center rounded-full bg-[#34d399]/[0.14]">
-                              <Upload size={30} className="text-[#34d399]" strokeWidth={2.2} />
+                            <div className="mb-[14px] flex h-[60px] w-[60px] items-center justify-center rounded-full border-[1.5px] border-white/35 bg-transparent">
+                              <Upload size={26} className="text-[#34d399]" strokeWidth={1.8} />
                             </div>
                             <p className="text-xl font-extrabold text-white">Drop your bank statement PDF here</p>
                             {IN ? (
-                              <p className="mt-2 text-sm font-semibold text-[#8fb3a4]">or click here to choose a file from your device</p>
+                              <p className="mt-2 text-sm font-semibold text-[#b9d4c6]">or click here to choose a file from your device</p>
                             ) : (
-                              <p className="my-3.5 text-sm font-semibold text-[#8fb3a4]">or</p>
+                              <p className="my-3.5 text-sm font-semibold text-[#b9d4c6]">or</p>
                             )}
                           </>
                         )}
@@ -758,8 +758,8 @@ export function UploadCard({ billing, onBillingUpdate, userEmail, hasSheetsAcces
                         className={cn("flex items-center gap-1.5 rounded-lg border px-2.5 text-[13px] font-bold transition-all", fullWidth ?"py-1" :"py-1.5",
                           dark
                             ? (active
-                                ?"border-transparent text-white bg-[#047857]"
-                                :"border-white/25 bg-white/[0.06] text-[#a7f3d0] hover:border-white/40")
+                                ?"rounded-full border-transparent text-white bg-[#047857]"
+                                :"rounded-full border-[rgba(52,211,153,.45)] bg-[rgba(52,211,153,.12)] text-[#a7f3d0] hover:border-[rgba(52,211,153,.7)]")
                             : (active
                                 ?"border-transparent text-white bg-[#0B1F16]"
                                 :"border-brand-border bg-brand-surface text-brand-muted hover:border-zinc-300 dark:hover:border-zinc-700")
