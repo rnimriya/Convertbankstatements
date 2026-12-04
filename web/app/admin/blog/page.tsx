@@ -8,65 +8,99 @@ export const dynamic = "force-dynamic";
 
 export const metadata = { title: "Admin - Blog Posts" };
 
-export default async function AdminBlogPage() {
+const GREEN = "#047857";
+const GREEN_DARK = "#065f46";
+const LINE = "#e7ede8";
+const MUTED = "#6b7a71";
+
+export default async function AdminBlogPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ q?: string }>;
+}) {
   if (!(await getAdminSession())) {
     redirect("/login");
   }
 
-  const posts = getAllPosts();
+  const { q } = await searchParams;
+  const query = (q ?? "").trim().toLowerCase();
+  const allPosts = getAllPosts();
+  const posts = query
+    ? allPosts.filter(
+        (p) => p.title.toLowerCase().includes(query) || p.slug.toLowerCase().includes(query)
+      )
+    : allPosts;
 
   return (
-    <main className="min-h-screen bg-white dark:bg-[#0a0a0a] px-6 py-10">
-      <div className="mx-auto max-w-5xl">
-        <div className="flex items-center justify-between mb-8">
-          <div>
-            <h1 className="text-[1.2rem] font-extrabold text-zinc-900 dark:text-white">Blog Posts</h1>
-            <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-              {posts.length} total posts
-            </p>
-          </div>
+    <>
+      <div className="mb-5 flex flex-wrap items-end gap-4">
+        <div>
+          <h1 className="text-[28px] font-extrabold leading-tight tracking-tight">Blog Posts</h1>
+          <p className="mt-1 text-[13px]" style={{ color: MUTED }}>
+            {query
+              ? `${posts.length} of ${allPosts.length} posts match “${q}”`
+              : `${allPosts.length} total posts`}
+          </p>
+        </div>
+        <div className="ml-auto flex gap-2.5">
+          {query && (
+            <Link
+              href="/admin/blog"
+              className="inline-flex h-10 items-center rounded-full border bg-white px-[18px] text-[13px] font-bold text-[#14201a]"
+              style={{ borderColor: LINE }}
+            >
+              Clear search
+            </Link>
+          )}
           <Link
             href="/admin/blog/new"
-            className="rounded-[20px] bg-brand-400 px-4 py-2.5 text-sm font-bold text-black hover:bg-brand-300 transition-colors shadow-glow-sm"
+            className="inline-flex h-10 items-center gap-2 rounded-full px-[18px] text-[13px] font-bold text-white"
+            style={{ backgroundColor: GREEN }}
           >
-            + New Post
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+              <path d="M12 5v14M5 12h14" />
+            </svg>
+            New Post
           </Link>
         </div>
+      </div>
 
-        <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 overflow-hidden">
+      <div
+        className="overflow-hidden rounded-[18px] border bg-white"
+        style={{ borderColor: LINE, boxShadow: "0 2px 14px rgba(6,60,40,.06)" }}
+      >
+        <div className="overflow-x-auto">
           <table className="w-full text-sm">
             <thead>
-              <tr className="bg-zinc-50 dark:bg-white dark:bg-zinc-950/5 border-b border-zinc-200 dark:border-zinc-800">
-                <th className="px-4 py-3 text-left font-semibold text-zinc-600 dark:text-zinc-300">Title</th>
-                <th className="px-4 py-3 text-left font-semibold text-zinc-600 dark:text-zinc-300 hidden sm:table-cell">Author</th>
-                <th className="px-4 py-3 text-left font-semibold text-zinc-600 dark:text-zinc-300 hidden md:table-cell">Date</th>
-                <th className="px-4 py-3 text-left font-semibold text-zinc-600 dark:text-zinc-300">Status</th>
-                <th className="px-4 py-3 text-left font-semibold text-zinc-600 dark:text-zinc-300">Actions</th>
+              <tr className="border-b bg-[#fbfcfa]" style={{ borderColor: LINE }}>
+                <th className="px-4 py-3 text-left text-[11px] font-extrabold uppercase tracking-wide" style={{ color: MUTED }}>Title</th>
+                <th className="hidden px-4 py-3 text-left text-[11px] font-extrabold uppercase tracking-wide sm:table-cell" style={{ color: MUTED }}>Author</th>
+                <th className="hidden px-4 py-3 text-left text-[11px] font-extrabold uppercase tracking-wide md:table-cell" style={{ color: MUTED }}>Date</th>
+                <th className="px-4 py-3 text-left text-[11px] font-extrabold uppercase tracking-wide" style={{ color: MUTED }}>Status</th>
+                <th className="px-4 py-3 text-left text-[11px] font-extrabold uppercase tracking-wide" style={{ color: MUTED }}>Actions</th>
               </tr>
             </thead>
             <tbody>
-              {posts.map((post, i) => (
-                <tr
-                  key={post.id}
-                  className={`border-b border-zinc-100 dark:border-white/5 ${i % 2 === 0 ? "" : "bg-zinc-50 dark:bg-zinc-900/50 dark:bg-white dark:bg-zinc-950/[0.02]"}`}
-                >
+              {posts.map((post) => (
+                <tr key={post.id} className="border-b border-[#f0f4f1] last:border-b-0">
                   <td className="px-4 py-3">
                     <div>
-                      <p className="font-medium text-zinc-900 dark:text-white line-clamp-1">{post.title}</p>
-                      <p className="text-xs text-zinc-400 dark:text-zinc-500 mt-0.5">{post.slug}</p>
+                      <p className="line-clamp-1 font-semibold text-[#14201a]">{post.title}</p>
+                      <p className="mt-0.5 text-xs" style={{ color: MUTED }}>{post.slug}</p>
                     </div>
                   </td>
-                  <td className="px-4 py-3 text-zinc-500 dark:text-zinc-400 hidden sm:table-cell">{post.author}</td>
-                  <td className="px-4 py-3 text-zinc-500 dark:text-zinc-400 hidden md:table-cell">
+                  <td className="hidden px-4 py-3 sm:table-cell" style={{ color: MUTED }}>{post.author}</td>
+                  <td className="hidden px-4 py-3 md:table-cell" style={{ color: MUTED }}>
                     {new Date(post.createdAt).toLocaleDateString("en-IN")}
                   </td>
                   <td className="px-4 py-3">
                     <span
-                      className={`inline-block rounded-full px-2 py-0.5 text-[11px] font-semibold ${
+                      className="inline-block whitespace-nowrap rounded-full px-2.5 py-1 text-[11px] font-extrabold"
+                      style={
                         post.published
-                          ? "bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400"
-                          : "bg-zinc-100 dark:bg-white dark:bg-zinc-950/10 text-zinc-500 dark:text-zinc-400"
-                      }`}
+                          ? { backgroundColor: "#d9f2e6", color: GREEN_DARK }
+                          : { backgroundColor: "#eef1ee", color: MUTED }
+                      }
                     >
                       {post.published ? "Published" : "Draft"}
                     </span>
@@ -76,7 +110,8 @@ export default async function AdminBlogPage() {
                       <Link
                         href={`/blog/${post.slug}`}
                         target="_blank"
-                        className="text-pine-500 dark:text-pine-400 hover:underline text-xs"
+                        className="text-xs font-bold hover:underline"
+                        style={{ color: GREEN }}
                       >
                         View
                       </Link>
@@ -87,11 +122,17 @@ export default async function AdminBlogPage() {
                   </td>
                 </tr>
               ))}
+              {posts.length === 0 && (
+                <tr>
+                  <td colSpan={5} className="px-4 py-10 text-center text-[13px] font-semibold" style={{ color: MUTED }}>
+                    No posts found{query ? ` for “${q}”` : ""}.
+                  </td>
+                </tr>
+              )}
             </tbody>
           </table>
         </div>
       </div>
-    </main>
+    </>
   );
 }
-

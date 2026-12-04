@@ -808,3 +808,187 @@ export async function getConversionLogs(userId: string): Promise<ConversionLog[]
   const logFile = path.join(process.cwd(), "data", `logs_${userId}.json`);
   try { return JSON.parse(await fs.readFile(logFile, "utf8")); } catch { return []; }
 }
+
+// ── Admin aggregate stats (read-only) ───────────────────────────────────────
+
+/**
+ * Read-only aggregates for the admin dashboard. Deliberately avoids
+ * findById/maybeResetPeriod/ensureSeed so rendering the dashboard never
+ * writes to the store. Returns null if the store can't be read — the
+ * dashboard then shows "—" instead of numbers.
+ *
+ * Conversion counts come from the per-user conversion logs, which retain
+ * only the last 50 entries per user (see addConversionLog), so totals are
+ * "conversions in retained logs", not a lifetime ledger.
+ */
+export interface AdminStats {
+  totalUsers: number;
+  paidUsers: number;
+  byTier: Record<User["tier"], number>;
+  /** Sum of pagesUsed across users (current billing period for paid tiers). */
+  totalPagesUsed: number;
+  newSignups7d: number;
+  unverifiedUsers: number;
+  /** FREE-tier users who have used their full free page allowance. */
+  freeAtLimit: number;
+  conversionsTotal: number;
+  conversionsToday: number;
+  conversions7d: number;
+  /** Last 7 UTC days, oldest → newest. */
+  conversionsByDay: { date: string; count: number }[];
+  recentConversions: (ConversionLog & { userEmail: string })[];
+}
+
+interface RawUserStats {
+  id: string;
+  email: string;
+  tier: User["tier"];
+  pagesUsed: number;
+  monthlyPageLimit: number;
+  createdAt: string;
+  emailVerified: boolean;
+}
+
+export async function getAdminStats(): Promise<AdminStats | null> {
+  try {
+    const users: RawUserStats[] = [];
+    const logs: ConversionLog[] = [];
+
+    if (useRedis()) {
+      const redis = r();
+
+      // All user hashes (SCAN — no KEYS, capped for safety).
+      let cursor = "0";
+      const userKeys: string[] = [];
+      do {
+        const [next, keys] = await redis.scan(cursor, { match: "cs:user:*", count: 200 });
+        cursor = String(next);
+        userKeys.push(...keys);
+      } while (cursor !== "0" && userKeys.length < 10000);
+
+      for (let i = 0; i < userKeys.length; i += 100) {
+        const pipe = redis.pipeline();
+        for (const k of userKeys.slice(i, i + 100)) pipe.hgetall(k);
+        const results = (await pipe.exec()) as (Record<string, unknown> | null)[];
+        for (const h of results) {
+          if (!h || !h.id || !h.email) continue;
+          users.push({
+            id: String(h.id),
+            email: String(h.email),
+            tier: String(h.tier || "FREE") as User["tier"],
+            pagesUsed: parseInt(String(h.pagesUsed ?? "0"), 10) || 0,
+            monthlyPageLimit: parseInt(String(h.monthlyPageLimit ?? "8"), 10) || 0,
+            createdAt: String(h.createdAt ?? ""),
+            emailVerified: String(h.emailVerified) === "1",
+          });
+        }
+      }
+
+      // All per-user conversion log lists.
+      cursor = "0";
+      const logKeys: string[] = [];
+      do {
+        const [next, keys] = await redis.scan(cursor, { match: "cs:logs:*", count: 200 });
+        cursor = String(next);
+        logKeys.push(...keys);
+      } while (cursor !== "0" && logKeys.length < 10000);
+
+      for (let i = 0; i < logKeys.length; i += 100) {
+        const pipe = redis.pipeline();
+        for (const k of logKeys.slice(i, i + 100)) pipe.lrange(k, 0, 49);
+        const results = (await pipe.exec()) as (unknown[] | null)[];
+        for (const raw of results) {
+          if (!raw) continue;
+          for (const s of raw) {
+            try {
+              logs.push(typeof s === "string" ? (JSON.parse(s) as ConversionLog) : (s as ConversionLog));
+            } catch { /* skip malformed entry */ }
+          }
+        }
+      }
+    } else {
+      const all = await fileRead();
+      for (const u of all) {
+        users.push({
+          id: u.id,
+          email: u.email,
+          tier: u.tier,
+          pagesUsed: u.pagesUsed,
+          monthlyPageLimit: u.monthlyPageLimit,
+          createdAt: u.createdAt,
+          emailVerified: Boolean(u.emailVerified),
+        });
+      }
+      const dataDir = path.join(process.cwd(), "data");
+      let files: string[] = [];
+      try { files = await fs.readdir(dataDir); } catch { /* no data dir yet */ }
+      for (const f of files) {
+        if (!f.startsWith("logs_") || !f.endsWith(".json")) continue;
+        try {
+          const arr = JSON.parse(await fs.readFile(path.join(dataDir, f), "utf8")) as ConversionLog[];
+          logs.push(...arr);
+        } catch { /* skip unreadable log file */ }
+      }
+    }
+
+    const now = new Date();
+    const todayKey = now.toISOString().slice(0, 10);
+    const sevenDaysAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
+
+    const byTier: Record<User["tier"], number> = { FREE: 0, BASIC: 0, PRO: 0, BUSINESS: 0 };
+    let totalPagesUsed = 0;
+    let newSignups7d = 0;
+    let unverifiedUsers = 0;
+    let freeAtLimit = 0;
+    const emailById = new Map<string, string>();
+    for (const u of users) {
+      if (byTier[u.tier] !== undefined) byTier[u.tier]++;
+      else byTier.FREE++;
+      totalPagesUsed += u.pagesUsed;
+      if (u.createdAt && new Date(u.createdAt) >= sevenDaysAgo) newSignups7d++;
+      if (!u.emailVerified) unverifiedUsers++;
+      if (u.tier === "FREE" && u.monthlyPageLimit > 0 && u.pagesUsed >= u.monthlyPageLimit) freeAtLimit++;
+      emailById.set(u.id, u.email);
+    }
+
+    const conversionsByDay: { date: string; count: number }[] = [];
+    for (let i = 6; i >= 0; i--) {
+      const d = new Date(now.getTime() - i * 24 * 60 * 60 * 1000);
+      conversionsByDay.push({ date: d.toISOString().slice(0, 10), count: 0 });
+    }
+    const dayIndex = new Map(conversionsByDay.map((d, i) => [d.date, i]));
+    let conversionsToday = 0;
+    let conversions7d = 0;
+    for (const log of logs) {
+      const k = (log.createdAt ?? "").slice(0, 10);
+      if (k === todayKey) conversionsToday++;
+      const idx = dayIndex.get(k);
+      if (idx !== undefined) {
+        conversionsByDay[idx].count++;
+        conversions7d++;
+      }
+    }
+
+    const recentConversions = [...logs]
+      .sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime())
+      .slice(0, 5)
+      .map((l) => ({ ...l, userEmail: emailById.get(l.userId) ?? "unknown user" }));
+
+    return {
+      totalUsers: users.length,
+      paidUsers: users.length - byTier.FREE,
+      byTier,
+      totalPagesUsed,
+      newSignups7d,
+      unverifiedUsers,
+      freeAtLimit,
+      conversionsTotal: logs.length,
+      conversionsToday,
+      conversions7d,
+      conversionsByDay,
+      recentConversions,
+    };
+  } catch {
+    return null;
+  }
+}
