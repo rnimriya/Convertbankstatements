@@ -6783,4 +6783,214 @@ export const GENERATED_POSTS: BlogPost[] = [
 <p>Yes — download twelve monthly relevés, convert each one, and combine the spreadsheets. That is the standard pattern for French tax declarations and cross-border filing.</p>
 <p>Ready to turn your relevés into working data? Start on the <a href="/banks/caisse-d-epargne">Caisse d'Epargne page</a>, or <a href="/">convert your statement to Excel</a> now and keep your books in both languages straight.</p>`,
   },
+  {
+    id: "gen-2026-12-04-01",
+    slug: "estimated-taxes-due-dates-2026",
+    title: "Estimated Taxes Due Dates 2026: Every Deadline to Know",
+    excerpt: "Estimated taxes due dates 2026 explained: all four quarterly deadlines, who must pay, safe harbor amounts, and how bank statement totals make each payment easy.",
+    featureImage: "/blog/estimated-taxes-due-dates-2026.webp",
+    author: "David Chen, CPA",
+    tags: ["taxes", "estimated taxes", "freelancers", "small business"],
+    published: true,
+    createdAt: "2026-12-04T08:00:00Z",
+    updatedAt: "2026-12-04T08:00:00Z",
+    content: `<p>If you work for yourself, the estimated taxes due dates 2026 calendar is not optional reading — it is the schedule the IRS uses to decide whether you paid enough, on time, during the year. Miss a date or pay too little and the underpayment penalty applies even if you file a perfect return in April. This guide walks through every 2026 deadline, who has to pay, how to estimate the right amount, and how clean bank records make each quarterly payment a five-minute job instead of a weekend project.</p>
+<h2>Estimated taxes due dates 2026: the four deadlines</h2>
+<p>For tax year 2026, individual estimated tax payments follow the standard quarterly pattern. The first payment, covering income from January 1 through March 31, is due April 15, 2026. The second payment, for April 1 through May 31, is due June 15, 2026. The third, covering June 1 through August 31, is due September 15, 2026. The fourth and final payment, for September 1 through December 31, is due January 15, 2027. Notice the periods are not equal quarters — the second period is only two months and the fourth is four months — because the IRS built the schedule around the April filing season.</p>
+<p>When a due date falls on a weekend or a federal holiday, the deadline moves to the next business day. State estimated tax dates often mirror the federal ones, but not always, so check your state revenue department calendar separately. If you are reading this in December, the payment that matters most is the fourth one: January 15, 2027 is close, and it covers your strongest earning months of the year for many seasonal businesses.</p>
+<h2>Estimated taxes due dates 2026: who has to pay</h2>
+<p>You generally need to pay estimated taxes if you expect to owe at least $1,000 in federal tax after subtracting withholding and credits, and you expect your withholding to cover less than 90% of this year's tax or less than 100% of last year's tax (110% if your adjusted gross income was over $150,000). Freelancers, gig workers, landlords, investors with large capital gains, and small business owners who take draws instead of a salary are the usual candidates.</p>
+<p>If you have a W-2 job plus side income, you have a second option: increase the withholding on your paycheck instead of sending quarterly payments. Withholding is treated as paid evenly throughout the year, which can erase an underpayment penalty that quarterly payments made late cannot. Many people with both income types use a mix — modest extra withholding plus one or two estimated payments for the side income.</p>
+<figure><img src="/blog/estimated-taxes-due-dates-2026-inline-1.webp" alt="Estimated taxes due dates 2026 — freelancer marking quarterly payment deadlines on a desk calendar" width="1200" height="800" loading="lazy" /><figcaption>Four deadlines a year keep self-employed tax payments on track</figcaption></figure>
+<h2>How to estimate the right amount each quarter</h2>
+<p>Start with your expected net profit for the period: gross income minus ordinary business expenses. Multiply that profit by your combined rate. For most self-employed people that means the 15.3% self-employment tax on 92.35% of net earnings, plus federal income tax at your marginal rate, plus any state tax. A rough combined set-aside of 25% to 30% of net profit works for many single filers in middle brackets, but your real number depends on deductions, retirement contributions, and other income.</p>
+<p>The safest method is the safe harbor rule: pay at least 100% of last year's total tax (110% above the income threshold) in four equal installments and you avoid the underpayment penalty even if this year's bill turns out higher. You will still owe the difference in April, but there is no penalty for the shortfall. Pair this with a separate savings account for tax money so the cash is actually there when each date arrives. Our guide to <a href="/blog/self-employment-tax">self-employment tax</a> breaks down the rate and forms in more detail.</p>
+<h2>Use your bank statements to make estimates accurate</h2>
+<p>Estimates go wrong when the income number is a guess. The fix is boring but effective: reconcile your business bank account monthly, then total the deposits and deductible outflows for the quarter. Converting each monthly statement PDF into a spreadsheet gives you sortable rows you can filter by payee, tag as income or expense, and sum in seconds. That is exactly what the <a href="/bank-statement-to-excel">bank statement to Excel converter</a> on this site is built for — upload the PDF, download clean columns, and your quarterly profit number stops being an opinion.</p>
+<p>Keep a simple running sheet with one tab per quarter: total deposits, total business expenses, net profit, tax set aside, and payment confirmation numbers. When January arrives, the fourth payment is already calculated. The same sheet feeds your <a href="/blog/month-end-close-checklist">month-end close checklist</a> routine, so tax season becomes a printout rather than a reconstruction.</p>
+<figure><img src="/blog/estimated-taxes-due-dates-2026-inline-2.webp" alt="Estimated taxes due dates 2026 — small business owner reviewing converted bank statement spreadsheet at home" width="1200" height="800" loading="lazy" /><figcaption>Monthly statement totals turn quarterly estimates into simple math</figcaption></figure>
+<h2>What happens if you pay late or too little</h2>
+<p>The IRS charges an underpayment penalty calculated like interest on the shortfall for the period it was late. The rate adjusts quarterly with federal interest rates, so it is not huge — but it is also not deductible, and it stacks across all four periods. Filing Form 2210 with your return lets you show that your income was seasonal (the annualized income method), which can reduce the penalty if you earned most of your money late in the year. You can also request a waiver for casualty, disaster, or unusual circumstances.</p>
+<p>Paying late is still better than not paying. Penalties and interest stop growing on the portion you have paid, and the IRS applies payments to the earliest underpaid period first. If cash is tight in January, pay what you can by the deadline and the rest as soon as possible. Then fix the system: automatic monthly transfers to a tax savings account prevent the same crunch next year. For a bigger picture of cash planning, see our <a href="/blog/cash-flow-statement-example">cash flow statement example</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>What are the estimated taxes due dates 2026 for individuals?</h3>
+<p>April 15, 2026; June 15, 2026; September 15, 2026; and January 15, 2027. If a date lands on a weekend or federal holiday, it shifts to the next business day.</p>
+<h3>How much should I set aside for each quarterly payment?</h3>
+<p>A common starting point is 25% to 30% of net profit, covering self-employment tax plus income tax. Use the safe harbor amount — 100% of last year's tax, or 110% if your income was above $150,000 — to guarantee no underpayment penalty.</p>
+<h3>Can I skip a payment if I had no income that quarter?</h3>
+<p>Yes. Estimated taxes follow your actual income. If you earned nothing in a period, no payment is due for it, but keep records showing the zero-income months in case the IRS asks.</p>
+<h3>How do I pay estimated taxes online?</h3>
+<p>Use IRS Direct Pay from your bank account, the EFTPS system, or a debit or credit card through an IRS-approved processor. Keep the confirmation number with your quarterly records.</p>
+<h3>Do I need to pay state estimated taxes too?</h3>
+<p>Most states with an income tax have their own estimated payment schedule and thresholds. Check your state revenue department site — the dates often match the federal ones but the amounts and forms differ.</p>
+<p>Ready to make every quarter painless? Convert your monthly statements with the <a href="/">bank statement converter</a>, keep one running tax sheet, and check the <a href="/pricing">pricing page</a> if you process statements for clients. The deadlines are fixed — your system for meeting them does not have to hurt.</p>`,
+  },
+  {
+    id: "gen-2026-12-04-02",
+    slug: "bank-statement-loans",
+    title: "Bank Statement Loans: How Lenders Verify Your Income",
+    excerpt: "Bank statement loans explained: how lenders average 12 to 24 months of deposits, what underwriters check, and how to prepare statements so income qualifies.",
+    featureImage: "/blog/bank-statement-loans.webp",
+    author: "Sarah Mitchell",
+    tags: ["loans", "mortgage", "self-employed", "bank statements"],
+    published: true,
+    createdAt: "2026-12-04T08:00:00Z",
+    updatedAt: "2026-12-04T08:00:00Z",
+    content: `<p>Bank statement loans exist because millions of self-employed people earn real money that tax returns make look small. If you write off every legitimate business expense, your taxable income drops — and a traditional mortgage lender, reading only that return, concludes you cannot afford the house. This guide explains how bank statement loans work, what lenders actually look for in your statements, and how to prepare twelve to twenty-four months of records so your application reads like a steady paycheck instead of a puzzle.</p>
+<h2>What bank statement loans are and who they fit</h2>
+<p>A bank statement loan is a mortgage or business loan underwritten from your bank deposits rather than tax returns or pay stubs. Lenders average your deposits over 12 or 24 months, apply an expense factor to estimate true income, and use that figure for the debt-to-income calculation. The product was built for self-employed borrowers, freelancers, gig workers, and business owners whose tax returns understate cash flow because of deductions, depreciation, or pass-through structures.</p>
+<p>These loans sit in the non-QM (non-qualified mortgage) category, which means rates run higher than conventional loans and down payment requirements are usually larger — often 10% to 20% or more. In exchange, you skip the two-year tax return requirement that blocks many otherwise strong borrowers. If your income is genuinely low, the loan will not rescue you; lenders still verify that deposits are consistent and sufficient.</p>
+<h2>How lenders read your bank statements</h2>
+<p>Underwriters look at three things: consistency, source, and trend. Consistency means deposits arrive regularly and in similar ranges month to month. Source means large deposits can be explained — a $15,000 wire from a client is fine with an invoice or contract behind it, while unexplained cash deposits raise questions. Trend means the recent months should not show a sharp decline; a business winding down is a risk lenders price in or decline.</p>
+<p>For business accounts, lenders typically apply an expense factor — commonly 50% — unless a CPA letter or profit and loss statement supports a lower figure. That is why the same deposits produce different qualifying income at different lenders. Personal accounts used for business income get examined even more closely, because mixing personal spending with business deposits makes the income picture harder to defend.</p>
+<figure><img src="/blog/bank-statement-loans-inline-1.webp" alt="Bank statement loans — self-employed borrower organizing printed bank statements for a mortgage application" width="1200" height="800" loading="lazy" /><figcaption>Lenders average 12 to 24 months of deposits to estimate income</figcaption></figure>
+<h2>Prepare your statements before you apply</h2>
+<p>Download complete monthly statements — every page, including the summary page with beginning and ending balances. Screenshots of online banking activity usually fail underwriting because they lack account numbers, statement periods, and running balances. If your bank only keeps a limited history online, request older statements early; banks can take days to produce archived PDFs.</p>
+<p>Next, make the deposits explainable. Match large deposits to invoices, contracts, or payment platform reports, and keep those documents in the same folder. If you receive income through Stripe, PayPal, or similar platforms, download the payout reports too — lenders accept them as supporting evidence when deposits land as lump sums. Converting your statement PDFs into spreadsheets with the <a href="/bank-statement-to-excel">bank statement to Excel converter</a> lets you sort deposits, flag anything unusual, and total each month before an underwriter does it for you.</p>
+<h2>Bank statement loans versus traditional mortgages</h2>
+<p>A conventional loan prices your income from tax returns, which rewards W-2 stability and punishes heavy write-offs. A bank statement mortgage prices your income from cash flow, which rewards consistent deposits and punishes erratic ones. The trade-off shows up in the rate: expect to pay more per month for the flexibility, and expect stricter reserve requirements — many lenders want six to twelve months of payments saved after closing.</p>
+<p>Credit score still matters. Most programs want a score in the high 600s or better, and the best pricing goes to borrowers above 720. Your debt-to-income ratio is calculated from the deposit-based income figure, so paying down revolving balances before applying helps twice — once on the ratio, once on the score. If you are also cleaning up business books, our <a href="/blog/bank-reconciliation-statement">bank reconciliation statement</a> guide shows how to keep accounts matched month by month.</p>
+<figure><img src="/blog/bank-statement-loans-inline-2.webp" alt="Bank statement loans — couple reviewing mortgage paperwork and deposit history at a kitchen table" width="1200" height="800" loading="lazy" /><figcaption>Clean, explainable deposits make underwriting far smoother</figcaption></figure>
+<h2>Common reasons applications get denied</h2>
+<p>The most common denial reasons are fixable: large unexplained deposits, declining deposit trends, overdrafts or non-sufficient-funds fees on the statements, and commingled accounts where business and personal money mix. Overdrafts are especially damaging because they suggest cash flow stress even when average income looks fine. Keep a buffer in the account during the months before you apply, and route all business income through one business account.</p>
+<p>Another trap is depositing borrowed money or moving savings between accounts right before applying. Transfers between your own accounts do not count as income, and underwriters subtract them. If a family member is gifting part of your down payment, document it as a gift with the lender's required letter instead of quietly depositing it. Honest paper trails are the whole game with this loan type.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do bank statement loans calculate my income?</h3>
+<p>The lender averages your deposits over 12 or 24 months, subtracts an expense factor (often 50% for business accounts unless documented otherwise), and uses the result as qualifying income for your debt-to-income ratio.</p>
+<h3>How many months of statements do I need?</h3>
+<p>Most programs require 12 months, and 24 months usually earns better pricing because it proves stability across two full business cycles. Every page of each statement is required.</p>
+<h3>Can I use personal bank statements instead of business ones?</h3>
+<p>Yes, if your business income lands in a personal account, many lenders accept it. Expect closer scrutiny, and separating business income into its own account months before applying makes approval easier.</p>
+<h3>Do I still need tax returns?</h3>
+<p>Usually not for income verification — that is the point of the product. Lenders may still ask for a CPA letter confirming self-employment, a business license, or a profit and loss statement.</p>
+<h3>Are interest rates higher than conventional loans?</h3>
+<p>Yes. Non-QM loans carry higher rates and larger down payment requirements in exchange for flexible income documentation. Strong credit and larger reserves improve the pricing.</p>
+<p>Getting your records lender-ready starts with readable data. Convert your statement PDFs using the <a href="/">bank statement converter</a>, sort the deposits, and walk in knowing your monthly averages. Bookkeepers who prepare these files for clients can check the <a href="/for-bookkeepers">bookkeepers page</a> for bulk workflows.</p>`,
+  },
+  {
+    id: "gen-2026-12-04-03",
+    slug: "profit-and-loss-statement",
+    title: "Profit and Loss Statement: How to Build One That Works",
+    excerpt: "A profit and loss statement shows whether you truly made money. Learn what belongs in it, how to build one from bank data, and which lines drive decisions.",
+    featureImage: "/blog/profit-and-loss-statement.webp",
+    author: "James Park",
+    tags: ["bookkeeping", "financial statements", "small business", "accounting"],
+    published: true,
+    createdAt: "2026-12-04T08:00:00Z",
+    updatedAt: "2026-12-04T08:00:00Z",
+    content: `<p>A profit and loss statement is the one report that tells you whether your business actually made money — not whether cash came in, but whether revenue beat expenses over a defined period. Owners who read theirs monthly catch margin leaks early; owners who wait for tax season find out a year too late. This guide explains what belongs in the report, how to build one from your bank data, and how to read the lines that matter most for pricing, hiring, and loan applications.</p>
+<h2>What a profit and loss statement includes</h2>
+<p>The report has a simple structure. Revenue (also called sales or income) sits at the top. Subtract cost of goods sold — the direct cost of what you sold — and you get gross profit. Subtract operating expenses such as rent, payroll, software, insurance, and marketing, and you get operating income. After interest and taxes, the bottom line is net profit or net loss. Every line covers the same period: a month, a quarter, or a year.</p>
+<p>Two details separate a useful report from a decorative one. First, revenue should be recorded when earned, not only when cash arrives, if you invoice customers — that is accrual accounting, and it matches income to the work that produced it. Second, owner draws and loan principal payments are not expenses, even though cash leaves the account. Mixing them into expenses understates profit and confuses every decision built on the report.</p>
+<h2>Profit and loss statement versus cash flow</h2>
+<p>Profit and cash are different animals. A business can show a healthy profit while running out of cash because customers pay slowly, inventory eats money, or loan payments drain the account. The reverse also happens: a loan deposit makes the bank balance jump while the business loses money. That is why accountants read the profit report alongside a cash flow view. Our <a href="/blog/cash-flow-statement-example">cash flow statement example</a> shows the companion report side by side.</p>
+<p>The balance sheet completes the trio: it shows what you own and owe at a single moment, while the profit report covers a stretch of time. For a plain-English comparison, see <a href="/blog/balance-sheet-vs-income-statement">balance sheet vs income statement</a> — income statement is simply another name for the profit and loss report.</p>
+<figure><img src="/blog/profit-and-loss-statement-inline-1.webp" alt="Profit and loss statement — cafe owner reviewing monthly revenue and expense report on a tablet" width="1200" height="800" loading="lazy" /><figcaption>Revenue minus costs, over one clear period — that is the whole idea</figcaption></figure>
+<h2>Build yours from bank statement data</h2>
+<p>Most small businesses already have the raw material: bank and credit card transactions. The workflow is mechanical. Download each month's statement PDF, convert it into a spreadsheet with the <a href="/bank-statement-to-excel">bank statement to Excel converter</a>, then categorize every row — sales, refunds, materials, rent, payroll, software, fees. Totals by category become the lines of your report. Accounting software like QuickBooks or Xero automates the same steps, but the categories you choose matter more than the tool.</p>
+<p>Keep the category list short and stable. Twenty to thirty expense categories cover most small businesses; changing the list every month destroys trend comparisons. Separate cost of goods sold from operating expenses from day one, because gross margin — gross profit divided by revenue — is the single most useful ratio for pricing decisions. If you import into QuickBooks, converting statements to CSV first keeps the categorization work in one place.</p>
+<h2>Read the lines that drive decisions</h2>
+<p>Start with gross margin. If it shrinks while revenue grows, your direct costs are rising faster than prices — a signal to renegotiate suppliers or raise prices. Next, look at operating expenses as a percentage of revenue. Payroll, rent, and marketing each have healthy ranges for most industries, and a category creeping up two points a quarter deserves a question. Finally, net margin tells you what the business keeps from every dollar of sales; thin margins are normal in some industries, but negative ones are a countdown.</p>
+<p>Compare each month against the same month last year, not just against last month. Seasonal businesses look brilliant in peak season and terrible off-season, and year-over-year comparisons remove that noise. When a lender or landlord asks for financials, a trailing twelve-month report with clean categories is the document that gets taken seriously. The <a href="/blog/month-end-close-checklist">month-end close checklist</a> routine keeps the report current instead of reconstructed under pressure.</p>
+<figure><img src="/blog/profit-and-loss-statement-inline-2.webp" alt="Profit and loss statement — bookkeeper categorizing transactions in a spreadsheet beside printed statements" width="1200" height="800" loading="lazy" /><figcaption>Consistent categories make month-to-month comparisons meaningful</figcaption></figure>
+<h2>Common mistakes that distort the report</h2>
+<p>Counting loan proceeds as revenue is the classic error — borrowed money is a liability, not income. Counting owner draws as expenses is the mirror error. Forgetting refunds and chargebacks overstates revenue, while burying personal spending in business categories understates profit and creates tax problems. Depreciation belongs in the report for equipment-heavy businesses; skipping it makes an asset-heavy operation look more profitable than it is.</p>
+<p>Timing mistakes matter too. Recording a December invoice in January shifts profit between years, which changes tax bills and loan applications. Pick cash or accrual accounting, apply it consistently, and note the method on the report itself. If your numbers feed a loan application, lenders will ask for supporting statements anyway — having the bank data converted and categorized in advance makes that conversation short.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is a profit and loss statement in simple terms?</h3>
+<p>It is a report that lists your revenue, subtracts your costs and expenses for a set period, and shows whether you made a profit or a loss. It is also called an income statement.</p>
+<h3>How often should I prepare one?</h3>
+<p>Monthly is the standard for active businesses. Quarterly is acceptable for very small operations, but monthly reports catch problems while they are still cheap to fix.</p>
+<h3>Can I build one from bank statements alone?</h3>
+<p>Yes, for cash-basis businesses. Convert statements to spreadsheets, categorize each transaction, and total the categories. Accrual-basis reports also need invoices and bills that have not been paid yet.</p>
+<h3>What is the difference between gross profit and net profit?</h3>
+<p>Gross profit is revenue minus the direct cost of goods sold. Net profit subtracts operating expenses, interest, and taxes as well — it is the true bottom line.</p>
+<h3>Do lenders accept a self-prepared report?</h3>
+<p>Often yes for small loans, especially when bank statements back it up. Larger loans may require CPA-prepared or reviewed financial statements.</p>
+<p>Start with the data you already have: convert this month's statement with the <a href="/">bank statement converter</a>, categorize the rows, and you have the skeleton of a real report. If you run books for several clients, the <a href="/for-bookkeepers">bookkeepers page</a> covers bulk conversion workflows.</p>`,
+  },
+  {
+    id: "gen-2026-12-04-04",
+    slug: "caisse-d-epargne-et-de-pr-voyance-de-midi-pyr-n-es-convert-to-csv-quickbooks",
+    title: "Midi-Pyr\u00e9n\u00e9es Statement to CSV for QuickBooks Guide",
+    excerpt: "Convert a Caisse d'Epargne Midi-Pyr\u00e9n\u00e9es statement to CSV for QuickBooks: handle dates and comma decimals, verify balances, and import without duplicates.",
+    featureImage: "/blog/caisse-d-epargne-et-de-pr-voyance-de-midi-pyr-n-es-convert-to-csv-quickbooks.webp",
+    author: "David Chen, CPA",
+    tags: ["caisse d'epargne", "quickbooks", "csv", "how-to"],
+    published: true,
+    createdAt: "2026-12-04T08:00:00Z",
+    updatedAt: "2026-12-04T08:00:00Z",
+    content: `<p>Turning a Midi-Pyrénées statement to CSV for QuickBooks sounds like a small task until you open the PDF. Caisse d'Epargne et de Prévoyance de Midi-Pyrénées issues its relevés de compte as clean, consistent PDFs — but QuickBooks Online cannot import a PDF. It needs a CSV file with dates, descriptions, and signed amounts in columns. This guide walks through the full conversion: downloading the right statement, converting it without breaking French dates or comma decimals, checking the totals, and importing the file into QuickBooks so reconciliation takes minutes.</p>
+<h2>Download the right statement from Caisse d'Epargne</h2>
+<p>Log in to Caisse d'Epargne online banking and open the documents or e-statements section for the account you need. Choose the monthly relevé de compte PDF for the exact period you want to import. Monthly statements work best because they align with the opening and closing balances QuickBooks reconciliation expects. If you hold several accounts — a compte courant, a Livret A, a joint account — download each statement separately and name the files by account and month so nothing gets mixed up later.</p>
+<p>Check that the PDF is a true statement, not a screenshot of recent activity. A proper relevé shows the account holder, account number, statement period, opening balance (ancien solde), every operation with its date and value date, and the closing balance (nouveau solde). Those balances are your control totals for verifying the conversion. The regional caisses of the BPCE group use the same statement format, so the steps below apply whether your account sits in Toulouse, Albi, or anywhere else in the region.</p>
+<h2>Convert the PDF to a QuickBooks-ready CSV</h2>
+<p>Upload the relevé PDF to the converter on this site and choose CSV as the output. The converter reads the transaction table, recognizes the French layout, and produces rows with date, description, debit, credit, and running balance columns. Two French-format details matter here. Dates arrive as DD/MM/YYYY and must stay that way through conversion so QuickBooks reads December 3 as December 3, not March 12. Amounts use a comma as the decimal separator and spaces for thousands — 1 234,56 must become 1234.56 before any accounting software can calculate with it.</p>
+<p>Before importing, open the CSV and run three quick checks. First, the sum of credits minus debits should equal the change between the opening and closing balances on the PDF. Second, spot-check two or three dates against the statement. Third, confirm one large amount converted correctly. Those checks take a minute and catch nearly every conversion problem. If you prefer to inspect in a spreadsheet first, the <a href="/bank-statement-to-csv">bank statement to CSV converter</a> page explains the column layout in detail.</p>
+<figure><img src="/blog/caisse-d-epargne-et-de-pr-voyance-de-midi-pyr-n-es-convert-to-csv-quickbooks-inline-1.webp" alt="Midi-Pyrénées statement to CSV for QuickBooks — person converting a bank statement PDF on a laptop" width="1200" height="800" loading="lazy" /><figcaption>French relevés convert cleanly once dates and decimals are handled</figcaption></figure>
+<h2>Import the CSV into QuickBooks Online</h2>
+<p>In QuickBooks Online, go to the banking or transactions area and choose the manual upload option for the matching bank account. Select your CSV file, then map the columns: date to date, description to description, and either a single signed amount column or separate debit and credit columns depending on the file layout. QuickBooks shows a preview — confirm the first few rows match the PDF before confirming the import. Imported transactions land in the review queue, where you categorize each one and match it against existing entries.</p>
+<p>Watch for duplicates if the same period was already imported through a bank feed or an earlier file. QuickBooks flags potential matches, but a quick sort by date and amount in the review queue reveals doubled rows faster. If duplicates slip through, our <a href="/tools/free-qbo-cleanup-checker">free QBO cleanup checker</a> helps you spot them before they distort a reconciliation. Import one month at a time and reconcile that month before moving to the next — small batches keep errors visible.</p>
+<h2>Reconcile with value dates and French descriptions</h2>
+<p>French statements show two dates for many operations: the operation date and the value date (date de valeur). The value date is when the money actually affects the balance, so reconciliation should follow it. If your QuickBooks balance is off by a day or two on a few items, the value date is usually the reason. Keep both columns in your CSV if you want an audit trail, and use the value date as the transaction date for balance accuracy.</p>
+<p>Descriptions on Caisse d'Epargne statements are abbreviated French libellés for card payments, transfers, and direct debits. They import as written, which is good for matching, but a short cleanup pass helps future searches: standardize recurring payees (for example, your landlord, insurer, or telecom provider) with consistent names, then create bank rules in QuickBooks so next month categorizes itself. A proper <a href="/blog/bank-reconciliation-statement">bank reconciliation statement</a> routine each month keeps the imported data trustworthy.</p>
+<figure><img src="/blog/caisse-d-epargne-et-de-pr-voyance-de-midi-pyr-n-es-convert-to-csv-quickbooks-inline-2.webp" alt="Midi-Pyrénées statement to CSV for QuickBooks — bookkeeper reconciling imported transactions in accounting software" width="1200" height="800" loading="lazy" /><figcaption>Reconcile one month at a time to keep errors visible and small</figcaption></figure>
+<h2>Cross-border and expat bookkeeping tips</h2>
+<p>Many Midi-Pyrénées account holders also file taxes outside France. For those books, keep the original euro amounts in the CSV and add a separate exchange-rate column in your spreadsheet copy, so every converted figure traces back to the statement line. Never overwrite the euro column — auditors and tax software both prefer an untouched source column with conversions beside it.</p>
+<p>For a full year, download twelve monthly relevés, convert each one, and import them in order. The <a href="/banks/caisse-d-epargne-et-de-pr-voyance-de-midi-pyr-n-es">Caisse d'Epargne Midi-Pyrénées bank page</a> on this site summarizes the supported formats, and the general <a href="/quickbooks">QuickBooks hub</a> collects the import guides for other banks and file types.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can QuickBooks import a Caisse d'Epargne PDF directly?</h3>
+<p>No. QuickBooks Online imports CSV, QBO, and a few bank-feed formats, but not PDFs. Convert the relevé to CSV first, verify the totals, then use the manual upload option.</p>
+<h3>Will French dates and comma decimals survive conversion?</h3>
+<p>Yes. Dates are read as DD/MM/YYYY and amounts like 1 234,56 become standard numeric values. Spot-check one date and one large amount against the PDF before importing.</p>
+<h3>What is the value date and why does it matter?</h3>
+<p>The value date is when an operation affects your balance. Reconciling on value dates makes QuickBooks match the bank's own balance logic, even when the operation date is a day earlier.</p>
+<h3>Can I import a Livret A or joint account statement?</h3>
+<p>Yes. Savings and joint account relevés use the same format. Convert each account separately and import each file into its own QuickBooks account.</p>
+<h3>How do I avoid duplicate transactions?</h3>
+<p>Import one month at a time, check the review queue for matches, and never overlap date ranges between a bank feed and a manual file. A duplicate check before reconciling saves hours later.</p>
+<p>Ready to import your next relevé? Start from the <a href="/banks/caisse-d-epargne-et-de-pr-voyance-de-midi-pyr-n-es">bank page</a> or convert the PDF now with the <a href="/">bank statement converter</a> and bring your QuickBooks file up to date.</p>`,
+  },
+  {
+    id: "gen-2026-12-04-05",
+    slug: "caixabank-convert-to-csv-quickbooks",
+    title: "CaixaBank Statement to CSV for QuickBooks: Easy Guide",
+    excerpt: "Convert a CaixaBank statement to CSV for QuickBooks: handle Spanish dates and number formats, verify the balances, and import cleanly without duplicate entries.",
+    featureImage: "/blog/caixabank-convert-to-csv-quickbooks.webp",
+    author: "Sarah Mitchell",
+    tags: ["caixabank", "quickbooks", "csv", "how-to"],
+    published: true,
+    createdAt: "2026-12-04T08:00:00Z",
+    updatedAt: "2026-12-04T08:00:00Z",
+    content: `<p>A CaixaBank statement to CSV for QuickBooks conversion is the fastest way to get Spanish bank activity into accounting software that only accepts structured files. CaixaBank provides polished PDF statements through its online banking and app, but QuickBooks Online cannot read a PDF — it needs a CSV with clean dates, descriptions, and signed amounts. This guide covers downloading the right statement, converting it while respecting Spanish date and number formats, verifying the balances, and importing the result into QuickBooks without duplicates or broken decimals.</p>
+<h2>Download your CaixaBank statement PDF</h2>
+<p>Sign in to CaixaBank online banking or the mobile app and open the account you want to import. In the statements or documents area, download the monthly account statement (extracto) as a PDF for the period you need. Monthly statements are the right unit for QuickBooks work because each one carries an opening balance, a closing balance, and a complete list of movements in between — exactly the control totals you will verify after conversion.</p>
+<p>If you hold several products — a current account, a savings account, and a business account — download each statement separately and name the files with the account and month. CaixaBank also offers movement exports in some channels, but the PDF statement remains the most complete record, including fees, direct debits (recibos), transfers, and card payments with their value dates. Keep the original PDFs in a folder; they are your source documents if any imported figure is ever questioned.</p>
+<h2>Convert the statement to a QuickBooks-ready CSV</h2>
+<p>Upload the PDF to the converter on this site and select CSV output. The converter reads the movement table and produces columns for date, description, amount, and balance. Spanish statements use DD/MM/YYYY dates and European number formats, where a period separates thousands and a comma marks decimals — 1.234,56 must become 1234.56 for QuickBooks to calculate correctly. A good conversion handles both automatically, but verification is still your job.</p>
+<p>Run three checks on the CSV before importing. First, total the credits and debits and confirm the difference matches the change from opening to closing balance on the PDF. Second, spot-check a few dates so that 03/12 reads as December 3, not March 12. Third, confirm one large amount and one fee line converted with the right sign — debits negative, credits positive. The <a href="/bank-statement-to-csv">bank statement to CSV converter</a> page explains the expected column layout if you want to compare.</p>
+<figure><img src="/blog/caixabank-convert-to-csv-quickbooks-inline-1.webp" alt="CaixaBank statement to CSV for QuickBooks — freelancer downloading a Spanish bank statement on a laptop" width="1200" height="800" loading="lazy" /><figcaption>Monthly extractos carry the balances you need for verification</figcaption></figure>
+<h2>Import the CSV into QuickBooks Online</h2>
+<p>In QuickBooks Online, open the banking or transactions area, choose manual upload, and select the account that matches your CaixaBank account. Pick the CSV file and map the columns — date, description, and amount (or separate debit and credit columns if your file splits them). Review the preview rows against the PDF, then confirm. Imported movements appear in the review queue, ready to categorize, match to invoices or bills, and reconcile.</p>
+<p>Import one month at a time. Overlapping date ranges are the main cause of duplicates, especially if a bank feed or an earlier manual import already covers part of the period. If duplicates appear, sort the review queue by date and amount to spot pairs, and use the <a href="/tools/free-qbo-cleanup-checker">free QBO cleanup checker</a> to confirm duplicates before deleting anything. Reconcile each month before importing the next so any mismatch stays small and findable.</p>
+<h2>Handle Spanish descriptions, fees, and value dates</h2>
+<p>CaixaBank descriptions are concise Spanish labels for transfers, card payments, direct debits, and bank fees. They import as written, which preserves matching accuracy. For cleaner books, standardize recurring payees with consistent names — your landlord, utility providers, insurers — and then set up bank rules in QuickBooks so future imports categorize themselves. Fees deserve their own expense category rather than being buried in general expenses; Spanish banks itemize maintenance and transfer fees, and tracking them separately makes the profit report honest.</p>
+<p>Value dates matter for reconciliation. Some movements post with a value date (fecha valor) a day after the operation date, and the balance follows the value date. If a reconciliation is off by a small amount on a specific day, check the value dates before hunting for missing transactions. A monthly <a href="/blog/bank-reconciliation-statement">bank reconciliation statement</a> routine keeps imported data aligned with the bank's own records.</p>
+<figure><img src="/blog/caixabank-convert-to-csv-quickbooks-inline-2.webp" alt="CaixaBank statement to CSV for QuickBooks — accountant categorizing imported Spanish bank transactions at a desk" width="1200" height="800" loading="lazy" /><figcaption>Categorize recurring payees once and let bank rules do the rest</figcaption></figure>
+<h2>Expat, freelancer, and cross-border use cases</h2>
+<p>CaixaBank accounts are common among expats in Spain who also keep books or file taxes in the United States or the United Kingdom. For cross-border books, keep the euro amounts untouched in the CSV and add an exchange-rate column in a spreadsheet copy, so every converted figure traces back to the statement line. That paper trail is what tax software and accountants want to see.</p>
+<p>For a full year of bookkeeping, download twelve monthly statements, convert each one, and import them in chronological order. The <a href="/banks/caixabank">CaixaBank bank page</a> on this site lists the supported formats, and the <a href="/quickbooks">QuickBooks hub</a> gathers related import guides for other banks, payment platforms, and file types.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can QuickBooks import a CaixaBank PDF statement directly?</h3>
+<p>No. QuickBooks Online accepts CSV and QBO files through manual upload, not PDFs. Convert the extracto to CSV first, verify the totals, and then import.</p>
+<h3>Will Spanish number formats convert correctly?</h3>
+<p>Yes. Amounts written as 1.234,56 become standard numeric values, and dates stay in day-month-year order. Verify one large amount and one date against the PDF before importing.</p>
+<h3>How do I avoid duplicate transactions in QuickBooks?</h3>
+<p>Import one month at a time, avoid overlapping date ranges with bank feeds or earlier files, and review the import queue for matches before categorizing.</p>
+<h3>Can I import business and personal CaixaBank accounts?</h3>
+<p>Yes. Download and convert each account's statements separately, and import each file into its own QuickBooks account so balances never mix.</p>
+<h3>What should I do with bank fees in the CSV?</h3>
+<p>Keep them as separate lines and categorize them as bank fees expense in QuickBooks. Itemized fees make your profit report accurate and your tax records cleaner.</p>
+<p>Ready to bring your CaixaBank activity into QuickBooks? Start from the <a href="/banks/caixabank">CaixaBank page</a> or convert your statement now with the <a href="/">bank statement converter</a> and reconcile the month in minutes.</p>`,
+  },
 ];
