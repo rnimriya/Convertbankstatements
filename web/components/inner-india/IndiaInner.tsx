@@ -15,7 +15,7 @@ import { Link } from "@/i18n/navigation";
 
 export function IndiaEyebrow({ children, light = false }: { children: ReactNode; light?: boolean }) {
   return (
-    <p className={`inline-block rounded-full px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.15em] mb-3.5 ${light ? "bg-[#34d399]/10 text-[#6ee7b7]" : "bg-[#ecfdf5] text-[#065f46]"}`}>
+    <p className={`inline-block rounded-full px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[1.5px] mb-3 ${light ? "bg-[#34d399]/10 text-[#6ee7b7]" : "bg-[#ecfdf5] text-[#065f46]"}`}>
       {children}
     </p>
   );
@@ -33,17 +33,17 @@ export function IndiaSecHead({
   center?: boolean;
 }) {
   return (
-    <div className={`max-w-[720px] mb-11 ${center ? "mx-auto text-center" : ""}`}>
+    <div className={`max-w-[720px] mb-[30px] ${center ? "mx-auto text-center" : ""}`}>
       <IndiaEyebrow>{eyebrow}</IndiaEyebrow>
-      <h2 className="font-display text-3xl sm:text-[38px] font-extrabold tracking-tight leading-[1.15] text-[#1a1a1a]">{title}</h2>
-      {body && <p className="text-[17px] text-[#6b7280] mt-3.5 leading-relaxed">{body}</p>}
+      <h2 className="font-display text-[32px] font-extrabold tracking-[-0.5px] leading-[1.15] text-[#1a1a1a]">{title}</h2>
+      {body && <p className="text-[15px] text-[#6b7280] mt-2 leading-relaxed">{body}</p>}
     </div>
   );
 }
 
 export function IndiaIconTile({ children }: { children: ReactNode }) {
   return (
-    <div className="w-11 h-11 rounded-xl bg-[#ecfdf5] text-[#047857] flex items-center justify-center mb-[18px]">
+    <div className="w-11 h-11 rounded-xl bg-[#ecfdf5] text-[#047857] flex items-center justify-center mb-3.5">
       {children}
     </div>
   );
@@ -72,14 +72,14 @@ export function IndiaHeadingBand({
 }) {
   return (
     <section className="india-dark-band relative overflow-hidden bg-[#052e22] text-white">
-      <div className="relative z-10 mx-auto max-w-[900px] px-4 pt-14 pb-16 text-center">
+      <div className="relative z-10 mx-auto max-w-[1280px] px-6 pt-10 pb-7 min-[561px]:pt-16 min-[561px]:pb-12 text-center">
         {breadcrumb && <div className="mb-6 text-left">{breadcrumb}</div>}
         {eyebrow && <IndiaEyebrow light>{eyebrow}</IndiaEyebrow>}
-        <h1 className="font-display font-extrabold tracking-[-0.02em] leading-[1.14] text-4xl sm:text-5xl text-white">
+        <h1 className="font-display font-extrabold tracking-[-1px] leading-[1.1] text-[30px] min-[561px]:text-[36px] min-[901px]:text-[52px] text-white">
           {title}
         </h1>
         {subtitle && (
-          <p className="text-[#c8ddd2] text-[17px] leading-relaxed max-w-[640px] mx-auto mt-4">{subtitle}</p>
+          <p className="text-[#c8ddd2] text-[17px] leading-[1.6] max-w-[620px] mx-auto mt-4">{subtitle}</p>
         )}
         {children}
       </div>
@@ -93,13 +93,13 @@ export function IndiaHeadingBand({
 export function IndiaDropboxCard({ children, bare = false }: { children: ReactNode; bare?: boolean }) {
   if (bare) {
     return (
-      <div className="mt-8 min-w-0 max-w-full text-left">
+      <div className="mt-8 min-w-0 w-full max-w-[760px] mx-auto text-left">
         <div className="min-w-0 max-w-full overflow-x-auto">{children}</div>
       </div>
     );
   }
   return (
-    <div className="mt-8 min-w-0 max-w-full bg-white border border-[#e3e6de] rounded-[18px] p-5 sm:p-6 text-left shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
+    <div className="mt-8 min-w-0 w-full max-w-[760px] mx-auto bg-white border border-[#e3e6de] rounded-[18px] p-5 sm:p-6 text-left shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
       <div className="min-w-0 max-w-full overflow-x-auto">{children}</div>
     </div>
   );
@@ -108,28 +108,28 @@ export function IndiaDropboxCard({ children, bare = false }: { children: ReactNo
 /** Trust line under the dropbox (same facts as the old templates). */
 export function IndiaTrustRow() {
   return (
-    <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-6 text-[13px] font-semibold text-[#d1fae5]">
-      <span className="flex items-center gap-1.5"><Check size={15} strokeWidth={2.2} className="text-[#34d399]" /> Your file is never stored</span>
-      <span className="flex items-center gap-1.5"><Check size={15} strokeWidth={2.2} className="text-[#34d399]" /> Deleted at once after converting</span>
-      <span className="flex items-center gap-1.5"><Check size={15} strokeWidth={2.2} className="text-[#34d399]" /> First 8 pages free — no account needed</span>
+    <div className="flex flex-wrap justify-center gap-x-[26px] gap-y-3 mt-[22px] text-[13px] font-semibold text-[#c8ddd2]">
+      <span className="flex items-center gap-[7px]"><Check size={15} strokeWidth={2.2} className="text-[#34d399]" /> Your file is never stored</span>
+      <span className="flex items-center gap-[7px]"><Check size={15} strokeWidth={2.2} className="text-[#34d399]" /> Deleted at once after converting</span>
+      <span className="flex items-center gap-[7px]"><Check size={15} strokeWidth={2.2} className="text-[#34d399]" /> First 8 pages free — no account needed</span>
     </div>
   );
 }
 
 /** Numbered step cards (homepage "1. Upload..." style). */
 export function IndiaStepCards({ steps }: { steps: { title: string; body: string }[] }) {
-  const cols = steps.length === 4 ? "md:grid-cols-2 lg:grid-cols-4" : "md:grid-cols-3";
+  const cols = steps.length === 4 ? "min-[561px]:grid-cols-2 min-[901px]:grid-cols-4" : "min-[561px]:grid-cols-2 min-[901px]:grid-cols-3";
   return (
-    <div className={`grid ${cols} gap-6`}>
+    <div className={`grid ${cols} gap-4`}>
       {steps.map((s, i) => (
         <div key={s.title} className="bg-white border border-[#e3e6de] rounded-[18px] p-6 shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
           <IndiaIconTile>
-            <span className="text-[19px] font-extrabold text-[#047857]">{i + 1}</span>
+            <span className="text-[18px] font-extrabold text-[#047857]">{i + 1}</span>
           </IndiaIconTile>
           <h3 className="text-[17px] font-extrabold tracking-tight text-[#1a1a1a] mb-2">
-            {i + 1}. {s.title}
+            {s.title}
           </h3>
-          <p className="text-sm text-[#6b7280] leading-relaxed">{s.body}</p>
+          <p className="text-sm text-[#6b7280] leading-[1.6]">{s.body}</p>
         </div>
       ))}
     </div>
@@ -139,7 +139,7 @@ export function IndiaStepCards({ steps }: { steps: { title: string; body: string
 /** FAQ as details/summary cards (homepage grouped-FAQ style). */
 export function IndiaFaqCards({ faqs }: { faqs: { q: string; a: string }[] }) {
   return (
-    <div className="space-y-3 text-left">
+    <div className="space-y-[10px] text-left">
       {faqs.map((f) => (
         <details key={f.q} className="bg-white border border-[#e3e6de] rounded-[14px] px-5 py-4 shadow-[0_4px_16px_rgba(16,26,16,0.04)]">
           <summary className="flex items-center justify-between gap-4 font-bold text-[15px] text-[#1a1a1a] cursor-pointer list-none">
@@ -160,20 +160,22 @@ export function IndiaLinkCards({
   items: { href: string; label: string; desc: string; img?: string }[];
 }) {
   return (
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid grid-cols-1 gap-4 min-[561px]:grid-cols-2 min-[901px]:grid-cols-3">
       {items.map((r) => (
         <Link
           key={r.href}
           href={r.href}
-          className="flex flex-col rounded-[18px] border border-[#e3e6de] bg-white p-5 shadow-[0_4px_16px_rgba(16,26,16,0.04)] hover:border-[#a7f3d0]"
+          className="flex gap-[14px] rounded-[18px] border border-[#e3e6de] bg-white p-5 shadow-[0_4px_16px_rgba(16,26,16,0.04)] hover:border-[#a7f3d0]"
         >
           {r.img && (
-            <img src={r.img} alt="" width={52} height={52} loading="lazy" className="mb-3 h-[52px] w-[52px] rounded-xl bg-[#ecfdf5] object-contain" />
+            <img src={r.img} alt="" width={42} height={42} loading="lazy" className="h-[42px] w-[42px] shrink-0 rounded-xl bg-[#ecfdf5] object-contain" />
           )}
-          <span className="font-display text-[15.5px] font-bold text-[#1a1a1a]">{r.label}</span>
-          <span className="mt-1 flex-1 text-[13px] leading-relaxed text-[#6b7280]">{r.desc}</span>
-          <span className="mt-3 inline-flex items-center gap-1 text-[13px] font-semibold text-[#047857]">
-            Open tool <ArrowRight className="h-3.5 w-3.5" />
+          <span className="flex min-w-0 flex-1 flex-col">
+            <span className="font-display text-[15px] font-extrabold text-[#1a1a1a]">{r.label}</span>
+            <span className="mt-1 flex-1 text-[13px] leading-[1.55] text-[#6b7280]">{r.desc}</span>
+            <span className="mt-3 inline-flex items-center gap-1 text-[13px] font-semibold text-[#047857]">
+              Open tool <ArrowRight className="h-3.5 w-3.5" />
+            </span>
           </span>
         </Link>
       ))}
@@ -199,19 +201,19 @@ export function IndiaFinalCta({
 }) {
   return (
     <div className="bg-[#101a10] text-white text-center rounded-[22px] px-8 py-12">
-      <h2 className="font-display text-3xl sm:text-[38px] font-extrabold tracking-tight">{title}</h2>
-      <p className="text-[#c7d2c7] text-[17px] max-w-[560px] mx-auto mt-3.5 leading-relaxed">{body}</p>
-      <div className="flex flex-wrap justify-center gap-3 mt-[30px]">
+      <h2 className="font-display text-[30px] font-extrabold tracking-tight">{title}</h2>
+      <p className="text-[#c7d2c7] text-[15px] max-w-[520px] mx-auto mt-3 leading-[1.6]">{body}</p>
+      <div className="flex flex-wrap justify-center gap-3 mt-6">
         <a
           href={href}
-          className="inline-flex items-center gap-2 rounded-full bg-[#047857] px-[30px] py-4 text-[17px] font-bold text-white whitespace-nowrap"
+          className="inline-flex items-center gap-2 rounded-full bg-[#047857] px-[22px] py-[11px] text-sm font-bold text-white whitespace-nowrap hover:bg-[#065f46]"
         >
-          {label} <ArrowRight size={17} />
+          {label} <ArrowRight size={15} />
         </a>
         {secondaryHref && secondaryLabel && (
           <Link
             href={secondaryHref}
-            className="inline-flex items-center gap-2 rounded-full border border-white/30 px-[30px] py-4 text-[17px] font-bold text-white whitespace-nowrap"
+            className="inline-flex items-center gap-2 rounded-full border border-white/30 px-[22px] py-[11px] text-sm font-bold text-white whitespace-nowrap"
           >
             {secondaryLabel}
           </Link>

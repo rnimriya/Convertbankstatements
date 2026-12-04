@@ -113,7 +113,7 @@ export function IndiaMobileNav({
         >
           <div className="flex items-center justify-between border-b border-[#e3e6de] px-4 py-3">
             <Link href="/" onClick={close} className="flex items-center gap-2.5 shrink-0">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#047857" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden className="shrink-0">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#047857" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden className="shrink-0">
                 <circle cx="12" cy="12" r="9.2" />
                 <path d="M8.2 9.6h6.4l-1.9-1.9" />
                 <path d="M15.8 14.4H9.4l1.9 1.9" />

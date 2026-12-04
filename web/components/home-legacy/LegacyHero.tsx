@@ -38,11 +38,11 @@ export function LegacyHero() {
 
   return (
     <section className="relative overflow-hidden bg-[#052e22] text-white">
-      <div className="relative z-10 mx-auto max-w-[860px] px-4 pt-12 pb-12 sm:px-6 lg:pt-16 lg:pb-12 text-center">
-        <h1 className="font-display font-extrabold tracking-[-0.02em] leading-[1.1] text-[33px] sm:text-5xl lg:text-[52px]">
+      <div className="relative z-10 mx-auto max-w-[1280px] px-6 pt-10 pb-7 min-[561px]:pt-16 min-[561px]:pb-12 text-center">
+        <h1 className="font-display font-extrabold tracking-[-1px] leading-[1.1] text-[30px] min-[561px]:text-[36px] min-[901px]:text-[52px]">
           Bank Statement <span className="text-[#34d399]">Converter</span>
         </h1>
-        <p className="mx-auto mt-4 max-w-[620px] text-base sm:text-[17px] font-medium leading-[1.6] text-[#c8ddd2]">
+        <p className="mx-auto mt-4 max-w-[620px] text-[17px] font-medium leading-[1.6] text-[#c8ddd2]">
           Upload your bank statement PDF. Get a clean Excel or CSV file — ready for Tally, your accounting software or your CA.
         </p>
 

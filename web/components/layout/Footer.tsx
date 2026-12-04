@@ -136,20 +136,24 @@ export async function Footer({ variant: _variant }: { variant?: "agri" | "light"
   // below is untouched.
   if (IN) {
     const inHeadingCls =
-      "mb-4 text-[13px] font-extrabold uppercase tracking-[1px] text-[#1a1a1a]";
+      "mb-[14px] text-[13px] font-extrabold uppercase tracking-[1px] text-[#1a1a1a]";
     const inLinkCls = "text-[14px] text-[#6b7280] hover:text-[#047857]";
 
     return (
-      <footer className="border-t border-[#e3e6de] bg-white text-[#1a1a1a]">
-        <div className="mx-auto max-w-[1280px] px-6 md:px-8">
+      <footer className="border-t border-[#e3e6de] bg-white text-[#1a1a1a] mt-5">
+        <div className="mx-auto max-w-[1280px] px-6">
           {/* Compact top area: brand, main columns, CTA */}
-          <div className="grid grid-cols-2 gap-x-[38px] gap-y-10 pb-[36px] pt-[46px] lg:grid-cols-[1.35fr_0.62fr_0.62fr_0.62fr_0.95fr]">
+          <div className="grid grid-cols-2 gap-8 pb-6 pt-[44px] lg:grid-cols-[1.35fr_0.62fr_0.62fr_0.62fr_0.95fr]">
             <div className="col-span-2 lg:col-span-1">
               <p className="flex items-center gap-[10px] text-[18px] font-extrabold tracking-[-0.015em] text-[#1a1a1a]">
-                <ArrowLeftRight size={30} strokeWidth={1.8} className="text-[#047857]" aria-hidden="true" />
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#047857" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="shrink-0">
+                  <circle cx="12" cy="12" r="9.2" />
+                  <path d="M8.2 9.6h6.4l-1.9-1.9" />
+                  <path d="M15.8 14.4H9.4l1.9 1.9" />
+                </svg>
                 ConvertStatement
               </p>
-              <p className="mt-[12px] max-w-[340px] text-[14px] leading-[1.6] text-[#6b7280]">
+              <p className="mt-[12px] max-w-[300px] text-[14px] leading-[1.6] text-[#6b7280]">
                 Convert bank statement PDFs to clean Excel, CSV and OFX files for Tally. Your statements are never stored on our servers.
               </p>
               <a
@@ -177,9 +181,9 @@ export async function Footer({ variant: _variant }: { variant?: "agri" | "light"
             {[productCol, accountCol, legalCol].map(({ heading, links }) => (
               <div key={heading}>
                 <h3 className={inHeadingCls}>{heading}</h3>
-                <ul className="space-y-[9px]">
+                <ul>
                   {links.map(({ label, href }) => (
-                    <li key={label}>
+                    <li key={label} className="py-[5px]">
                       <Link href={href} className={inLinkCls}>
                         {label}
                       </Link>
@@ -192,7 +196,7 @@ export async function Footer({ variant: _variant }: { variant?: "agri" | "light"
             <div className="col-span-2 self-start lg:col-span-1">
               <Link
                 href="/signup"
-                className="inline-block rounded-full bg-[#047857] px-6 py-3 text-[14.5px] font-bold text-white hover:bg-[#065f46]"
+                className="inline-block rounded-full bg-[#047857] px-[22px] py-[11px] text-sm font-bold text-white hover:bg-[#065f46]"
               >
                 {t("ctaStart")}
               </Link>
@@ -229,7 +233,7 @@ export async function Footer({ variant: _variant }: { variant?: "agri" | "light"
           </div>
 
           {/* Bottom bar */}
-          <div className="flex flex-col justify-between gap-2 border-t border-[#e3e6de] pb-[26px] pt-[20px] text-[13px] text-[#9aa39a] sm:flex-row">
+          <div className="flex flex-col justify-between gap-2 border-t border-[#e3e6de] py-[18px] text-[13px] text-[#9aa39a] sm:flex-row">
             <p>{t("copyright", { year: new Date().getFullYear() })}</p>
             <p>All prices in ₹ (INR) · Data never stored</p>
             <p>{t("payments")}</p>

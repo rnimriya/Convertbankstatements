@@ -13,6 +13,8 @@ import { HeroSectionWrapper } from"@/components/home/HeroSectionWrapper";
 import { LegacyHome } from"@/components/home-legacy/LegacyHome";
 import { withoutQbTools } from "@/lib/tools/qb-filter";
 import { INDIA_TOOL_DESCS } from "@/lib/tools/india-tool-copy";
+import { getAllPosts } from "@/lib/blog/posts";
+import { isIndiaRelevantPost } from "@/lib/blog/india-filter";
 import { BANKS_REGION, bankCountLabel, visibleBankCount } from "@/lib/config/bank-region";
 import { isIndiaSite } from "@/lib/site-region";
 import BankLinks from"@/components/banks/BankLinks";
@@ -217,7 +219,20 @@ export default async function HomePage() {
       <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageSchema) }} />
       <Navbar />
       {IN ? (
-        <LegacyHome tools={withoutQbTools(TOOLS).map((t) => ({ ...t, desc: INDIA_TOOL_DESCS[t.href] ?? t.desc }))} pricePlans={PRICE_PLANS} faqs={faqs} />
+        <LegacyHome
+          tools={withoutQbTools(TOOLS).map((t) => ({ ...t, desc: INDIA_TOOL_DESCS[t.href] ?? t.desc }))}
+          pricePlans={PRICE_PLANS}
+          faqs={faqs}
+          posts={getAllPosts()
+            .filter((p) => p.published && isIndiaRelevantPost(p))
+            .slice(0, 3)
+            .map((p) => ({
+              href: `/blog/${p.slug}`,
+              title: p.title,
+              cat: p.tags[0] ? p.tags[0].replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()) : "Guide",
+              meta: `${p.author} · ${new Date(p.createdAt).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}`,
+            }))}
+        />
       ) : (
       <main className="overflow-x-hidden agri-sans">
 

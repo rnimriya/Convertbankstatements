@@ -135,7 +135,7 @@ export async function ToolPageLayout({
             </IndiaDropboxCard>
           </IndiaHeadingBand>
 
-          <div className="w-full max-w-7xl mx-auto px-4 mt-6">
+          <div className="w-full max-w-7xl mx-auto px-6 mt-6">
             <div className="pt-6 border-t border-[#e3e6de]">
               <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
                 {pills.map(({ label }) => (
@@ -148,23 +148,23 @@ export async function ToolPageLayout({
             </div>
           </div>
 
-          <section id="how-it-works" className="py-20 border-y border-[#e3e6de] scroll-mt-24 mt-10">
-            <div className="max-w-7xl mx-auto px-4">
+          <section id="how-it-works" className="py-8 min-[561px]:py-11 border-y border-[#e3e6de] scroll-mt-24 mt-10">
+            <div className="max-w-7xl mx-auto px-6">
               <IndiaSecHead center eyebrow="How it works" title={howToName} />
               <IndiaStepCards steps={effSteps} />
             </div>
           </section>
 
-          <section className="py-20">
-            <div className="max-w-7xl mx-auto px-4">
+          <section className="py-8 min-[561px]:py-11">
+            <div className="max-w-7xl mx-auto px-6">
               {content}
             </div>
           </section>
 
           <SimilarToolsSection currentPath={currentPath} />
 
-          <section id="pricing" className="py-20 scroll-mt-24">
-            <div className="max-w-7xl mx-auto px-4">
+          <section id="pricing" className="py-8 min-[561px]:py-11 scroll-mt-24">
+            <div className="max-w-7xl mx-auto px-6">
               <IndiaSecHead
                 center
                 eyebrow="Pricing"
@@ -175,10 +175,10 @@ export async function ToolPageLayout({
             </div>
           </section>
 
-          <section id="faq" className="py-20 border-y border-[#e3e6de] scroll-mt-24">
-            <div className="max-w-7xl mx-auto px-4">
+          <section id="faq" className="py-8 min-[561px]:py-11 border-y border-[#e3e6de] scroll-mt-24">
+            <div className="max-w-7xl mx-auto px-6">
               <IndiaSecHead center eyebrow="FAQ" title="Common questions" />
-              <div className="max-w-4xl mx-auto">
+              <div className="max-w-[820px] mx-auto">
                 <IndiaFaqCards faqs={effFaqs} />
               </div>
             </div>

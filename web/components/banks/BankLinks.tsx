@@ -58,6 +58,34 @@ function bankList(): BankSEOInfo[] {
 
 export default function BankLinks() {
   const banks = bankList();
+  const IN = isIndiaSite();
+  if (IN) {
+    /* Tasko mock (owner-passed 2026-12-04): centered heading, bank
+       chips 9px/18px, 13px/700, #e3e6de border, max-w 900 centered.
+       All bank links kept (SEO internal links). */
+    return (
+      <div className="text-center">
+        <h2 className="font-display text-[32px] font-extrabold tracking-[-0.5px] leading-[1.15] text-[#1a1a1a]">
+          Convert statements from <span className="text-[#047857]">your bank.</span>
+        </h2>
+        <p className="text-[15px] text-[#6b7280] mt-2 leading-relaxed max-w-2xl mx-auto">
+          Every bank below has its own converter page with the exact steps for that bank&apos;s statement
+          format — PDF to Excel, CSV, OFX for Tally or Google Sheets. Your first 8 pages are free.
+        </p>
+        <div className="flex flex-wrap gap-[10px] justify-center max-w-[900px] mx-auto mt-[30px]">
+          {banks.map((b) => (
+            <Link
+              key={b.slug}
+              href={`/banks/${b.slug}`}
+              className="rounded-full border border-[#e3e6de] bg-white px-[18px] py-[9px] text-[13px] font-bold text-[#374151] hover:border-[#047857] hover:text-[#047857]"
+            >
+              {b.name}
+            </Link>
+          ))}
+        </div>
+      </div>
+    );
+  }
   return (
     <div>
       <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight leading-[1.1] text-[#0B1F16]">
@@ -65,7 +93,7 @@ export default function BankLinks() {
       </h2>
       <p className="text-[#5B665C] mt-4 leading-relaxed max-w-2xl">
         Every bank below has its own converter page with the exact steps for that bank&apos;s statement
-        format — {isIndiaSite() ? "PDF to Excel, CSV, OFX for Tally or Google Sheets" : "PDF to Excel, CSV, QBO, OFX or Google Sheets"}. Your first 8 pages are free.
+        format — PDF to Excel, CSV, QBO, OFX or Google Sheets. Your first 8 pages are free.
       </p>
       <div className="flex flex-wrap gap-2.5 mt-8">
         {banks.map((b) => (

@@ -204,12 +204,12 @@ export default async function PricingPage() {
       </div>
       )}
 
-      <div className={IN ? "relative z-20 mx-auto max-w-7xl px-4 py-20" : "relative z-20 mx-auto max-w-6xl px-6 pb-20 -mt-20"}>
+      <div className={IN ? "relative z-20 mx-auto max-w-7xl px-6 py-8 min-[561px]:py-11" : "relative z-20 mx-auto max-w-6xl px-6 pb-20 -mt-20"}>
         <PricingCards />
       </div>
 
       {/* Comparison table */}
-      <div className={IN ? "bg-white border-y border-[#e2e8f0] px-4 py-20" : "bg-[#F7FAF5] px-6 py-20"}>
+      <div className={IN ? "bg-[#f8f9f5] border-y border-[#e3e6de] px-6 py-8 min-[561px]:py-11" : "bg-[#F7FAF5] px-6 py-20"}>
         <div className={IN ? "mx-auto max-w-7xl" : "mx-auto max-w-6xl"}>
           {IN ? (
             <IndiaSecHead center eyebrow="Compare" title="Full comparison" />

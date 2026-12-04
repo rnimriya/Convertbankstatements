@@ -36,7 +36,7 @@ function ConvertPill({ className = "" }: { className?: string }) {
   return (
     <Link
       href="/#upload"
-      className={`items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#047857] px-[22px] py-[11px] text-sm font-bold text-white hover:bg-[#065f46] ${className}`}
+      className={`items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#047857] px-4 py-2 text-[13px] font-bold text-white hover:bg-[#065f46] ${className}`}
     >
       <span>Convert a statement</span>
     </Link>
@@ -100,10 +100,10 @@ export async function IndiaNavbar({ groups }: { groups: QuickBooksMenuGroup[] })
 
   return (
     <header className="sticky top-0 z-50 border-b border-[#e3e6de] bg-white">
-      <div className="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-4 px-4">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-[14px]">
         <Logo />
 
-        <nav className="hidden items-center gap-7 lg:flex">
+        <nav className="hidden items-center gap-[26px] lg:flex">
           <Link href="/#how-it-works" className={linkCls}>
             {t("howItWorks")}
           </Link>
@@ -118,7 +118,7 @@ export async function IndiaNavbar({ groups }: { groups: QuickBooksMenuGroup[] })
                 sticky header), content stays in the max-w-7xl grid. */}
             <span className="absolute inset-x-0 top-full z-50 hidden w-full group-hover:block group-focus-within:block">
               <span className="block border-b border-[#e3e6de] bg-white shadow-[0_24px_60px_rgba(16,26,16,.10)]">
-                <span className="mx-auto block max-w-7xl px-4">
+                <span className="mx-auto block max-w-7xl px-6">
                   <ToolsPanel groups={groups} />
                 </span>
               </span>

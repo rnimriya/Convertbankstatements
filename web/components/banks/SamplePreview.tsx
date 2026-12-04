@@ -20,11 +20,11 @@ const money = (n: number) =>
 export function SamplePreview({ bankName }: { bankName: string }) {
   const IN = isIndiaSite();
   return (
-    <div className={IN ? "py-20 border-t border-[#e3e6de]" : "py-20 bg-brand-bg border-t border-brand-border"}>
-      <div className="max-w-6xl mx-auto px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className={IN ? "text-3xl font-extrabold tracking-tight text-[#1a1a1a]" : "text-3xl font-bold"}>See what the conversion looks like</h2>
-          <p className={IN ? "text-[#6b7280] mt-3" : "text-brand-muted mt-3"}>
+    <div className={IN ? "py-8 min-[561px]:py-11 border-t border-[#e3e6de]" : "py-20 bg-brand-bg border-t border-brand-border"}>
+      <div className={IN ? "max-w-7xl mx-auto px-6" : "max-w-6xl mx-auto px-6 lg:px-8"}>
+        <div className={IN ? "text-center mb-[30px]" : "text-center mb-12"}>
+          <h2 className={IN ? "text-[32px] font-extrabold tracking-[-0.5px] text-[#1a1a1a]" : "text-3xl font-bold"}>See what the conversion looks like</h2>
+          <p className={IN ? "text-[15px] text-[#6b7280] mt-2" : "text-brand-muted mt-3"}>
             A sample {bankName} statement (left) and the file you download (right). Sample data —
             your statement converts the same way.
           </p>

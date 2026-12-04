@@ -554,7 +554,7 @@ export function UploadCard({ billing, onBillingUpdate, userEmail, hasSheetsAcces
               <div
                 {...(isProcessing ? {} : getRootProps())}
                 className={dark
-                  ? cn("relative flex min-h-[255px] flex-col items-center justify-center rounded-[18px] px-5 py-9 sm:px-7 sm:py-11 text-center transition-colors select-none",
+                  ? cn("relative flex flex-col items-center justify-center rounded-[16px] px-6 py-10 text-center transition-colors select-none",
                       isProcessing
                         ? "border-2 border-dashed border-white/40 bg-white/[0.045]"
                         : "cursor-pointer",
@@ -613,9 +613,24 @@ export function UploadCard({ billing, onBillingUpdate, userEmail, hasSheetsAcces
                             <div className="mb-[14px] flex h-[60px] w-[60px] items-center justify-center rounded-full border-[1.5px] border-white/35 bg-transparent">
                               <Upload size={26} className="text-[#34d399]" strokeWidth={1.8} />
                             </div>
-                            <p className="text-xl font-extrabold text-white">Drop your bank statement PDF here</p>
+                            <p className="text-[18px] font-extrabold text-white">Drop your bank statement PDF here</p>
                             {IN ? (
-                              <p className="mt-2 text-sm font-semibold text-[#b9d4c6]">or click here to choose a file from your device</p>
+                              <>
+                                <p className="mt-1.5 text-sm text-[#b9d4c6]">or click here to choose a file from your device</p>
+                                {/* Mock (owner-passed 2026-12-04): format pills + green button inside the drop zone */}
+                                <div className="mt-4 mb-5 flex flex-wrap justify-center gap-2">
+                                  {["PDF → Excel", "PDF → CSV", "PDF → Tally"].map((label) => (
+                                    <span key={label} className="rounded-full border border-[rgba(52,211,153,.45)] bg-[rgba(52,211,153,.12)] px-[14px] py-[5px] text-xs font-bold text-[#a7f3d0]">{label}</span>
+                                  ))}
+                                </div>
+                                <button
+                                  type="button"
+                                  onClick={(e) => { e.stopPropagation(); open(); }}
+                                  className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#047857] px-[22px] py-[11px] text-sm font-bold text-white hover:bg-[#065f46]"
+                                >
+                                  Convert My Statement
+                                </button>
+                              </>
                             ) : (
                               <p className="my-3.5 text-sm font-semibold text-[#b9d4c6]">or</p>
                             )}

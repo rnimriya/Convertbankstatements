@@ -181,7 +181,7 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
             <div className="mt-8">
               <Link
                 href="/signup"
-                className="inline-flex items-center justify-center gap-2 bg-white text-[#1a1a1a] px-8 py-4 rounded-full text-sm font-bold"
+                className="inline-flex items-center justify-center gap-2 bg-white text-[#1a1a1a] px-[22px] py-[11px] rounded-full text-sm font-bold"
               >
                 Start Converting Free <Zap size={16} className="text-[#047857]" />
               </Link>
@@ -189,8 +189,8 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
             </div>
           </IndiaHeadingBand>
 
-          <section className="py-20 border-b border-[#e3e6de]">
-            <div className="max-w-7xl mx-auto px-4">
+          <section className="py-8 min-[561px]:py-11 border-b border-[#e3e6de]">
+            <div className="max-w-7xl mx-auto px-6">
               <IndiaSecHead
                 center
                 eyebrow="How it works"
@@ -203,8 +203,8 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
 
           <SamplePreview bankName={bankName} />
 
-          <section className="py-20 border-y border-[#e3e6de]">
-            <div className="max-w-7xl mx-auto px-4">
+          <section className="py-8 min-[561px]:py-11 border-y border-[#e3e6de]">
+            <div className="max-w-7xl mx-auto px-6">
               <IndiaSecHead
                 eyebrow="Why ConvertStatement"
                 title={`Why use ConvertStatement for ${bankName}?`}
@@ -229,8 +229,8 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
             </div>
           </section>
 
-          <section className="py-20">
-            <div className="max-w-7xl mx-auto px-4">
+          <section className="py-8 min-[561px]:py-11">
+            <div className="max-w-7xl mx-auto px-6">
               <IndiaSecHead center eyebrow="FAQ" title={`${bankName} conversion FAQs`} />
               <div className="max-w-4xl mx-auto">
                 <IndiaFaqCards faqs={faqs} />
@@ -238,8 +238,8 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
             </div>
           </section>
 
-          <section className="py-20 border-y border-[#e3e6de]">
-            <div className="max-w-7xl mx-auto px-4">
+          <section className="py-8 min-[561px]:py-11 border-y border-[#e3e6de]">
+            <div className="max-w-7xl mx-auto px-6">
               <IndiaSecHead center eyebrow="More banks" title="Convert statements from other banks" />
               <div className="flex flex-wrap justify-center gap-3">
                 {relatedBanks.map((b) => (
@@ -256,8 +256,8 @@ export default async function BankSeoPage({ params }: { params: Promise<{ locale
             </div>
           </section>
 
-          <section className="py-20">
-            <div className="max-w-7xl mx-auto px-4">
+          <section className="py-8 min-[561px]:py-11">
+            <div className="max-w-7xl mx-auto px-6">
               <IndiaFinalCta
                 title={`Stop typing ${bankName} transactions by hand`}
                 body="Convert your first 8 pages free — no card needed."

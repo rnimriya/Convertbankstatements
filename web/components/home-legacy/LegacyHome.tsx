@@ -2,11 +2,12 @@ import type { ReactNode } from "react";
 import {
   ArrowRight, ArrowUpRight, Check, X, Table2, FileText,
   BookOpen, FileSpreadsheet, Landmark, CircleCheck, UserRound, Lock,
-  Plus, RefreshCw, ArrowLeftRight, ReceiptText, Layers,
+  Plus, RefreshCw, ArrowLeftRight, ReceiptText, Layers, Calculator,
 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { LegacyHero } from "./LegacyHero";
 import BankLinks from "@/components/banks/BankLinks";
+import { bankCountLabel } from "@/lib/config/bank-region";
 
 export type LegacyTool = { href: string; label: string; desc: string; img: string; tag?: "free" | "pop" };
 export type LegacyPlan = { name: string; price: string; suffix: string; per: string; features: string[]; btn: string; hot: boolean };
@@ -35,7 +36,7 @@ function SecHead({ eyebrow, title, body, center = false }: { eyebrow: string; ti
   return (
     <div className={`max-w-[720px] mb-[30px] ${center ? "mx-auto text-center" : ""}`}>
       <Eyebrow>{eyebrow}</Eyebrow>
-      <h2 className="font-display text-[28px] sm:text-[32px] font-extrabold tracking-[-0.5px] leading-[1.15] text-[#1a1a1a]">{title}</h2>
+      <h2 className="font-display text-[32px] font-extrabold tracking-[-0.5px] leading-[1.15] text-[#1a1a1a]">{title}</h2>
       {body && <p className="text-[15px] text-[#6b7280] mt-2 leading-relaxed">{body}</p>}
     </div>
   );
@@ -70,12 +71,12 @@ function toolIcon(href: string, label: string, color: string) {
   return <FileText {...p} />;
 }
 
-function factsFor(tools: LegacyTool[]) {
+function factsFor() {
   return [
-    { n: String(tools.length), l: "Tools" },
-    { n: String(tools.filter((t) => t.tag === "free").length), l: "Free tools" },
-    { n: "8", l: "Pages free to start" },
-    { n: "~15 sec", l: "Per conversion" },
+    { l: "Free to start", n: "8 pages", t: "Convert free — no card, no account" },
+    { l: "Indian banks", n: `${bankCountLabel()}+`, t: "SBI, HDFC, ICICI, Axis, Kotak & more" },
+    { l: "Output formats", n: "Excel · CSV", t: "Ready for Tally and your CA" },
+    { l: "Your files", n: "Never stored", t: "Deleted right after conversion" },
   ];
 }
 
@@ -103,21 +104,18 @@ const COMPARE: { crit: string; us: string; them: string }[] = [
   { crit: "Cost to start", us: "First 8 pages free, no account needed", them: "Your team's time, every month" },
 ];
 
-export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; pricePlans: LegacyPlan[]; faqs: LegacyFaq[] }) {
-  const faqGroups: { title: string; items: LegacyFaq[] }[] = [
-    { title: "Converting", items: [faqs[3], faqs[2]].filter(Boolean) },
-    { title: "Banks & formats", items: [faqs[0], faqs[4]].filter(Boolean) },
-    { title: "Pricing & privacy", items: [faqs[5], faqs[1]].filter(Boolean) },
-  ];
+export type LegacyPost = { href: string; title: string; cat: string; meta: string };
+
+export function LegacyHome({ tools, pricePlans, faqs, posts = [] }: { tools: LegacyTool[]; pricePlans: LegacyPlan[]; faqs: LegacyFaq[]; posts?: LegacyPost[] }) {
 
   return (
     <main className="overflow-x-hidden agri-sans bg-[#f8f9f5]">
       <LegacyHero />
 
       {/* ─── FACTS STRIP → Tasko stat cards (first inverted green) ── */}
-      <section className="py-11">
-        <div className="max-w-7xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-4">
-          {factsFor(tools).map((f, i) => (
+      <section className="py-8 min-[561px]:py-11">
+        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 min-[561px]:grid-cols-2 min-[901px]:grid-cols-4 gap-4">
+          {factsFor().map((f, i) => (
             <div
               key={f.l}
               className={`rounded-[18px] border p-5 shadow-[0_4px_16px_rgba(16,26,16,.04)] ${
@@ -131,22 +129,23 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
                 </span>
               </div>
               <div className="text-[30px] font-extrabold tracking-tight mt-2.5">{f.n}</div>
+              <div className={`text-xs mt-1.5 ${i === 0 ? "text-[#d1fae5]" : "text-[#6b7280]"}`}>{f.t}</div>
             </div>
           ))}
         </div>
       </section>
 
       {/* ─── PROBLEM REFRAME ─────────────────────────── */}
-      <section className="py-11">
-        <div className="max-w-7xl mx-auto px-4">
+      <section className="py-8 min-[561px]:py-11">
+        <div className="max-w-7xl mx-auto px-6">
           <SecHead
             center
             eyebrow="The real problem"
             title={<>Your bank statement is not the problem.<br />Typing it into Excel is.</>}
             body="Your bank sends statements as PDFs every month. Tally and Excel cannot read a PDF — so someone has to type every line by hand."
           />
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className="rounded-[18px] border border-[#e3e6de] bg-white p-8 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
+          <div className="grid md:grid-cols-2 gap-4">
+            <div className="rounded-[18px] border border-[#e3e6de] bg-white p-6 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
               <p className="text-[13px] font-extrabold uppercase tracking-[0.1em] text-[#dc2626] mb-3">Typing by hand</p>
               <h3 className="text-[28px] font-extrabold tracking-tight text-[#1a1a1a] mb-2.5">Hours of typing</h3>
               <p className="text-[#374151]">Result: typing mistakes, wrong totals, and staff wasting time on typing work.</p>
@@ -156,7 +155,7 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
                 ))}
               </ul>
             </div>
-            <div className="rounded-[18px] border border-[#e3e6de] bg-white p-8 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
+            <div className="rounded-[18px] border border-[#e3e6de] bg-white p-6 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
               <p className="text-[13px] font-extrabold uppercase tracking-[0.1em] text-[#047857] mb-3">With ConvertStatement</p>
               <h3 className="text-[28px] font-extrabold tracking-tight text-[#1a1a1a] mb-2.5">Seconds to download</h3>
               <p className="text-[#374151]">Result: clean rows in Excel, CSV or Tally. We check the balance before you download.</p>
@@ -171,14 +170,14 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── HOW IT WORKS ────────────────────────────── */}
-      <section id="how-it-works" className="py-11 scroll-mt-24">
-        <div className="max-w-7xl mx-auto px-4">
+      <section id="how-it-works" className="py-8 min-[561px]:py-11 scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6">
           <SecHead center eyebrow="How it works" title="Start with one statement" body="One statement is enough to see the result on your own data. Your first 8 pages are free." />
-          <div className="grid md:grid-cols-3 gap-4">
+          <div className="grid min-[561px]:grid-cols-2 min-[901px]:grid-cols-3 gap-4">
             {[
-              { n: "1. Upload your statement PDF", body: "Drop the PDF in the box above. PDFs with a password also work — just type the password when asked. PDF only, up to 50 MB." },
-              { n: "2. Check the preview", body: "See the transactions we found — date, description, amount and balance. We check the balance on every conversion, before you download." },
-              { n: "3. Download in your format", body: "Excel, CSV, Tally, OFX or Google Sheets — one row for every transaction, ready for your books." },
+              { n: "Upload your statement PDF", body: "Drop the PDF in the box above. PDFs with a password also work — just type the password when asked. PDF only, up to 50 MB." },
+              { n: "Check the preview", body: "See the transactions we found — date, description, amount and balance. We check the balance on every conversion, before you download." },
+              { n: "Download in your format", body: "Excel, CSV, Tally, OFX or Google Sheets — one row for every transaction, ready for your books." },
             ].map((s, i) => (
               <div key={s.n} className="bg-white border border-[#e3e6de] rounded-[18px] p-6 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
                 <div className="w-11 h-11 rounded-xl bg-[#ecfdf5] text-[#047857] flex items-center justify-center font-extrabold text-[18px] mb-3.5">{i + 1}</div>
@@ -196,15 +195,15 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── USE CASES ───────────────────────────────── */}
-      <section className="py-11">
-        <div className="max-w-7xl mx-auto px-4">
-          <SecHead eyebrow="Converters" title="One statement, every format your books need" body={`${tools.length} tools in all — ${tools.filter((t) => t.tag === "free").length} of them free. These are the ones Indian businesses use most.`} />
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-[18px]">
+      <section className="py-8 min-[561px]:py-11">
+        <div className="max-w-7xl mx-auto px-6">
+          <SecHead center eyebrow="Converters" title="One statement, every format your books need" body={`${tools.length} tools in all — ${tools.filter((t) => t.tag === "free").length} of them free. These are the ones Indian businesses use most.`} />
+          <div className="grid grid-cols-1 min-[561px]:grid-cols-2 min-[901px]:grid-cols-4 gap-4">
             {USE_CASES.map((u, i) => (
-              <div key={u.title} className="bg-white border border-[#e3e6de] rounded-[18px] px-5 py-6 flex flex-col shadow-[0_4px_16px_rgba(16,26,16,.04)]">
+              <div key={u.title} className="bg-white border border-[#e3e6de] rounded-[18px] p-5 flex flex-col shadow-[0_4px_16px_rgba(16,26,16,.04)]">
                 <div className="w-[42px] h-[42px] rounded-xl flex items-center justify-center mb-3.5" style={{ background: PASTELS[i % PASTELS.length].bg }}>{u.icon}</div>
-                <h3 className="text-[17px] font-extrabold tracking-tight text-[#1a1a1a] mb-1.5">{u.title}</h3>
-                <p className="text-sm text-[#6b7280] leading-relaxed flex-1">{u.body}</p>
+                <h3 className="text-[15px] font-extrabold tracking-tight text-[#1a1a1a] mb-1">{u.title}</h3>
+                <p className="text-[13px] text-[#6b7280] leading-[1.55] flex-1">{u.body}</p>
                 <a href={u.href} className="inline-flex items-center gap-1 mt-3.5 text-sm font-bold text-[#047857]">Try free <ArrowRight size={14} /></a>
               </div>
             ))}
@@ -213,11 +212,11 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── BENTO BENEFITS ──────────────────────────── */}
-      <section id="features" className="py-11 scroll-mt-24">
-        <div className="max-w-7xl mx-auto px-4">
-          <SecHead eyebrow="Why ConvertStatement" title="Made for the full job, not just reading the PDF" body="Reading the PDF is the easy part. Checking the numbers and giving you a file your books accept — that is the real job." />
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-white border border-[#e3e6de] rounded-[18px] p-8 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
+      <section id="features" className="py-8 min-[561px]:py-11 scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6">
+          <SecHead center eyebrow="Why ConvertStatement" title="Made for the full job, not just reading the PDF" body="Reading the PDF is the easy part. Checking the numbers and giving you a file your books accept — that is the real job." />
+          <div className="grid md:grid-cols-2 gap-4">
+            <div className="bg-white border border-[#e3e6de] rounded-[18px] p-6 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
               <IconTile><CircleCheck size={24} className="text-[#047857]" /></IconTile>
               <h3 className="text-[22px] font-extrabold tracking-tight text-[#1a1a1a] mb-2">Balance check on every conversion</h3>
               <p className="text-[15px] text-[#6b7280] leading-relaxed">We check the running balance against your statement before you download. If a number does not match, you see it at once — not at month end.</p>
@@ -227,7 +226,7 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
                 <div className="flex justify-between py-[3px] text-[#6b7280]"><span>Closing balance</span><b className="text-[#1a1a1a] inline-flex items-center gap-1">88,631 <Check size={13} strokeWidth={3} className="text-[#047857]" /> matches</b></div>
               </div>
             </div>
-            <div className="bg-white border border-[#e3e6de] rounded-[18px] p-8 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
+            <div className="bg-white border border-[#e3e6de] rounded-[18px] p-6 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
               <IconTile><Landmark size={24} className="text-[#047857]" /></IconTile>
               <h3 className="text-[22px] font-extrabold tracking-tight text-[#1a1a1a] mb-2">Made for Indian bank statements</h3>
               <p className="text-[15px] text-[#6b7280] leading-relaxed">Statement formats of the banks Indian businesses use — government, private and co-operative banks.</p>
@@ -237,7 +236,7 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
                 ))}
               </div>
             </div>
-            <div className="bg-white border border-[#e3e6de] rounded-[18px] p-8 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
+            <div className="bg-white border border-[#e3e6de] rounded-[18px] p-6 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
               <IconTile><UserRound size={24} className="text-[#047857]" /></IconTile>
               <h3 className="text-[22px] font-extrabold tracking-tight text-[#1a1a1a] mb-2">No account needed to start</h3>
               <p className="text-[15px] text-[#6b7280] leading-relaxed">Your first 8 pages are free. No signup. Convert one real statement, check the result, then decide.</p>
@@ -246,7 +245,7 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
                 <div className="flex justify-between py-[3px] text-[#6b7280]"><span>Account required</span><b className="text-[#1a1a1a]">No</b></div>
               </div>
             </div>
-            <div className="bg-white border border-[#e3e6de] rounded-[18px] p-8 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
+            <div className="bg-white border border-[#e3e6de] rounded-[18px] p-6 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
               <IconTile><Lock size={24} className="text-[#047857]" /></IconTile>
               <h3 className="text-[22px] font-extrabold tracking-tight text-[#1a1a1a] mb-2">Password PDFs work fine</h3>
               <p className="text-[15px] text-[#6b7280] leading-relaxed">Most Indian bank statements have a password. That is fine — just type the password when you upload. We never save it.</p>
@@ -260,9 +259,9 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
             {/* ─── WHY CHOOSE US (RK-style checklist) ──────── */}
-      <section className="py-11">
-        <div className="max-w-7xl mx-auto px-4">
-          <SecHead eyebrow="Why choose us" title="Why Businesses Across India Choose ConvertStatement" />
+      <section className="py-8 min-[561px]:py-11">
+        <div className="max-w-7xl mx-auto px-6">
+          <SecHead center eyebrow="Why choose us" title="Why Businesses Across India Choose ConvertStatement" />
           <ul className="grid sm:grid-cols-2 gap-x-10 gap-y-3 text-[15px] text-[#374151] max-w-4xl">
             {["Balance checked every time — no wrong totals","Price in rupees, written clearly — no hidden charges","Made for Indian bank statements — SBI, HDFC, ICICI, Axis and 60 banks in all","Password PDFs accepted, exactly as your bank sends them","Files are deleted at once after converting — never stored","One upload gives Excel, CSV, Tally, OFX and Google Sheets"].map((t) => (
               <li key={t} className="flex gap-2.5 items-start"><Check size={17} strokeWidth={2.8} className="text-[#047857] shrink-0 mt-0.5" />{t}</li>
@@ -273,8 +272,8 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── POSITIONING ─────────────────────────────── */}
-      <section className="py-11 bg-[#047857] text-white text-center">
-        <div className="max-w-7xl mx-auto px-4">
+      <section className="py-8 min-[561px]:py-11 bg-[#047857] text-white text-center">
+        <div className="max-w-7xl mx-auto px-6">
           <h2 className="font-display text-3xl sm:text-[42px] font-extrabold tracking-tight leading-[1.15]">Keep your bank. Remove the typing.</h2>
           <p className="text-lg text-[#d1fae5] max-w-[640px] mx-auto mt-4 leading-relaxed">ConvertStatement does one job well: statement PDF in, clean file out. No settings to learn.</p>
           <div className="flex justify-center gap-3 flex-wrap mt-[26px]">
@@ -286,14 +285,14 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── WHO IT'S FOR ────────────────────────────── */}
-      <section className="py-11">
-        <div className="max-w-7xl mx-auto px-4">
-          <SecHead eyebrow="Who it's for" title="Where ConvertStatement fits" body="Anyone who gets bank statements as PDFs and needs them in Excel, Tally or Google Sheets." />
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[18px]">
+      <section className="py-8 min-[561px]:py-11">
+        <div className="max-w-7xl mx-auto px-6">
+          <SecHead center eyebrow="Who it's for" title="Where ConvertStatement fits" body="Anyone who gets bank statements as PDFs and needs them in Excel, Tally or Google Sheets." />
+          <div className="grid grid-cols-1 min-[561px]:grid-cols-2 min-[901px]:grid-cols-3 gap-4">
             {WHO.map((w) => (
               <div key={w.title} className="bg-white border border-[#e3e6de] rounded-[18px] p-6 shadow-[0_4px_16px_rgba(16,26,16,.04)]">
                 <h3 className="text-[17px] font-extrabold tracking-tight text-[#1a1a1a] mb-1.5">{w.title}</h3>
-                <p className="text-sm text-[#6b7280] leading-relaxed">{w.body}</p>
+                <p className="text-sm text-[#6b7280] leading-[1.6]">{w.body}</p>
               </div>
             ))}
           </div>
@@ -301,8 +300,8 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── COMPARISON ──────────────────────────────── */}
-      <section className="py-11">
-        <div className="max-w-7xl mx-auto px-4">
+      <section className="py-8 min-[561px]:py-11">
+        <div className="max-w-7xl mx-auto px-6">
           <SecHead center eyebrow="Compare" title="ConvertStatement vs typing it yourself" body="Judge it on your own statement — the first 8 pages are free." />
           <div className="bg-white border border-[#e3e6de] rounded-[18px] overflow-x-auto shadow-[0_4px_16px_rgba(16,26,16,.04)]">
             <table className="w-full border-collapse min-w-[600px]">
@@ -328,10 +327,10 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── ALL TOOLS ────────────────────────────── */}
-      <section id="tools" className="py-11 scroll-mt-24">
-        <div className="max-w-7xl mx-auto px-4">
-          <SecHead eyebrow="All tools" title={<>All {tools.length} tools. <span className="text-[#047857]">{tools.filter((t) => t.tag === "free").length} free.</span></>} body={`Pick any tool — ${tools.filter((t) => t.tag === "free").length} are completely free, no account needed.`} />
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <section id="tools" className="py-8 min-[561px]:py-11 scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6">
+          <SecHead center eyebrow="All tools" title={<>All {tools.length} tools. <span className="text-[#047857]">{tools.filter((t) => t.tag === "free").length} free.</span></>} body={`Pick any tool — ${tools.filter((t) => t.tag === "free").length} are completely free, no account needed.`} />
+          <div className="grid grid-cols-1 gap-4 min-[561px]:grid-cols-2 min-[901px]:grid-cols-3">
             {tools.map((t, i) => (
               <Link key={t.href} href={t.href} className="flex gap-[14px] rounded-[18px] border border-[#e3e6de] bg-white p-5 shadow-[0_4px_16px_rgba(16,26,16,.04)] hover:border-[#a7f3d0]">
                 <span className="flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-xl" style={{ background: PASTELS[i % PASTELS.length].bg }}>
@@ -358,10 +357,10 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── PRICING ─────────────────────────────────── */}
-      <section id="pricing" className="py-11 scroll-mt-24">
-        <div className="max-w-7xl mx-auto px-4">
+      <section id="pricing" className="py-8 min-[561px]:py-11 scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6">
           <SecHead center eyebrow="Pricing" title="Three packages. Prices in rupees." body="Start free with 8 pages. Take a plan only when you need more pages." />
-          <div className="grid md:grid-cols-3 gap-4 items-stretch max-w-5xl mx-auto">
+          <div className="grid min-[561px]:grid-cols-2 min-[901px]:grid-cols-3 gap-4 items-stretch">
             {pricePlans.map((p) => (
               <div key={p.name} className={`relative rounded-[20px] p-[26px] flex flex-col shadow-[0_4px_16px_rgba(16,26,16,.04)] ${p.hot ? "bg-[#047857] border border-[#047857] text-white" : "bg-white border border-[#e3e6de]"}`}>
                 {p.hot && <span className="absolute -top-3 right-[22px] bg-[#f59e0b] text-white text-[11px] font-extrabold uppercase tracking-[0.08em] px-3 py-1 rounded-full whitespace-nowrap">Most popular</span>}
@@ -369,13 +368,13 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
                 <p className={`text-[34px] font-extrabold tracking-tight leading-none mt-3 mb-0.5 ${p.hot ? "text-white" : "text-[#1a1a1a]"}`}>
                   {p.price}{p.suffix && <small className={`text-[13px] font-semibold ${p.hot ? "text-[#d1fae5]" : "text-[#6b7280]"}`}>{p.suffix}</small>}
                 </p>
-                <p className={`text-[13px] font-semibold mb-5 ${p.hot ? "text-[#d1fae5]" : "text-[#6b7280]"}`}>{p.per}</p>
-                <ul className="grid gap-[11px] mb-6">
+                <p className={`text-[13px] ${p.hot ? "text-[#d1fae5]" : "text-[#6b7280]"}`}>{p.per}</p>
+                <ul className="mt-[18px] mb-[22px]">
                   {p.features.map((feat) => (
-                    <li key={feat} className={`flex gap-2.5 items-start text-sm ${p.hot ? "text-white" : "text-[#374151]"}`}><Check size={16} strokeWidth={2.4} className={`shrink-0 mt-[3px] ${p.hot ? "text-[#a7f3d0]" : "text-[#047857]"}`} />{feat}</li>
+                    <li key={feat} className={`flex gap-[9px] items-start text-sm py-[6px] ${p.hot ? "text-white" : "text-[#374151]"}`}><Check size={16} strokeWidth={2.4} className={`shrink-0 mt-[2px] ${p.hot ? "text-[#a7f3d0]" : "text-[#047857]"}`} />{feat}</li>
                   ))}
                 </ul>
-                <a href="/pricing" className={`inline-flex items-center justify-center rounded-full px-5 py-[11px] text-sm font-bold whitespace-nowrap mt-auto w-full ${p.hot ? "bg-white text-[#047857] hover:bg-[#ecfdf5]" : "bg-[#047857] text-white hover:bg-[#065f46]"}`}>{p.btn}</a>
+                <a href="/pricing" className={`inline-flex items-center justify-center rounded-full px-[22px] py-[11px] text-sm font-bold whitespace-nowrap mt-auto w-full ${p.hot ? "bg-white text-[#047857] hover:bg-[#ecfdf5]" : "bg-[#047857] text-white hover:bg-[#065f46]"}`}>{p.btn}</a>
               </div>
             ))}
           </div>
@@ -383,26 +382,45 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
         </div>
       </section>
 
-      {/* ─── GROUPED FAQ ─────────────────────────────── */}
-      <section id="faq" className="py-11 scroll-mt-24">
-        <div className="max-w-7xl mx-auto px-4">
-          <SecHead eyebrow="FAQ" title="More questions? More answers." />
-          <div className="grid md:grid-cols-3 gap-10 lg:gap-12">
-            {faqGroups.map((g) => (
-              <div key={g.title}>
-                <h3 className="text-[15px] font-extrabold uppercase tracking-[0.1em] text-[#047857] mb-[18px]">{g.title}</h3>
-                <div className="space-y-3">
-                {g.items.map((f) => (
-                  <details key={f.q} className="bg-white border border-[#e3e6de] rounded-[14px] px-5 py-4">
-                    <summary className="flex items-center justify-between gap-3 font-bold text-[15px] text-[#1a1a1a] cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                      {f.q}
-                      <Plus size={16} strokeWidth={2.2} className="shrink-0 text-[#047857]" />
-                    </summary>
-                    <p className="text-sm text-[#6b7280] leading-relaxed mt-2">{f.a}</p>
-                  </details>
-                ))}
-                </div>
-              </div>
+      {/* ─── BLOG (mock section; real posts) ─────────── */}
+      {posts.length > 0 && (
+        <section className="py-8 min-[561px]:py-11">
+          <div className="max-w-7xl mx-auto px-6">
+            <SecHead center eyebrow="Blog" title="Guides that help" body="Easy guides for bank statements, Tally and tax work." />
+            <div className="grid grid-cols-1 min-[561px]:grid-cols-2 min-[901px]:grid-cols-3 gap-4">
+              {posts.map((post, i) => (
+                <Link key={post.href} href={post.href} className="bg-white border border-[#e3e6de] rounded-[18px] overflow-hidden shadow-[0_4px_16px_rgba(16,26,16,.04)]">
+                  <div className="h-[150px] bg-gradient-to-br from-[#ecfdf5] to-[#d1fae5] flex items-center justify-center text-[#047857]">
+                    {i % 3 === 1 ? <Calculator size={34} strokeWidth={1.6} /> : i % 3 === 2 ? <Lock size={34} strokeWidth={1.6} /> : <BookOpen size={34} strokeWidth={1.6} />}
+                  </div>
+                  <div className="p-[18px]">
+                    <span className="inline-block bg-[#ecfdf5] text-[#065f46] text-[11px] font-extrabold px-2.5 py-[3px] rounded-full mb-2.5">{post.cat}</span>
+                    <h3 className="text-base font-extrabold leading-[1.4] text-[#1a1a1a]">{post.title}</h3>
+                    <div className="text-xs text-[#9aa39a] mt-2.5">{post.meta}</div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+            <div className="text-center mt-[26px]">
+              <Link href="/blog" className="inline-flex items-center gap-2 rounded-full bg-white border border-[#e3e6de] px-[22px] py-[11px] text-sm font-bold text-[#1a1a1a] whitespace-nowrap hover:border-[#047857] hover:text-[#047857]">Read all guides <ArrowRight size={14} strokeWidth={2.2} /></Link>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ─── FAQ (mock: single column, max-w 820) ────── */}
+      <section id="faq" className="py-8 min-[561px]:py-11 scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6">
+          <SecHead center eyebrow="FAQ" title="Common questions" />
+          <div className="max-w-[820px] mx-auto flex flex-col gap-[10px]">
+            {faqs.map((f) => (
+              <details key={f.q} className="bg-white border border-[#e3e6de] rounded-[14px] px-5 py-4">
+                <summary className="flex items-center justify-between gap-3 font-bold text-[15px] text-[#1a1a1a] cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                  {f.q}
+                  <Plus size={16} strokeWidth={2.2} className="shrink-0 text-[#047857]" />
+                </summary>
+                <p className="text-sm text-[#6b7280] leading-relaxed mt-2">{f.a}</p>
+              </details>
             ))}
           </div>
           <div className="mt-10 rounded-[22px] bg-[#101a10] px-7 py-7 sm:px-9 flex flex-wrap items-center justify-between gap-4">
@@ -416,9 +434,9 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── BANKS — INTERNAL LINKS ──────────────────── */}
-      <section className="py-11">
-        <div className="max-w-7xl mx-auto px-4">
-          <Eyebrow>Banks</Eyebrow>
+      <section className="py-8 min-[561px]:py-11">
+        <div className="max-w-7xl mx-auto px-6 text-center">
+          <Eyebrow>Supported banks</Eyebrow>
           <div className="mt-2">
             <BankLinks />
           </div>
@@ -426,10 +444,10 @@ export function LegacyHome({ tools, pricePlans, faqs }: { tools: LegacyTool[]; p
       </section>
 
       {/* ─── FINAL CTA ───────────────────────────────── */}
-      <section className="pb-11">
-        <div className="max-w-7xl mx-auto px-4">
+      <section className="pb-8 min-[561px]:pb-11">
+        <div className="max-w-7xl mx-auto px-6">
           <div className="bg-[#101a10] text-white text-center rounded-[22px] px-8 py-12">
-            <h2 className="font-display text-[28px] sm:text-[30px] font-extrabold tracking-tight">Try it on your own statement</h2>
+            <h2 className="font-display text-[30px] font-extrabold tracking-tight">Try it on your own statement</h2>
             <p className="text-[#c7d2c7] text-[15px] max-w-[520px] mx-auto mt-3 leading-[1.6]">Upload one real bank statement and judge the result yourself. First 8 pages free, no account needed.</p>
             <a href="#upload" className="inline-flex items-center gap-2 rounded-full bg-[#047857] px-[22px] py-[11px] text-sm font-bold text-white whitespace-nowrap mt-6 hover:bg-[#065f46]">Convert free <ArrowRight size={15} /></a>
           </div>
