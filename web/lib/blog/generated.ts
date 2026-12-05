@@ -6993,4 +6993,193 @@ export const GENERATED_POSTS: BlogPost[] = [
 <p>Keep them as separate lines and categorize them as bank fees expense in QuickBooks. Itemized fees make your profit report accurate and your tax records cleaner.</p>
 <p>Ready to bring your CaixaBank activity into QuickBooks? Start from the <a href="/banks/caixabank">CaixaBank page</a> or convert your statement now with the <a href="/">bank statement converter</a> and reconcile the month in minutes.</p>`,
   },
+  {
+    id: "gen-2026-12-05-01",
+    slug: "balance-sheet-example",
+    title: "Balance Sheet Example: Assets, Liabilities and Equity",
+    excerpt: "A balance sheet example explained line by line: assets, liabilities, and equity, how to read one, and how bank statement data feeds the cash line each month.",
+    featureImage: "/blog/balance-sheet-example.webp",
+    author: "David Chen, CPA",
+    tags: ["balance sheet", "accounting basics", "financial statements", "how-to"],
+    published: true,
+    createdAt: "2026-12-05T08:00:00Z",
+    updatedAt: "2026-12-05T08:00:00Z",
+    content: `<p>A balance sheet example is the fastest way to understand what a business owns, what it owes, and what is left for the owners on a specific date. Unlike reports that cover a period of time, this statement is a snapshot: it freezes your finances at one moment and shows whether the business is building value or quietly piling up obligations. This guide walks through a realistic example line by line, explains how to read each section, and shows how the numbers on your bank statement feed directly into the cash line every month.</p>
+<h2>What a balance sheet example shows at a glance</h2>
+<p>Every balance sheet rests on one equation: assets equal liabilities plus equity. Assets are everything the business controls that has value — cash in the bank, money customers owe you, inventory, equipment, and vehicles. Liabilities are what the business owes others — supplier bills, credit card balances, loans, and taxes payable. Equity is the owners' stake: money invested plus profits kept in the business, minus any drawings or dividends paid out.</p>
+<p>Take a small design studio as our example. On December 31, it holds $18,400 in its checking account, $6,200 in unpaid client invoices, and $3,900 of equipment at book value, for total assets of $28,500. It owes $4,100 to suppliers, $2,300 on a business credit card, and $9,000 on a small equipment loan — total liabilities of $15,400. Equity is therefore $13,100, made up of the owner's original $8,000 investment plus $5,100 of retained profits. The two sides balance, which is exactly where the name comes from.</p>
+<figure><img src="/blog/balance-sheet-example-inline-1.webp" alt="balance sheet example — hands holding a printed financial report over an accountant desk" width="1200" height="800" loading="lazy" /><figcaption>Assets must always equal liabilities plus equity</figcaption></figure>
+<h2>Reading the three sections line by line</h2>
+<p>Assets are listed in order of liquidity — how quickly they turn into cash. Current assets come first: cash and bank balances, accounts receivable, and inventory. Fixed assets follow: equipment, furniture, and vehicles, usually shown at cost minus accumulated depreciation. Liabilities follow the same pattern. Current liabilities are due within a year — bills payable, credit cards, short-term loans, and sales tax collected but not yet remitted. Long-term liabilities stretch beyond a year, such as multi-year loans or mortgages.</p>
+<p>Equity tells the ownership story. For a sole proprietor it may be a single owner's equity line; for a corporation it splits into share capital and retained earnings. When you read any example, check three things: is cash healthy relative to current liabilities, are receivables growing faster than sales (a sign clients pay slowly), and is equity rising over time? A business can show a profit and still run out of cash, and this statement is where that tension becomes visible. Our <a href="/blog/balance-sheet-template-excel">balance sheet template for Excel</a> gives you a ready-made layout to practice with your own numbers.</p>
+<h2>How bank statement data feeds a balance sheet example</h2>
+<p>The cash figure on the balance sheet must match the reconciled bank balance — not just whatever the bank app shows today. That is why bookkeepers convert monthly statements into spreadsheets, categorize every transaction, and reconcile before closing the month. Outstanding checks, deposits in transit, and bank fees all explain the gap between the bank's number and your books, and the balance sheet should carry the book figure after reconciliation.</p>
+<p>In practice, the workflow is simple. Download the monthly PDF statement, run it through the <a href="/bank-statement-to-excel">bank statement to Excel converter</a>, and you get clean rows of dates, descriptions, and amounts. Categorize the transactions, confirm the closing balance matches the statement, and the cash line on your balance sheet is done. If you want the bigger picture of how the three core reports relate, our comparison of the <a href="/blog/balance-sheet-vs-income-statement">balance sheet vs income statement</a> explains what each one can and cannot tell you.</p>
+<figure><img src="/blog/balance-sheet-example-inline-2.webp" alt="balance sheet example — laptop spreadsheet beside printed bank statements on a desk" width="1200" height="800" loading="lazy" /><figcaption>Reconciled bank data keeps the cash line honest</figcaption></figure>
+<h2>Common mistakes beginners make with this report</h2>
+<p>The most frequent error is mixing personal and business money, which inflates both assets and equity with transactions that do not belong to the business. A second mistake is forgetting depreciation: equipment bought three years ago is rarely worth its purchase price, and carrying it at full cost overstates assets. A third is recording loan payments entirely as expenses — only the interest portion is an expense, while the principal portion reduces the liability.</p>
+<p>Another trap is treating the balance sheet as a performance report. It shows position, not performance; profit belongs to the income statement. Reviewing both together, ideally monthly, gives you the full story: whether the business earned money and whether it kept it. Our guide on <a href="/blog/how-to-read-a-bank-statement">how to read a bank statement</a> covers the source document behind the cash line if you are still building that habit.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is a balance sheet example in simple terms?</h3>
+<p>It is a sample report showing what a business owns (assets), what it owes (liabilities), and the owners' remaining stake (equity) on one date, arranged so both sides of the equation match.</p>
+<h3>How often should a small business prepare one?</h3>
+<p>Monthly is ideal. It aligns with bank statement cycles, catches cash problems early, and keeps loan applications and tax preparation simple because the numbers are always current.</p>
+<h3>Does the cash line have to match my bank app balance?</h3>
+<p>It should match your reconciled book balance, which accounts for outstanding checks and deposits in transit. After a clean reconciliation, the only differences are timing items you can name.</p>
+<h3>What is the difference between current and fixed assets?</h3>
+<p>Current assets convert to cash within a year — bank balances, receivables, inventory. Fixed assets serve the business for years, like equipment and vehicles, and lose value through depreciation.</p>
+<p>Ready to build your own? Convert your latest statement with the <a href="/">bank statement converter</a>, reconcile the month, and your cash line is ready for the balance sheet — or see <a href="/pricing">pricing</a> for higher-volume plans.</p>`,
+  },
+  {
+    id: "gen-2026-12-05-02",
+    slug: "income-statement-example",
+    title: "Income Statement Example: Revenue to Net Income Guide",
+    excerpt: "An income statement example from revenue to net income: COGS, gross profit, expenses, and how converted bank statements make monthly categorization fast.",
+    featureImage: "/blog/income-statement-example.webp",
+    author: "Sarah Mitchell",
+    tags: ["income statement", "profit and loss", "bookkeeping", "how-to"],
+    published: true,
+    createdAt: "2026-12-05T08:00:00Z",
+    updatedAt: "2026-12-05T08:00:00Z",
+    content: `<p>An income statement example shows, in one page, whether a business actually made money over a month, a quarter, or a year. It starts with revenue, subtracts the direct cost of what you sold, then subtracts operating expenses, and lands on net income — the bottom line everyone quotes. This guide walks through a realistic example from top to bottom, explains each line in plain language, and shows how converting bank statements to Excel or CSV makes building the report a monthly routine instead of a year-end scramble.</p>
+<h2>Walking through an income statement example</h2>
+<p>Picture a small online retailer for the month of November. Revenue — gross sales of products — comes to $42,000. Refunds and discounts of $1,500 bring net revenue to $40,500. The cost of goods sold (COGS) — the wholesale price of the items sold, plus inbound shipping — is $21,000, leaving a gross profit of $19,500. That gross margin of roughly 48 percent tells you whether pricing and purchasing are healthy before any overhead enters the picture.</p>
+<p>Next come operating expenses: $5,800 in wages, $2,400 in rent, $1,900 in advertising, $650 in software subscriptions, $420 in shipping supplies, and $380 in bank and card fees, totaling $11,550. Operating income is therefore $7,950. After $210 of interest on a small business loan and $0 in income tax for the month (taxes are usually estimated separately), net income lands at $7,740. Every line answers a different question: Are we selling enough? Are margins holding? Is overhead under control?</p>
+<figure><img src="/blog/income-statement-example-inline-1.webp" alt="income statement example — small shop counter with cash register and printed sales reports" width="1200" height="800" loading="lazy" /><figcaption>Revenue is only the starting point of the story</figcaption></figure>
+<h2>Revenue, COGS, and gross profit explained</h2>
+<p>Revenue is money earned from your main activity — product sales, services billed, subscriptions — recorded when earned, not necessarily when the cash arrives. Returns, allowances, and discounts reduce it to net revenue. COGS captures only the direct costs tied to what was sold: inventory purchases, materials, and direct labor for service businesses. Rent and marketing are never COGS, no matter how essential they feel.</p>
+<p>Gross profit and gross margin are the early-warning gauges. If revenue climbs but gross margin shrinks, supplier prices or discounting are eating the business from inside. Service businesses often skip COGS and go straight from revenue to expenses, which is fine as long as the method stays consistent month after month. Our overview of the <a href="/blog/profit-and-loss-statement">profit and loss statement</a> covers how this report is used by lenders and buyers.</p>
+<h2>From bank statements to a categorized report</h2>
+<p>Most small businesses build this report from bank and card activity, which is why clean transaction data matters. The practical workflow: download the month's PDF statements, convert them with the <a href="/bank-statement-to-csv">bank statement to CSV converter</a>, and categorize each line — sales deposits to revenue, supplier payments to COGS or inventory, rent and software to operating expenses, card fees to bank charges. Transfers between your own accounts and loan principal payments are not income or expenses and must be excluded, or the bottom line lies.</p>
+<p>Once categorized, the totals drop straight into the report structure. Accounting software does this automatically after import, but the same logic works in a spreadsheet — our <a href="/blog/profit-and-loss-statement-template-excel">profit and loss template for Excel</a> is built for exactly that. For the cash side of the picture, pair this report with the <a href="/blog/cash-flow-statement-example">cash flow statement example</a>, because profit and cash are related but never identical.</p>
+<figure><img src="/blog/income-statement-example-inline-2.webp" alt="income statement example — freelancer sorting printed bank statements into folders at home" width="1200" height="800" loading="lazy" /><figcaption>Categorized transactions become report lines</figcaption></figure>
+<h2>Reading an income statement example like an owner</h2>
+<p>Compare each line to the same month last year and to your budget. Watch for expenses growing faster than revenue, one-time items distorting the month (an annual insurance premium, a large equipment repair), and seasonality that makes a single month misleading. Net income margin — net income divided by net revenue — compresses the whole report into one number; in our example it is about 19 percent, strong for retail.</p>
+<p>Also remember what this report cannot show: money tied up in inventory or unpaid invoices, loan principal repaid, or equipment purchased. A profitable month can still drain the bank account. That is why owners review this statement alongside the balance sheet and cash flow statement, ideally every month while the details are fresh.</p>
+<h2>Frequently asked questions</h2>
+<h3>What does an income statement example include?</h3>
+<p>Revenue, returns and discounts, cost of goods sold, gross profit, operating expenses, operating income, interest and taxes, and finally net income for the period.</p>
+<h3>Is an income statement the same as a profit and loss statement?</h3>
+<p>Yes. The two names describe the same report; profit and loss (P&amp;L) is the common small-business term, while income statement is the formal accounting name.</p>
+<h3>How do bank statements help build this report?</h3>
+<p>Converted statement files give you every deposit and payment in rows you can categorize, so revenue, COGS, and expense totals come from real activity instead of memory or guesswork.</p>
+<h3>Why can net income be positive while cash falls?</h3>
+<p>Because the report records sales when earned and expenses when incurred, while cash moves on payment dates. Inventory purchases and loan principal also consume cash without appearing as expenses.</p>
+<p>Ready to build yours from real data? Convert your statements with the <a href="/">bank statement converter</a> and categorize the month in minutes, or check <a href="/pricing">pricing</a> for ongoing plans.</p>`,
+  },
+  {
+    id: "gen-2026-12-05-03",
+    slug: "general-ledger-example",
+    title: "General Ledger Example: Debits, Credits and Entries",
+    excerpt: "A general ledger example with real debit and credit entries: how ledger accounts are built from bank transactions and how converted statements feed them.",
+    featureImage: "/blog/general-ledger-example.webp",
+    author: "James Park",
+    tags: ["general ledger", "double entry", "bookkeeping", "accounting basics"],
+    published: true,
+    createdAt: "2026-12-05T08:00:00Z",
+    updatedAt: "2026-12-05T08:00:00Z",
+    content: `<p>A general ledger example makes double-entry bookkeeping click: every transaction is recorded twice, once as a debit and once as a credit, so the books always balance. The ledger is the master record behind your financial statements — every number on the balance sheet and income statement traces back to entries here. This guide shows a worked example with real entries, explains the debit and credit rules without jargon, and shows how converted bank statement files become ledger-ready data.</p>
+<h2>What a general ledger example contains</h2>
+<p>The general ledger is organized by account: Cash, Accounts Receivable, Inventory, Equipment, Accounts Payable, Loans, Owner's Equity, Sales Revenue, Rent Expense, and so on. Each account is a running list of entries with dates, descriptions, debit and credit columns, and a balance. The full list of accounts is called the chart of accounts, and every transaction in the business lands in at least two of them.</p>
+<p>Consider a freelance consultant in her first month. She invests $5,000 of her own money: debit Cash $5,000, credit Owner's Equity $5,000. She invoices a client $2,000: debit Accounts Receivable, credit Sales Revenue. The client pays: debit Cash, credit Accounts Receivable. She pays $600 rent: debit Rent Expense, credit Cash. Each pair keeps total debits equal to total credits, which is why accountants can prove the books balance at any moment. Our <a href="/blog/bookkeeping-for-beginners">bookkeeping for beginners</a> guide covers the surrounding basics if you are starting from zero.</p>
+<figure><img src="/blog/general-ledger-example-inline-1.webp" alt="general ledger example — pen writing debit and credit entries in a ruled notebook" width="1200" height="800" loading="lazy" /><figcaption>Every entry touches at least two accounts</figcaption></figure>
+<h2>Debit and credit rules without the confusion</h2>
+<p>Forget the everyday meanings of the words. In accounting, a debit is simply the left column and a credit the right column. The rule that matters: debits increase asset and expense accounts, while credits increase liability, equity, and revenue accounts. Cash is an asset, so money arriving is a debit to Cash; rent is an expense, so paying rent is a debit to Rent Expense and a credit to Cash.</p>
+<p>A useful memory aid is the accounting equation in motion. When the business receives value, something is debited; when it gives value, something is credited. Buying equipment on credit debits Equipment and credits Accounts Payable — assets rise, obligations rise, balance preserved. Paying that bill later debits Accounts Payable and credits Cash. Once you see entries as two sides of one event, the ledger stops looking like a code and starts reading like a diary of the business.</p>
+<h2>How bank transactions become ledger entries</h2>
+<p>In modern bookkeeping, most ledger entries start life as bank or card transactions. The workflow is mechanical: download the monthly statement PDF, convert it to a spreadsheet with the <a href="/bank-statement-to-excel">bank statement to Excel converter</a>, then categorize each row. A customer deposit becomes a debit to Cash and a credit to Revenue or Accounts Receivable. A supplier payment becomes a debit to an expense or inventory account and a credit to Cash. Bank fees debit Bank Charges; loan payments split between interest expense and the loan liability.</p>
+<p>Accounting software automates the pairing once you assign a category, but the logic is identical to the paper example. The critical step is reconciliation: the ledger's Cash account must agree with the bank statement after timing differences are explained. Our walkthrough of the <a href="/blog/bank-reconciliation-statement">bank reconciliation statement</a> shows how to prove that match each month, and the <a href="/guides/bank-statement-reconciliation-accountants">reconciliation guide for accountants</a> goes deeper for professionals.</p>
+<figure><img src="/blog/general-ledger-example-inline-2.webp" alt="general ledger example — bookkeeper reviewing accounting screens with bank statements nearby" width="1200" height="800" loading="lazy" /><figcaption>Software posts the pairs; you supply the categories</figcaption></figure>
+<h2>Reading a general ledger example and spotting errors</h2>
+<p>To review a ledger, pick an account and read it chronologically. The Cash account should tell a believable story: deposits matching invoices, payments matching bills, no mysterious round numbers. Negative balances in expense accounts, old uncleared items in Accounts Receivable, or a suspense account that never empties are classic red flags. A trial balance — listing every account's balance to confirm total debits equal total credits — is the standard monthly health check.</p>
+<p>Errors usually come from miscategorized transactions rather than broken math, because software refuses unbalanced entries. A loan payment recorded fully as an expense, or a personal purchase sitting in office supplies, distorts reports while the ledger still balances. Monthly review of the largest entries per account catches most of these before they reach your tax return.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is a general ledger example used for?</h3>
+<p>It demonstrates how real transactions are recorded as debit and credit pairs across accounts, so learners can see how the master record behind financial statements is built.</p>
+<h3>What is the difference between a journal and a ledger?</h3>
+<p>The journal records transactions chronologically as they happen; the ledger reorganizes those same entries by account. Modern software merges both steps into one posting action.</p>
+<h3>Do I need a ledger if I use accounting software?</h3>
+<p>Yes — the software maintains one for you. Every categorized bank transaction posts to the ledger automatically, and reports are generated from it.</p>
+<h3>How do converted bank statements feed the ledger?</h3>
+<p>Converted Excel or CSV files list each transaction as a clean row. Importing and categorizing those rows creates the debit and credit entries, and reconciliation proves the Cash account matches the bank.</p>
+<p>Ready to turn statements into clean books? Convert your latest PDF with the <a href="/">bank statement converter</a> and import the rows into your software, or see <a href="/pricing">pricing</a> for monthly plans.</p>`,
+  },
+  {
+    id: "gen-2026-12-05-04",
+    slug: "caixa-geral-de-dep-sitos-import-to-xero",
+    title: "Import Caixa Geral de Depósitos Statement into Xero",
+    excerpt: "Import a Caixa Geral de Depósitos bank statement into Xero: convert the Portuguese PDF to CSV, verify euro amounts and dates, and reconcile without duplicates.",
+    featureImage: "/blog/caixa-geral-de-dep-sitos-import-to-xero.webp",
+    author: "David Chen, CPA",
+    tags: ["caixa geral de depositos", "xero", "csv", "how-to"],
+    published: true,
+    createdAt: "2026-12-05T08:00:00Z",
+    updatedAt: "2026-12-05T08:00:00Z",
+    content: `<p>To import a Caixa Geral de Depósitos statement into Xero, you first convert the Portuguese PDF extrato into a clean CSV, because Xero's manual import accepts structured files — not PDFs. Caixa Geral de Depósitos (CGD), Portugal's state-owned bank, issues monthly statements with euro amounts in European format and dates in day-month-year order, and both details need care during conversion. This guide covers downloading the statement, converting it accurately, importing it into Xero, and reconciling the month without duplicates.</p>
+<h2>Download your CGD statement PDF</h2>
+<p>Sign in to CGD's online banking (Caixa Direta) or the mobile app and open the account you want to bring into Xero. In the documents or statements area, download the monthly account statement (extrato de conta) as a PDF for the period you need. Monthly statements are the right unit for Xero work because each carries an opening balance, a closing balance, and every movement in between — the control totals you will verify after conversion.</p>
+<p>If you hold several accounts — a current account (conta à ordem), a savings account, and a business account — download each statement separately and name the files with the account and month. CGD statements itemize transfers, direct debits (débitos diretos), card payments, and bank charges (comissões), so the PDF is a complete source document. Keep the originals in a folder; they are your evidence if any imported figure is ever questioned by an accountant or tax authority.</p>
+<h2>Convert the statement to a Xero-ready CSV</h2>
+<p>Upload the PDF to the converter on this site and choose CSV output. The converter reads the movement table and produces columns for date, description, amount, and balance. Portuguese statements write amounts with a period as the thousands separator and a comma for decimals — 1.234,56 must become 1234.56 or Xero will misread it — and dates run DD/MM/YYYY, so 03/12 is December 3, never March 12. A correct conversion handles both, but verification remains your responsibility.</p>
+<p>Run three checks before importing. First, confirm the sum of credits minus debits equals the change from opening to closing balance on the PDF. Second, spot-check one large amount and one bank fee for the right value and sign. Third, confirm the dates survived in the right order. The <a href="/bank-statement-to-csv">bank statement to CSV converter</a> page explains the expected column layout, and the <a href="/banks/caixa-geral-de-dep-sitos">Caixa Geral de Depósitos bank page</a> summarizes the supported statement formats.</p>
+<figure><img src="/blog/caixa-geral-de-dep-sitos-import-to-xero-inline-1.webp" alt="Caixa Geral de Depósitos statement import to Xero — laptop and printed Portuguese bank statements" width="1200" height="800" loading="lazy" /><figcaption>Monthly extratos carry the balances you need for verification</figcaption></figure>
+<h2>Import the CSV into Xero</h2>
+<p>In Xero, open the bank account that matches your CGD account, choose Import a Statement, and upload the CSV. Map the columns — date, description, and amount — and review the preview rows against the PDF before confirming. Imported movements land in the reconcile screen, ready to match against invoices and bills or to code directly to accounts. Our step-by-step guide on how to <a href="/blog/import-bank-statement-into-xero">import a bank statement into Xero</a> covers the mapping screens in detail.</p>
+<p>Import one month at a time and never overlap date ranges. Overlaps are the main cause of duplicates, especially if an earlier manual import already covers part of the period. If duplicates slip in, sort the reconcile screen by date and amount to spot pairs and delete the extras before coding anything. Reconcile each month fully before importing the next, so any mismatch stays small and findable.</p>
+<h2>Portuguese formats, fees, and expat bookkeeping</h2>
+<p>CGD descriptions are concise Portuguese labels for transfers, card payments, direct debits, and charges. They import as written, which preserves matching accuracy. For cleaner books, standardize recurring payees — landlord, utilities, insurers — and create Xero bank rules so future imports code themselves. Bank charges deserve their own expense account; CGD itemizes maintenance and transfer fees, and tracking them separately keeps your profit report honest.</p>
+<p>Many CGD account holders are expats or freelancers who also keep books or file taxes outside Portugal. For cross-border books, keep the euro amounts untouched in the CSV and add an exchange-rate column in a spreadsheet copy, so every converted figure traces back to the statement line. For a full year, download twelve monthly extratos, convert each one, and import them in chronological order. If you are still choosing software, our <a href="/blog/xero-vs-quickbooks">Xero vs QuickBooks</a> comparison may help.</p>
+<figure><img src="/blog/caixa-geral-de-dep-sitos-import-to-xero-inline-2.webp" alt="Caixa Geral de Depósitos statement import to Xero — hands checking a statement with a highlighter" width="1200" height="800" loading="lazy" /><figcaption>Verify one date and one amount before every import</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>Can Xero import a Caixa Geral de Depósitos PDF directly?</h3>
+<p>No. Xero's manual import accepts CSV and a few structured formats, not PDFs. Convert the extrato to CSV first, verify the totals, then import.</p>
+<h3>Will Portuguese number formats convert correctly?</h3>
+<p>Yes. Amounts written as 1.234,56 become standard numeric values and dates stay in day-month-year order. Verify one large amount and one date against the PDF before importing.</p>
+<h3>How do I avoid duplicate transactions in Xero?</h3>
+<p>Import one month at a time, avoid overlapping date ranges with earlier files, and review the reconcile screen for matches before coding transactions.</p>
+<h3>Can I import business and personal CGD accounts?</h3>
+<p>Yes. Download and convert each account's statements separately, and import each file into its own Xero bank account so balances never mix.</p>
+<h3>What should I do with bank charges in the CSV?</h3>
+<p>Keep them as separate lines and code them to a bank fees expense account in Xero. Itemized charges make your profit report accurate and your tax records cleaner.</p>
+<p>Ready to bring your CGD activity into Xero? Start from the <a href="/banks/caixa-geral-de-dep-sitos">Caixa Geral de Depósitos page</a> or convert your statement now with the <a href="/">bank statement converter</a> and reconcile the month in minutes.</p>`,
+  },
+  {
+    id: "gen-2026-12-05-05",
+    slug: "calprivate-bank-import-to-xero",
+    title: "Import a CalPrivate Bank Statement into Xero: Guide",
+    excerpt: "Import a CalPrivate Bank statement into Xero step by step: download the PDF, convert it to CSV, verify balances, and reconcile the month without duplicates.",
+    featureImage: "/blog/calprivate-bank-import-to-xero.webp",
+    author: "Sarah Mitchell",
+    tags: ["calprivate bank", "xero", "csv", "how-to"],
+    published: true,
+    createdAt: "2026-12-05T08:00:00Z",
+    updatedAt: "2026-12-05T08:00:00Z",
+    content: `<p>To import a CalPrivate Bank statement into Xero, convert the monthly PDF statement to a clean CSV first — Xero's manual import reads structured files, not PDFs. CalPrivate Bank, a California-based community bank serving businesses and professionals, provides clear monthly statements through online banking, and those PDFs carry exactly what Xero needs: dated transactions, descriptions, amounts, and running balances. This guide covers downloading the statement, converting it accurately, importing it into Xero, and reconciling without duplicates.</p>
+<h2>Download your CalPrivate Bank statement PDF</h2>
+<p>Sign in to CalPrivate Bank online banking and open the account you want to bring into Xero. In the statements or documents area, download the monthly statement as a PDF for the period you need. Monthly statements are the right unit for Xero work because each one carries a beginning balance, an ending balance, and every deposit, withdrawal, check, and fee in between — the control totals you will verify after conversion.</p>
+<p>If you run several accounts — operating checking, a money market account, and a business savings account — download each statement separately and name the files with the account and month. CalPrivate statements itemize ACH payments, wire transfers, debit card purchases, and service charges, so the PDF is a complete record. Keep the originals in a folder; they are your source documents if any imported figure is ever questioned by your accountant or the IRS.</p>
+<h2>Convert the statement to a Xero-ready CSV</h2>
+<p>Upload the PDF to the converter on this site and select CSV output. The converter reads the transaction table and produces columns for date, description, amount, and balance. US statements use MM/DD/YYYY dates and standard decimal amounts, which Xero reads natively — the main risks are sign errors (debits must be negative or in their own column) and merged description lines, both of which a quick review catches.</p>
+<p>Run three checks before importing. First, confirm total credits minus total debits equals the change from beginning to ending balance on the PDF. Second, spot-check one large deposit and one service charge for the right amount and sign. Third, confirm check numbers and ACH descriptions survived intact if you rely on them for matching. The <a href="/bank-statement-to-csv">bank statement to CSV converter</a> page explains the expected column layout, and the <a href="/banks/calprivate-bank">CalPrivate Bank page</a> summarizes the supported formats.</p>
+<figure><img src="/blog/calprivate-bank-import-to-xero-inline-1.webp" alt="CalPrivate Bank statement import to Xero — laptop with printed bank statements on a business desk" width="1200" height="800" loading="lazy" /><figcaption>Monthly statements carry the balances you need for verification</figcaption></figure>
+<h2>Import the CSV into Xero</h2>
+<p>In Xero, open the bank account that matches your CalPrivate account, choose Import a Statement, and upload the CSV. Map the columns — date, description, and amount — and review the preview rows against the PDF before confirming. Imported transactions appear in the reconcile screen, ready to match against invoices and bills or to code directly. Our detailed guide on how to <a href="/blog/import-bank-statement-into-xero">import a bank statement into Xero</a> walks through the mapping screens.</p>
+<p>Import one month at a time and never overlap date ranges. Overlaps are the main cause of duplicates, especially if a bank feed or an earlier manual import already covers part of the period. If duplicates appear, sort the reconcile screen by date and amount to spot pairs and remove the extras before coding. Reconcile each month fully before importing the next so any mismatch stays small and findable.</p>
+<h2>Fees, ACH details, and monthly routine</h2>
+<p>CalPrivate statements describe transactions in plain language — ACH credits from clients, payroll debits, card purchases, and monthly service charges. They import as written, which preserves matching accuracy. For cleaner books, standardize recurring payees such as your landlord, payroll provider, and software vendors, then create Xero bank rules so future imports code themselves. Service charges and wire fees deserve their own expense account rather than being buried in general expenses.</p>
+<p>For a full year of bookkeeping, download twelve monthly statements, convert each one, and import them in chronological order. That rhythm keeps Xero current for tax estimates and loan applications alike. If you are still deciding between platforms, our <a href="/blog/xero-vs-quickbooks">Xero vs QuickBooks</a> comparison covers the trade-offs for US small businesses.</p>
+<figure><img src="/blog/calprivate-bank-import-to-xero-inline-2.webp" alt="CalPrivate Bank statement import to Xero — accountant reconciling printed statements against a laptop" width="1200" height="800" loading="lazy" /><figcaption>Reconcile one month at a time to keep errors small</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>Can Xero import a CalPrivate Bank PDF statement directly?</h3>
+<p>No. Xero's manual import accepts CSV and a few structured formats, not PDFs. Convert the statement to CSV first, verify the totals, then import.</p>
+<h3>How do I avoid duplicate transactions in Xero?</h3>
+<p>Import one month at a time, avoid overlapping date ranges with bank feeds or earlier files, and review the reconcile screen for matches before coding.</p>
+<h3>Can I import business and personal CalPrivate accounts?</h3>
+<p>Yes. Download and convert each account's statements separately, and import each file into its own Xero bank account so balances never mix.</p>
+<h3>What should I do with service charges in the CSV?</h3>
+<p>Keep them as separate lines and code them to a bank fees expense account in Xero. Itemized charges make your profit report accurate and your tax records cleaner.</p>
+<h3>Do check numbers survive conversion?</h3>
+<p>Yes. Check numbers printed on the statement carry into the description field, so you can match cleared checks to payments recorded in Xero.</p>
+<p>Ready to bring your CalPrivate activity into Xero? Start from the <a href="/banks/calprivate-bank">CalPrivate Bank page</a> or convert your statement now with the <a href="/">bank statement converter</a> and reconcile the month in minutes.</p>`,
+  },
 ];
